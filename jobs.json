@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-28T19:42:04.248Z",
+  "fetchedAt": "2026-11-29T06:20:17.424Z",
   "sources": [
     "Himalayas",
     "Jobicy",
@@ -8,6 +8,29 @@
   ],
   "failedSources": [],
   "jobs": [
+    {
+      "id": "himalayas:https://himalayas.app/companies/conatus/jobs/founding-staff-engineer",
+      "title": "Founding Staff Engineer",
+      "company": "Conatus",
+      "location": "India",
+      "category": "Developer · Data Science · Software-Engineer · Founding-Engineer · Full-Stack-Engineer · AI-Engineer",
+      "tags": [
+        "Developer",
+        "Data Science",
+        "Software-Engineer",
+        "Founding-Engineer",
+        "Full-Stack-Engineer",
+        "AI-Engineer"
+      ],
+      "description": "Founding Engineer Remote, India.  Full time.  The business We are two founders with three exits between us.",
+      "publishedAt": 1795883140000,
+      "expiresAt": 1801067138000,
+      "salary": "INR 65,00,000–1,00,00,000 annual",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/conatus/jobs/founding-staff-engineer?utm_source=api"
+    },
     {
       "id": "himalayas:https://himalayas.app/companies/mashreq/jobs/lead-analyst-analytics",
       "title": "Lead Analyst-Analytics",
@@ -142,6 +165,29 @@
       "applyUrl": "https://himalayas.app/companies/gusti-leder-gmbh/jobs/bi-analyst-bi-developer-power-bi-sql-dax-remote-india?utm_source=api"
     },
     {
+      "id": "himalayas:https://himalayas.app/companies/berry-virtual-medvirtual-ai-virtual/jobs/ai-implementation-specialist-marketing-automation-crm-integrations",
+      "title": "AI Implementation Specialist - Marketing Automation & CRM Integrations",
+      "company": "Berry Virtual | MedVirtual | AI Virtual",
+      "location": "Colombia, Honduras, India, Mexico, Philippines",
+      "category": "Marketing · AI-Implementation-Specialist · Automation-Specialist · Marketing-Automation-Specialist · CRM-Integration-Specialist · Data-Integration-Engineer",
+      "tags": [
+        "Marketing",
+        "AI-Implementation-Specialist",
+        "Automation-Specialist",
+        "Marketing-Automation-Specialist",
+        "CRM-Integration-Specialist",
+        "Data-Integration-Engineer"
+      ],
+      "description": "We are seeking a hands-on AI Implementation Specialist with strong technical experience in workflow automation, API integrations, CRM systems, and marketing data infrastructure.",
+      "publishedAt": 1795853189000,
+      "expiresAt": 1801037189000,
+      "salary": "",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/berry-virtual-medvirtual-ai-virtual/jobs/ai-implementation-specialist-marketing-automation-crm-integrations?utm_source=api"
+    },
+    {
       "id": "himalayas:https://himalayas.app/companies/berry-virtual-medvirtual-ai-virtual/jobs/ai-agent-developer",
       "title": "AI Agent Developer",
       "company": "Berry Virtual | MedVirtual | AI Virtual",
@@ -272,6 +318,29 @@
       "applyUrl": "https://himalayas.app/companies/clera/jobs/data-operations-associate-expert-talent-pool-431320612?utm_source=api"
     },
     {
+      "id": "himalayas:https://himalayas.app/companies/xperteez-technology/jobs/ai-trainer-life-sciences-remote-contract",
+      "title": "AI Trainer (Life Sciences), Remote - Contract",
+      "company": "Xperteez Technology",
+      "location": "Worldwide",
+      "category": "Data Science · AI-Trainer · AI-Training-Specialist · Life-Sciences-AI · AI-Evaluation-Specialist · Biomedical-Data-Scientist",
+      "tags": [
+        "Data Science",
+        "AI-Trainer",
+        "AI-Training-Specialist",
+        "Life-Sciences-AI",
+        "AI-Evaluation-Specialist",
+        "Biomedical-Data-Scientist"
+      ],
+      "description": "Role: AI Trainer (Life Sciences) Location: Global, fully remote Job Type: Contract Time Commitment: 15+ hours per week Schedule: Flexible Required Skills: Biology / Mathematics / Ecology / Materials sciences/ Earth / Climate and oceans/ Statistics / AI training / Programming skills This role is intended for candidates who have completed substantive AI-training work involving life-science or biomedical content.",
+      "publishedAt": 1795833856000,
+      "expiresAt": 1801017855000,
+      "salary": "USD 60–120 hourly",
+      "employmentType": "Contractor",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/xperteez-technology/jobs/ai-trainer-life-sciences-remote-contract?utm_source=api"
+    },
+    {
       "id": "himalayas:https://himalayas.app/companies/rakuten-com/jobs/workday-hris-sr-analyst",
       "title": "Workday HRIS Sr. Analyst",
       "company": "Rakuten Asia Pte Ltd",
@@ -291,6 +360,79 @@
       "source": "Himalayas",
       "sourceHome": "https://himalayas.app/",
       "applyUrl": "https://himalayas.app/companies/rakuten-com/jobs/workday-hris-sr-analyst?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/mavvrik/jobs/senior-ai-native-product-engineer",
+      "title": "Senior AI Native Product Engineer",
+      "company": "Mavvrik",
+      "location": "India",
+      "category": "Developer · Data Science · Product-Engineer · Software-Engineer · Full-Stack-Engineer · Platform-Engineer · AI-Engineer",
+      "tags": [
+        "Developer",
+        "Data Science",
+        "Product-Engineer",
+        "Software-Engineer",
+        "Full-Stack-Engineer",
+        "Platform-Engineer",
+        "AI-Engineer"
+      ],
+      "description": "Mavvrik is looking for a Senior Product Engineer with 6–12 years of experience who is deeply hands-on, product-minded, and highly effective at leveraging modern AI-assisted development tools and agentic workflows to build high-impact product capabilities.",
+      "publishedAt": 1795833307000,
+      "expiresAt": 1801017307000,
+      "salary": "",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/mavvrik/jobs/senior-ai-native-product-engineer?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/ground-zero/jobs/senior-specialist-technology-bengaluru",
+      "title": "Senior Specialist - Technology, Bengaluru",
+      "company": "Ground Zero",
+      "location": "India",
+      "category": "Developer · Data Science · Technology-Specialist · Software-Engineer · Full-Stack-Engineer · Mobile-Engineer · Data-Engineer",
+      "tags": [
+        "Developer",
+        "Data Science",
+        "Technology-Specialist",
+        "Software-Engineer",
+        "Full-Stack-Engineer",
+        "Mobile-Engineer",
+        "Data-Engineer"
+      ],
+      "description": "Role name: Senior Specialist - Technology, Bengaluru Experience: 4 to 7 years Salary: 10 to 12 LPA About the role Our technology initiatives serve micro-enterprises—small retail shop owners, local vendors, and home-based producers.",
+      "publishedAt": 1795833170000,
+      "expiresAt": 1801017170000,
+      "salary": "INR 10,00,000–12,00,000 annual",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/ground-zero/jobs/senior-specialist-technology-bengaluru?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/revenuebase-inc/jobs/data-engineer-8143421320",
+      "title": "Data Engineer",
+      "company": "RevenueBase Inc",
+      "location": "Worldwide",
+      "category": "Data Science · Data-Engineer · Data-Engineering · Data-Engineering-Software-Engineer · Data-Engineering-Specialist · AI-Data-Engineer · Dataset-Engineer · Data-Platform-Engineer",
+      "tags": [
+        "Data Science",
+        "Data-Engineer",
+        "Data-Engineering",
+        "Data-Engineering-Software-Engineer",
+        "Data-Engineering-Specialist",
+        "AI-Data-Engineer",
+        "Dataset-Engineer",
+        "Data-Platform-Engineer"
+      ],
+      "description": "RevenueBase: • We're building the data infrastructure that makes AI agents trustworthy instead of error-prone.",
+      "publishedAt": 1795829622000,
+      "expiresAt": 1801013622000,
+      "salary": "",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/revenuebase-inc/jobs/data-engineer-8143421320?utm_source=api"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/mercor/jobs/econometrics-specialist-fully-remote-upto-55-hr-889275728",
@@ -366,29 +508,6 @@
       "source": "Himalayas",
       "sourceHome": "https://himalayas.app/",
       "applyUrl": "https://himalayas.app/companies/fouress-synergy/jobs/technical-assistant-business-analyst?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/fortify-health/jobs/data-officer",
-      "title": "Data Officer",
-      "company": "Fortify Health",
-      "location": "India",
-      "category": "Data Science · Data-Officer · Data-Analyst · Data-Manager · Data-Engineer · Analytics-Specialist",
-      "tags": [
-        "Data Science",
-        "Data-Officer",
-        "Data-Analyst",
-        "Data-Manager",
-        "Data-Engineer",
-        "Analytics-Specialist"
-      ],
-      "description": "About the roleFortify Health believes in making data-driven decisions.",
-      "publishedAt": 1795825421000,
-      "expiresAt": 1799108448000,
-      "salary": "INR 80,555–80,555 monthly",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/fortify-health/jobs/data-officer?utm_source=api"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/xperteez-technology/jobs/stem-expert-msc-phd-remote",
@@ -547,25 +666,71 @@
       "applyUrl": "https://himalayas.app/companies/xperteez-technology/jobs/ai-trainer-ml-engineering-remote-contract-9859197544?utm_source=api"
     },
     {
-      "id": "himalayas:https://himalayas.app/companies/xperteez-technology/jobs/competitive-data-scientist-kaggle-remote",
-      "title": "Competitive Data Scientist (Kaggle), Remote",
-      "company": "Xperteez Technology",
-      "location": "Worldwide",
-      "category": "Data Science · Data-Scientist · Machine-Learning-Engineer · Mathematician",
+      "id": "himalayas:https://himalayas.app/companies/rws-group/jobs/ai-data-specialist-hindi",
+      "title": "AI Data Specialist - Hindi",
+      "company": "RWS Group",
+      "location": "India",
+      "category": "Data Science · AI-Data-Specialist · Data-Annotator · Data-Labeling-Specialist · AI-Training-Data-Specialist · Language-Specialist",
       "tags": [
         "Data Science",
-        "Data-Scientist",
-        "Machine-Learning-Engineer",
-        "Mathematician"
+        "AI-Data-Specialist",
+        "Data-Annotator",
+        "Data-Labeling-Specialist",
+        "AI-Training-Data-Specialist",
+        "Language-Specialist"
       ],
-      "description": "Role Title: Competitive Data Scientist (Kaggle) Location: Global, fully remote Job Type: Contract (~15 hours per week) Schedule: Flexible-you choose the hours and days you work, including weekends if desired We're looking for data scientists, machine learning practitioners, and applied mathematics experts with competitive Data Science experience on Kaggle or other platforms.",
-      "publishedAt": 1795825122000,
-      "expiresAt": 1800299664000,
+      "description": "We are looking for AIData Specialists to support the improvement of AI-generated content in Hindi.",
+      "publishedAt": 1795825175000,
+      "expiresAt": 1800218827000,
+      "salary": "USD 5–5 hourly",
+      "employmentType": "Contractor",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/rws-group/jobs/ai-data-specialist-hindi?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/evb/jobs/ml-engineer",
+      "title": "ML Engineer",
+      "company": "EVB",
+      "location": "Worldwide",
+      "category": "Data Science · Machine-Learning-Engineer · AI-Engineer · Machine-Learning-Systems-Engineer · MLOps-Engineer",
+      "tags": [
+        "Data Science",
+        "Machine-Learning-Engineer",
+        "AI-Engineer",
+        "Machine-Learning-Systems-Engineer",
+        "MLOps-Engineer"
+      ],
+      "description": "• Senior ML Engineer • Pay: $60–$120/hour • Location: Global, fully remote • Job Type: Contractor (~15 hours per week) • Schedule: Flexible—you choose the hours and days you work, including weekends if desired We are looking for highly skilled Machine Learning Experts to contribute to an AI training project involving model development, training and inference systems, numerical computing, performance optimization, and Python.",
+      "publishedAt": 1795825174000,
+      "expiresAt": 1800224055000,
       "salary": "USD 60–120 hourly",
       "employmentType": "Contractor",
       "source": "Himalayas",
       "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/xperteez-technology/jobs/competitive-data-scientist-kaggle-remote?utm_source=api"
+      "applyUrl": "https://himalayas.app/companies/evb/jobs/ml-engineer?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/mercor/jobs/ai-researcher-fully-remote-upto-120-hr",
+      "title": "AI Researcher - Fully Remote | Upto $120/hr",
+      "company": "mercor",
+      "location": "India",
+      "category": "AI-Researcher · Machine-Learning-Research-Scientist · LLM-Research-Scientist · Computer-Vision-Researcher · AI-Research-Scientist",
+      "tags": [
+        "AI-Researcher",
+        "Machine-Learning-Research-Scientist",
+        "LLM-Research-Scientist",
+        "Computer-Vision-Researcher",
+        "AI-Research-Scientist"
+      ],
+      "description": "About the job Mercor connects elite creative and technical talent with leading AI research labs.",
+      "publishedAt": 1795825153000,
+      "expiresAt": 1800215977000,
+      "salary": "USD 100–120 hourly",
+      "employmentType": "Contractor",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/mercor/jobs/ai-researcher-fully-remote-upto-120-hr?utm_source=api"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/xperteez-technology/jobs/competitive-data-scientist-kaggle-remote-contract-2855638543",
@@ -590,6 +755,27 @@
       "applyUrl": "https://himalayas.app/companies/xperteez-technology/jobs/competitive-data-scientist-kaggle-remote-contract-2855638543?utm_source=api"
     },
     {
+      "id": "himalayas:https://himalayas.app/companies/xperteez-technology/jobs/competitive-data-scientist-kaggle-remote",
+      "title": "Competitive Data Scientist (Kaggle), Remote",
+      "company": "Xperteez Technology",
+      "location": "Worldwide",
+      "category": "Data Science · Data-Scientist · Machine-Learning-Engineer · Mathematician",
+      "tags": [
+        "Data Science",
+        "Data-Scientist",
+        "Machine-Learning-Engineer",
+        "Mathematician"
+      ],
+      "description": "Role Title: Competitive Data Scientist (Kaggle) Location: Global, fully remote Job Type: Contract (~15 hours per week) Schedule: Flexible-you choose the hours and days you work, including weekends if desired We're looking for data scientists, machine learning practitioners, and applied mathematics experts with competitive Data Science experience on Kaggle or other platforms.",
+      "publishedAt": 1795825122000,
+      "expiresAt": 1800299664000,
+      "salary": "USD 60–120 hourly",
+      "employmentType": "Contractor",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/xperteez-technology/jobs/competitive-data-scientist-kaggle-remote?utm_source=api"
+    },
+    {
       "id": "himalayas:https://himalayas.app/companies/xperteez-technology/jobs/ml-engineer-remote-contract-627126483",
       "title": "🌍 ML Engineer, Remote- Contract",
       "company": "Xperteez Technology",
@@ -609,6 +795,29 @@
       "source": "Himalayas",
       "sourceHome": "https://himalayas.app/",
       "applyUrl": "https://himalayas.app/companies/xperteez-technology/jobs/ml-engineer-remote-contract-627126483?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/xperteez-technology/jobs/computational-bioscience-expert-python-remote-contract",
+      "title": "🌍 Computational Bioscience Expert (Python), Remote- Contract",
+      "company": "Xperteez Technology",
+      "location": "Worldwide",
+      "category": "Research & Development · Data Science · Computational-Biologist · Bioinformatics-Scientist · Bioscience-Data-Scientist · Research-Scientist",
+      "tags": [
+        "Research & Development",
+        "Data Science",
+        "Computational-Biologist",
+        "Bioinformatics-Scientist",
+        "Bioscience-Data-Scientist",
+        "Research-Scientist"
+      ],
+      "description": "Role Title: Computational Bioscience Expert (Python) Location: Global, fully remote Job Type: Contract (~15 hours per week) Schedule: Flexible—you choose the hours and days you work, including weekends if desired Required Skills: • Python • Biology • Medicine • Materials • Neuroscience In this role, you will apply your scientific expertise to create, solve, and review challenging research problems within biology and related fields.",
+      "publishedAt": 1795825121000,
+      "expiresAt": 1800306859000,
+      "salary": "USD 60–120 hourly",
+      "employmentType": "Contractor",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/xperteez-technology/jobs/computational-bioscience-expert-python-remote-contract?utm_source=api"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/xperteez-technology/jobs/ml-engineer-remote",
@@ -734,6 +943,30 @@
       "applyUrl": "https://himalayas.app/companies/summitnext-technologies-sdn-bhd/jobs/manager-financial-planning-fp-a-call-center-experience-must?utm_source=api"
     },
     {
+      "id": "himalayas:https://himalayas.app/companies/berry-virtual-medvirtual-ai-virtual/jobs/senior-full-stack-ai-engineer-marketing-applications-integrations",
+      "title": "Senior Full-Stack AI Engineer - Marketing Applications & Integrations",
+      "company": "Berry Virtual | MedVirtual | AI Virtual",
+      "location": "Colombia, Honduras, India, Mexico, Philippines",
+      "category": "Developer · Data Science · Full-Stack-Engineer · AI-Engineer · Software-Engineer · Web-Developer · Integration-Engineer",
+      "tags": [
+        "Developer",
+        "Data Science",
+        "Full-Stack-Engineer",
+        "AI-Engineer",
+        "Software-Engineer",
+        "Web-Developer",
+        "Integration-Engineer"
+      ],
+      "description": "Key Responsibilities: • Full-Stack Application Development: Build complete web applications, customer portals, and dashboards, including responsive interfaces, backend services, APIs, databases, authentication, and role-based access.",
+      "publishedAt": 1795822619000,
+      "expiresAt": 1801006619000,
+      "salary": "",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/berry-virtual-medvirtual-ai-virtual/jobs/senior-full-stack-ai-engineer-marketing-applications-integrations?utm_source=api"
+    },
+    {
       "id": "himalayas:https://himalayas.app/companies/mavvrik/jobs/senior-applied-ai-engineer",
       "title": "Senior Applied AI Engineer",
       "company": "Mavvrik",
@@ -756,6 +989,30 @@
       "source": "Himalayas",
       "sourceHome": "https://himalayas.app/",
       "applyUrl": "https://himalayas.app/companies/mavvrik/jobs/senior-applied-ai-engineer?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/berry-virtual-medvirtual-ai-virtual/jobs/senior-full-stack-ai-engineer-finance-applications-integrations",
+      "title": "Senior Full-Stack AI Engineer - Finance Applications & Integrations",
+      "company": "Berry Virtual | MedVirtual | AI Virtual",
+      "location": "Colombia, Honduras, India, Mexico, Philippines",
+      "category": "Developer · Data Science · Full-Stack-Engineer · AI-Engineer · Software-Engineer · Backend-Engineer · Integration-Engineer",
+      "tags": [
+        "Developer",
+        "Data Science",
+        "Full-Stack-Engineer",
+        "AI-Engineer",
+        "Software-Engineer",
+        "Backend-Engineer",
+        "Integration-Engineer"
+      ],
+      "description": "Key Responsibilities: • Full-Stack Application Development: Build complete web applications, customer portals, and dashboards, including responsive interfaces, backend services, APIs, databases, authentication, and role-based access.",
+      "publishedAt": 1795815111000,
+      "expiresAt": 1800999110000,
+      "salary": "",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/berry-virtual-medvirtual-ai-virtual/jobs/senior-full-stack-ai-engineer-finance-applications-integrations?utm_source=api"
     },
     {
       "id": "jobicy:164577",
@@ -1233,6 +1490,26 @@
       "applyUrl": "https://himalayas.app/companies/delta-exchange/jobs/quantitative-researcher-mft?utm_source=api"
     },
     {
+      "id": "himalayas:https://himalayas.app/companies/arthan/jobs/manager-data-and-analytics",
+      "title": "Manager - Data and Analytics",
+      "company": "Arthan",
+      "location": "India",
+      "category": "Data Science · Data-Analytics-Manager · Financial-Modeling-Manager",
+      "tags": [
+        "Data Science",
+        "Data-Analytics-Manager",
+        "Financial-Modeling-Manager"
+      ],
+      "description": "About the role The Manager, Data & Analytics owns business and financial modelling for the India team and supports the organisation's other regions.",
+      "publishedAt": 1795709021000,
+      "expiresAt": 1800893020000,
+      "salary": "",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/arthan/jobs/manager-data-and-analytics?utm_source=api"
+    },
+    {
       "id": "himalayas:https://himalayas.app/companies/kor-financial-inc/jobs/client-success-analyst-senior-analyst-apac",
       "title": "Client Success Analyst / Senior Analyst (APAC)",
       "company": "KOR Financial Inc.",
@@ -1251,6 +1528,29 @@
       "source": "Himalayas",
       "sourceHome": "https://himalayas.app/",
       "applyUrl": "https://himalayas.app/companies/kor-financial-inc/jobs/client-success-analyst-senior-analyst-apac?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/clearwater-analytics/jobs/lead-client-servicing-associate",
+      "title": "Lead Client Servicing Associate",
+      "company": "Clearwater Analytics",
+      "location": "India",
+      "category": "Customer Service · Client-Services-Associate · Client-Services-Representative · Senior-Investment-Operations-Associate · Fund-Operations-Analyst · Trader-Support-Specialist",
+      "tags": [
+        "Customer Service",
+        "Client-Services-Associate",
+        "Client-Services-Representative",
+        "Senior-Investment-Operations-Associate",
+        "Fund-Operations-Analyst",
+        "Trader-Support-Specialist"
+      ],
+      "description": "The Role: Lead Client Servicing Associate provides first-line client support for hedge fund and institutional investment clients.",
+      "publishedAt": 1795707317000,
+      "expiresAt": 1800891316000,
+      "salary": "",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/clearwater-analytics/jobs/lead-client-servicing-associate?utm_source=api"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/newsweek/jobs/ai-engineer-5371376589",
@@ -1295,6 +1595,29 @@
       "source": "Himalayas",
       "sourceHome": "https://himalayas.app/",
       "applyUrl": "https://himalayas.app/companies/alphasense/jobs/content-support-analyst-ii?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/lingaro/jobs/bi-full-stack-developer",
+      "title": "BI Full Stack Developer",
+      "company": "Lingaro",
+      "location": "India",
+      "category": "Data Science · Full-Stack-BI-Developer · Business-Intelligence-Developer · Data-Engineer · Analytics-Engineer · Power-BI-Developer",
+      "tags": [
+        "Data Science",
+        "Full-Stack-BI-Developer",
+        "Business-Intelligence-Developer",
+        "Data-Engineer",
+        "Analytics-Engineer",
+        "Power-BI-Developer"
+      ],
+      "description": "BI Full Stack Developer Location: India, Remote Growth through diversity, equity, and inclusion.",
+      "publishedAt": 1795680407000,
+      "expiresAt": 1800864407000,
+      "salary": "",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/lingaro/jobs/bi-full-stack-developer?utm_source=api"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/first-advantage/jobs/process-automation-analyst",
@@ -1382,6 +1705,30 @@
       "applyUrl": "https://himalayas.app/companies/kaya-intelligence-inc/jobs/tech-lead-core-india?utm_source=api"
     },
     {
+      "id": "himalayas:https://himalayas.app/companies/measure-marketing-results-inc/jobs/on-page-seo-specialist",
+      "title": "On-Page SEO Specialist",
+      "company": "Measure Marketing Results Inc.",
+      "location": "India",
+      "category": "Marketing · Growth · SEO-Specialist · On-Page-SEO-Specialist · Technical-SEO-Specialist · SEO-Analyst · Digital-Marketing-Specialist",
+      "tags": [
+        "Marketing",
+        "Growth",
+        "SEO-Specialist",
+        "On-Page-SEO-Specialist",
+        "Technical-SEO-Specialist",
+        "SEO-Analyst",
+        "Digital-Marketing-Specialist"
+      ],
+      "description": "About the Company Measure Marketing is a digital marketing agency that helps businesses grow their online presence and achieve measurable results through SEO, website design, paid media management, social media marketing, and email marketing.",
+      "publishedAt": 1795655149000,
+      "expiresAt": 1800839149000,
+      "salary": "",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/measure-marketing-results-inc/jobs/on-page-seo-specialist?utm_source=api"
+    },
+    {
       "id": "himalayas:https://himalayas.app/companies/alphasense/jobs/senior-software-engineer-8687377177",
       "title": "Senior Software Engineer",
       "company": "AlphaSense",
@@ -1403,6 +1750,28 @@
       "source": "Himalayas",
       "sourceHome": "https://himalayas.app/",
       "applyUrl": "https://himalayas.app/companies/alphasense/jobs/senior-software-engineer-8687377177?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/indigochart-technologies-india-pvt-ltd/jobs/sr-data-engineer-associate-architect",
+      "title": "Sr. Data Engineer \\ Associate Architect",
+      "company": "indigoChart Technologies India Pvt Ltd",
+      "location": "India",
+      "category": "Data Science · Developer · Data-Engineer · Data-Architect · Analytics-Engineer",
+      "tags": [
+        "Data Science",
+        "Developer",
+        "Data-Engineer",
+        "Data-Architect",
+        "Analytics-Engineer"
+      ],
+      "description": "This is a remote position.  Senior Data Engineer \\ Associate Architect – Microsoft Fabric Location: Remote (India) Experience: 6-8 Years Employment Type: Full Time Company: indigoChart Technologies India Pvt.",
+      "publishedAt": 1795653385000,
+      "expiresAt": 1800837385000,
+      "salary": "",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/indigochart-technologies-india-pvt-ltd/jobs/sr-data-engineer-associate-architect?utm_source=api"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/produktively/jobs/founding-engineer-contract-part-time-ai-products-for-real-estate",
@@ -1433,6 +1802,28 @@
       "source": "Himalayas",
       "sourceHome": "https://himalayas.app/",
       "applyUrl": "https://himalayas.app/companies/produktively/jobs/founding-engineer-contract-part-time-ai-products-for-real-estate?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/enterprisedb/jobs/account-executive-analytics-enterprise",
+      "title": "Account Executive, Analytics(Enterprise)",
+      "company": "enterprisedb",
+      "location": "India",
+      "category": "Sales · Account-Executive · Enterprise-Account-Executive · Technology-Account-Executive · Strategic-Account-Executive",
+      "tags": [
+        "Sales",
+        "Account-Executive",
+        "Enterprise-Account-Executive",
+        "Technology-Account-Executive",
+        "Strategic-Account-Executive"
+      ],
+      "description": "A Little About Us EDB provides a data and AI platform that enables organizations to harness the full power of Postgres for transactional, analytical, and AI workloads across any cloud, anywhere.",
+      "publishedAt": 1795652063000,
+      "expiresAt": 1800836063000,
+      "salary": "",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/enterprisedb/jobs/account-executive-analytics-enterprise?utm_source=api"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/welocalize/jobs/bengali-audio-transcription-raters-3146333587",
@@ -1648,6 +2039,31 @@
       "applyUrl": "https://himalayas.app/companies/avalara/jobs/sr-property-tax-compliance-analyst?utm_source=api"
     },
     {
+      "id": "himalayas:https://himalayas.app/companies/tala/jobs/business-analyst",
+      "title": "Business Analyst",
+      "company": "Tala",
+      "location": "India",
+      "category": "Data Science · Product · Finance · Business-Analyst · Commercial-Analyst · Data-Analyst · Product-Analyst · Credit-Risk-Analyst",
+      "tags": [
+        "Data Science",
+        "Product",
+        "Finance",
+        "Business-Analyst",
+        "Commercial-Analyst",
+        "Data-Analyst",
+        "Product-Analyst",
+        "Credit-Risk-Analyst"
+      ],
+      "description": "About Tala Tala is the AI-native credit infrastructure that connects global capital to the global majority.",
+      "publishedAt": 1795605696000,
+      "expiresAt": 1800789695000,
+      "salary": "",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/tala/jobs/business-analyst?utm_source=api"
+    },
+    {
       "id": "himalayas:https://himalayas.app/companies/health-loft/jobs/senior-paid-media-sem-manager",
       "title": "Senior Paid Media/ SEM Manager",
       "company": "Health Loft",
@@ -1696,6 +2112,29 @@
       "source": "Himalayas",
       "sourceHome": "https://himalayas.app/",
       "applyUrl": "https://himalayas.app/companies/xperteez-technology/jobs/machine-learning-researcher-remote-contract?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/xperteez-technology/jobs/mathematics-expert-remote-contract-1415751896",
+      "title": "Mathematics Expert | Remote - Contract",
+      "company": "Xperteez Technology",
+      "location": "Worldwide",
+      "category": "Data Science · Mathematics-Expert · Mathematician · Computational-Mathematics · Quantitative-Researcher · Data-Scientist",
+      "tags": [
+        "Data Science",
+        "Mathematics-Expert",
+        "Mathematician",
+        "Computational-Mathematics",
+        "Quantitative-Researcher",
+        "Data-Scientist"
+      ],
+      "description": "Job Description Mathematics Expert Location: Global, fully remote Job Type: Contractor (~15 hours per week) Schedule: Flexible—you can choose the hours and days you work, including weekends if desired as long as you're active.",
+      "publishedAt": 1795585394000,
+      "expiresAt": 1800769393000,
+      "salary": "USD 60–120 hourly",
+      "employmentType": "Contractor",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/xperteez-technology/jobs/mathematics-expert-remote-contract-1415751896?utm_source=api"
     },
     {
       "id": "jobicy:156939",
@@ -1963,36 +2402,6 @@
       "source": "Himalayas",
       "sourceHome": "https://himalayas.app/",
       "applyUrl": "https://himalayas.app/companies/featherless-ai/jobs/machine-learning-engineer-distillation-7150229143?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/featherless-ai/jobs/machine-learning-engineer-multilingual-data-1973275583",
-      "title": "Machine Learning Engineer — Multilingual Data",
-      "company": "Featherless AI",
-      "location": "Worldwide",
-      "category": "Data Science · Developer · Multilingual-AI-Data-Specialist · Machine-Learning-Data-Engineer · Machine-Translation-Engineer · Chinese-(Mandarin)-ML-Data-Specialist · Machine-Learning-Engineer · Data-ML-Engineer · AI-ML-Data-Engineer · Multilingual-AI-Specialist · Machine-Learning-Data-Infrastructure-Engineer · Natural-Language-Processing-Developer · AI-Engineer",
-      "tags": [
-        "Data Science",
-        "Developer",
-        "Multilingual-AI-Data-Specialist",
-        "Machine-Learning-Data-Engineer",
-        "Machine-Translation-Engineer",
-        "Chinese-(Mandarin)-ML-Data-Specialist",
-        "Machine-Learning-Engineer",
-        "Data-ML-Engineer",
-        "AI-ML-Data-Engineer",
-        "Multilingual-AI-Specialist",
-        "Machine-Learning-Data-Infrastructure-Engineer",
-        "Natural-Language-Processing-Developer",
-        "AI-Engineer"
-      ],
-      "description": "We’re looking for a Machine Learning Engineer to own and scale our multilingual data pipeline—from sourcing and curation to evaluation and continuous improvement.",
-      "publishedAt": 1795484498000,
-      "expiresAt": 1800668498000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/featherless-ai/jobs/machine-learning-engineer-multilingual-data-1973275583?utm_source=api"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/featherless-ai/jobs/machine-learning-engineer-ai-architecture-research-3201417307",
@@ -2325,100 +2734,6 @@
       "source": "Himalayas",
       "sourceHome": "https://himalayas.app/",
       "applyUrl": "https://himalayas.app/companies/oportun/jobs/senior-data-scientist-model-risk-management-r14365?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/oportun/jobs/senior-data-scientist-r14369",
-      "title": "Senior Data Scientist (R14369)",
-      "company": "Oportun",
-      "location": "India",
-      "category": "Data Science · Data-Scientist · Machine-Learning-Scientist · Predictive-Modeler · Marketing-Data-Scientist",
-      "tags": [
-        "Data Science",
-        "Data-Scientist",
-        "Machine-Learning-Scientist",
-        "Predictive-Modeler",
-        "Marketing-Data-Scientist"
-      ],
-      "description": "Who We Are Oportun (Nasdaq: OPRT) is a mission-driven financial services company that puts its members' financial goals within reach.",
-      "publishedAt": 1795309943000,
-      "expiresAt": 1800493943000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/oportun/jobs/senior-data-scientist-r14369?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/clera/jobs/expert-talent-pool-agents-and-reinforcement-learning-associate-0-5-years-2870943149",
-      "title": "Expert Talent Pool, Agents and Reinforcement Learning (Associate, 0-5 Years)",
-      "company": "Clera",
-      "location": "Worldwide",
-      "category": "Data Science · AI-Engineering-Associate · AI-Developer-Associate · AI-Agent-Environments-Specialist · Machine-Learning-Associate · AI-ML-Entry-Level-Associate · Machine-Learning-Engineer-Reinforcement-Learning · Reinforcement-Learning-Engineer · AI-Agent-Engineer · AI-Research-Engineer · Applied-AI-Engineer",
-      "tags": [
-        "Data Science",
-        "AI-Engineering-Associate",
-        "AI-Developer-Associate",
-        "AI-Agent-Environments-Specialist",
-        "Machine-Learning-Associate",
-        "AI-ML-Entry-Level-Associate",
-        "Machine-Learning-Engineer-Reinforcement-Learning",
-        "Reinforcement-Learning-Engineer",
-        "AI-Agent-Engineer",
-        "AI-Research-Engineer",
-        "Applied-AI-Engineer"
-      ],
-      "description": "About the Role Join a paid talent pool supporting AI projects focused on agents and reinforcement learning.",
-      "publishedAt": 1795309630000,
-      "expiresAt": 1800493630000,
-      "salary": "USD 35–70 hourly",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/clera/jobs/expert-talent-pool-agents-and-reinforcement-learning-associate-0-5-years-2870943149?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/clario/jobs/senior-bi-engineer",
-      "title": "Senior BI Engineer",
-      "company": "Clario",
-      "location": "India",
-      "category": "Data Science · Business-intelligence-Engineer · Analytics-Engineer · Data-Engineer · Reporting-Engineer",
-      "tags": [
-        "Data Science",
-        "Business-intelligence-Engineer",
-        "Analytics-Engineer",
-        "Data-Engineer",
-        "Reporting-Engineer"
-      ],
-      "description": "At Clario, a part of Thermo Fisher Scientific, we are looking for a Senior BI Engineer to build the dashboards, visualizations, and reports that help our teams make informed business decisions.",
-      "publishedAt": 1795307423000,
-      "expiresAt": 1800491422000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/clario/jobs/senior-bi-engineer?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/ensemble-health-partners/jobs/engineer-ii-data-integration",
-      "title": "Engineer II, Data Integration",
-      "company": "Ensemble Health Partners",
-      "location": "India",
-      "category": "Data Science · Data-Engineer · Data-Integration-Engineer · ETL-Engineer · Analytics-Engineer",
-      "tags": [
-        "Data Science",
-        "Data-Engineer",
-        "Data-Integration-Engineer",
-        "ETL-Engineer",
-        "Analytics-Engineer"
-      ],
-      "description": "Thank you for considering a career at Ensemble Health Partners India!",
-      "publishedAt": 1795304538000,
-      "expiresAt": 1800488538000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/ensemble-health-partners/jobs/engineer-ii-data-integration?utm_source=api"
     }
   ]
 }
