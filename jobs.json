@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-29T20:07:02.464Z",
+  "fetchedAt": "2026-11-30T07:00:41.925Z",
   "sources": [
     "Himalayas",
     "Jobicy",
@@ -8,6 +8,394 @@
   ],
   "failedSources": [],
   "jobs": [
+    {
+      "id": "himalayas:https://himalayas.app/companies/rise-data-labs/jobs/ai-training-implementation-specialist",
+      "title": "AI Training Implementation Specialist",
+      "company": "Rise Data Labs",
+      "location": "Worldwide",
+      "category": "Data Science · AI-Training-and-Implementation-Specialist · AI-Training-Specialist · Data-Annotator · Data-Labeling-Specialist · Machine-Learning-Data-Specialist",
+      "tags": [
+        "Data Science",
+        "AI-Training-and-Implementation-Specialist",
+        "AI-Training-Specialist",
+        "Data-Annotator",
+        "Data-Labeling-Specialist",
+        "Machine-Learning-Data-Specialist"
+      ],
+      "description": "About this opportunity.  About Rise Data Labs Rise Data Labs is a leading AI training and data annotation company that specializes in creating high-quality training data for artificial intelligence systems.",
+      "publishedAt": 1796020887000,
+      "expiresAt": 1801204878000,
+      "salary": "",
+      "employmentType": "Contractor",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/rise-data-labs/jobs/ai-training-implementation-specialist?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/rise-data-labs/jobs/advanced-sciences-phd-expert-ai-training-evaluation",
+      "title": "Advanced Sciences PhD Expert — AI Training & Evaluation",
+      "company": "Rise Data Labs",
+      "location": "Worldwide",
+      "category": "Data Science · AI-Evaluation-Specialist · AI-Training-Specialist · AI-Research-Specialist · Research-Scientist · Quantitative-Researcher",
+      "tags": [
+        "Data Science",
+        "AI-Evaluation-Specialist",
+        "AI-Training-Specialist",
+        "AI-Research-Specialist",
+        "Research-Scientist",
+        "Quantitative-Researcher"
+      ],
+      "description": "About this opportunity.  Rise Data Labs is seeking PhD-trained researchers for AI training and evaluation projects in physics, chemistry, materials science, applied mathematics, computational science, and related fields.",
+      "publishedAt": 1796019541000,
+      "expiresAt": 1801203540000,
+      "salary": "USD 70–150 hourly",
+      "employmentType": "Contractor",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/rise-data-labs/jobs/advanced-sciences-phd-expert-ai-training-evaluation?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/rise-data-labs/jobs/c-ai-training-specialist",
+      "title": "C# AI Training Specialist",
+      "company": "Rise Data Labs",
+      "location": "Worldwide",
+      "category": "Data Science · AI-Training-Specialist · Data-Annotator · AI-Data-Quality-Specialist · C++-Developer · Machine-Learning-Data-Specialist",
+      "tags": [
+        "Data Science",
+        "AI-Training-Specialist",
+        "Data-Annotator",
+        "AI-Data-Quality-Specialist",
+        "C++-Developer",
+        "Machine-Learning-Data-Specialist"
+      ],
+      "description": "About this opportunity.  About Rise Data Labs Rise Data Labs is a leading AI training and data annotation company that specializes in creating high-quality training data for artificial intelligence systems.",
+      "publishedAt": 1796018008000,
+      "expiresAt": 1801202007000,
+      "salary": "",
+      "employmentType": "Contractor",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/rise-data-labs/jobs/c-ai-training-specialist?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/rise-data-labs/jobs/korean-ai-training-specialist",
+      "title": "Korean AI Training Specialist",
+      "company": "Rise Data Labs",
+      "location": "Worldwide",
+      "category": "Data Science · AI-Training-Specialist · Data-Annotator · Data-Quality-Specialist · Korean-Language-Specialist",
+      "tags": [
+        "Data Science",
+        "AI-Training-Specialist",
+        "Data-Annotator",
+        "Data-Quality-Specialist",
+        "Korean-Language-Specialist"
+      ],
+      "description": "About this opportunity.  About Rise Data Labs Rise Data Labs is a leading AI training and data annotation company that specializes in creating high-quality training data for artificial intelligence systems.",
+      "publishedAt": 1796016480000,
+      "expiresAt": 1801200480000,
+      "salary": "",
+      "employmentType": "Contractor",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/rise-data-labs/jobs/korean-ai-training-specialist?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/rise-data-labs/jobs/ai-training-specialist-indonesian-language-expert",
+      "title": "AI Training Specialist - Indonesian Language Expert",
+      "company": "Rise Data Labs",
+      "location": "Worldwide",
+      "category": "Data Science · AI-Training-Specialist · Data-Annotator · AI-Data-Trainer · Data-Labeling-Specialist",
+      "tags": [
+        "Data Science",
+        "AI-Training-Specialist",
+        "Data-Annotator",
+        "AI-Data-Trainer",
+        "Data-Labeling-Specialist"
+      ],
+      "description": "About this opportunity.  About Rise Data Labs Rise Data Labs is a leading AI training and data annotation company that specializes in creating high-quality training data for artificial intelligence systems.",
+      "publishedAt": 1796013605000,
+      "expiresAt": 1801197605000,
+      "salary": "",
+      "employmentType": "Contractor",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/rise-data-labs/jobs/ai-training-specialist-indonesian-language-expert?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/rise-data-labs/jobs/ai-training-specialist-organic-inorganic-chemistry-expert",
+      "title": "AI Training Specialist - Organic & Inorganic Chemistry Expert",
+      "company": "Rise Data Labs",
+      "location": "Worldwide",
+      "category": "Data Science · AI-Training-Specialist · Data-Annotator · Machine-Learning-Data-Specialist · Chemistry-Data-Quality-Analyst",
+      "tags": [
+        "Data Science",
+        "AI-Training-Specialist",
+        "Data-Annotator",
+        "Machine-Learning-Data-Specialist",
+        "Chemistry-Data-Quality-Analyst"
+      ],
+      "description": "About this opportunity.  About Rise Data Labs Rise Data Labs is a leading AI training and data annotation company that specializes in creating high-quality training data for artificial intelligence systems.",
+      "publishedAt": 1796012748000,
+      "expiresAt": 1801196747000,
+      "salary": "",
+      "employmentType": "Contractor",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/rise-data-labs/jobs/ai-training-specialist-organic-inorganic-chemistry-expert?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/rise-data-labs/jobs/ai-training-specialist-data-annotation-expert",
+      "title": "AI Training Specialist - Data Annotation Expert",
+      "company": "Rise Data Labs",
+      "location": "Worldwide",
+      "category": "Data Science · AI-Training-Specialist · Data-Annotator · Data-Quality-Specialist · AI-Data-Trainer · Machine-Learning-Data-Specialist",
+      "tags": [
+        "Data Science",
+        "AI-Training-Specialist",
+        "Data-Annotator",
+        "Data-Quality-Specialist",
+        "AI-Data-Trainer",
+        "Machine-Learning-Data-Specialist"
+      ],
+      "description": "About this opportunity.  About Rise Data Labs Rise Data Labs is a leading AI training and data annotation company that specializes in creating high-quality training data for artificial intelligence systems.",
+      "publishedAt": 1796008058000,
+      "expiresAt": 1801192058000,
+      "salary": "",
+      "employmentType": "Contractor",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/rise-data-labs/jobs/ai-training-specialist-data-annotation-expert?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/rise-data-labs/jobs/bengali-language-ai-training-specialist",
+      "title": "Bengali Language AI Training Specialist",
+      "company": "Rise Data Labs",
+      "location": "Worldwide",
+      "category": "Data Science · AI-Training-Specialist · Data-Annotator · Language-Data-Specialist · AI-Data-Trainer",
+      "tags": [
+        "Data Science",
+        "AI-Training-Specialist",
+        "Data-Annotator",
+        "Language-Data-Specialist",
+        "AI-Data-Trainer"
+      ],
+      "description": "About this opportunity.  About Rise Data Labs Rise Data Labs is a leading AI training and data annotation company that specializes in creating high-quality training data for artificial intelligence systems.",
+      "publishedAt": 1796007847000,
+      "expiresAt": 1801191846000,
+      "salary": "",
+      "employmentType": "Contractor",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/rise-data-labs/jobs/bengali-language-ai-training-specialist?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/vrinda-international/jobs/databricks-technical-platform-architect",
+      "title": "Databricks Technical Platform Architect",
+      "company": "Vrinda International",
+      "location": "India",
+      "category": "Developer · Cloud-Architect · Data-Architect · Platform-Architect · Databricks-Architect · Data-Engineering-Manager",
+      "tags": [
+        "Developer",
+        "Cloud-Architect",
+        "Data-Architect",
+        "Platform-Architect",
+        "Databricks-Architect",
+        "Data-Engineering-Manager"
+      ],
+      "description": "Databricks Technical Platform Architect Summary We are seeking a seasoned Databricks Technical Platform Architect to lead the design and evolution of our enterprise-grade data infrastructure.",
+      "publishedAt": 1796007416000,
+      "expiresAt": 1801191416000,
+      "salary": "",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/vrinda-international/jobs/databricks-technical-platform-architect?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/rise-data-labs/jobs/ai-training-specialist-stem-focus",
+      "title": "AI Training Specialist - STEM Focus",
+      "company": "Rise Data Labs",
+      "location": "Worldwide",
+      "category": "Data Science · AI-Training-Specialist · Data-Annotator · AI-Data-Quality-Specialist · Machine-Learning-Data-Specialist · Data-Labeler",
+      "tags": [
+        "Data Science",
+        "AI-Training-Specialist",
+        "Data-Annotator",
+        "AI-Data-Quality-Specialist",
+        "Machine-Learning-Data-Specialist",
+        "Data-Labeler"
+      ],
+      "description": "About this opportunity.  About Rise Data Labs Rise Data Labs is a leading AI training and data annotation company that specializes in creating high-quality training data for artificial intelligence systems.",
+      "publishedAt": 1796006613000,
+      "expiresAt": 1801190613000,
+      "salary": "",
+      "employmentType": "Contractor",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/rise-data-labs/jobs/ai-training-specialist-stem-focus?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/mercor/jobs/computational-biologist-fully-remote-up-to-110-hr-7115662168",
+      "title": "Computational Biologist - Fully Remote | Up to $110/hr",
+      "company": "Mercor",
+      "location": "India",
+      "category": "Research & Development · Data Science · Bioinformatics-Domain-Expert · Computational-Biologist · Bioinformatics-Scientist · Research-Scientist · Data-Scientist · Computational-Biology",
+      "tags": [
+        "Research & Development",
+        "Data Science",
+        "Bioinformatics-Domain-Expert",
+        "Computational-Biologist",
+        "Bioinformatics-Scientist",
+        "Research-Scientist",
+        "Data-Scientist",
+        "Computational-Biology"
+      ],
+      "description": "About the job Mercor connects elite creative and technical talent with leading AI research labs.",
+      "publishedAt": 1796006069000,
+      "expiresAt": 1797236487000,
+      "salary": "USD 90–110 hourly",
+      "employmentType": "Contractor",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/mercor/jobs/computational-biologist-fully-remote-up-to-110-hr-7115662168?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/mercor/jobs/agent-operations-engineer-fully-remote-upto-500-task-task-based-7547477866",
+      "title": "Agent Operations Engineer - Fully Remote | Upto $500/task Task based",
+      "company": "Mercor",
+      "location": "India",
+      "category": "Data Science · Developer · Agent-Engineer · AI-Engineer · LLM-Engineer · Machine-Learning-Engineer · Site-Reliability-Engineer",
+      "tags": [
+        "Data Science",
+        "Developer",
+        "Agent-Engineer",
+        "AI-Engineer",
+        "LLM-Engineer",
+        "Machine-Learning-Engineer",
+        "Site-Reliability-Engineer"
+      ],
+      "description": "About the job Mercor connects elite creative and technical talent with leading AI research labs.",
+      "publishedAt": 1796006062000,
+      "expiresAt": 1800581084000,
+      "salary": "USD 100–500 hourly",
+      "employmentType": "Contractor",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/mercor/jobs/agent-operations-engineer-fully-remote-upto-500-task-task-based-7547477866?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/vrinda-international/jobs/business-intelligence-bi-specialist",
+      "title": "Business Intelligence (BI) Specialist",
+      "company": "Vrinda International",
+      "location": "India",
+      "category": "Data Science · Developer · Business-Intelligence-Specialist · Business-Intelligence-Analyst · Data-Analytics-Specialist · ETL-Developer · Data-Warehouse-Specialist",
+      "tags": [
+        "Data Science",
+        "Developer",
+        "Business-Intelligence-Specialist",
+        "Business-Intelligence-Analyst",
+        "Data-Analytics-Specialist",
+        "ETL-Developer",
+        "Data-Warehouse-Specialist"
+      ],
+      "description": "Business Intelligence (BI) Specialist Summary We are seeking an experienced Business Intelligence (BI) Specialist to drive data-driven decision-making within our IT Services sector.",
+      "publishedAt": 1796003179000,
+      "expiresAt": 1801187178000,
+      "salary": "",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/vrinda-international/jobs/business-intelligence-bi-specialist?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/rise-data-labs/jobs/vietnamese-linguistic-ai-training-specialist",
+      "title": "Vietnamese Linguistic AI Training Specialist",
+      "company": "Rise Data Labs",
+      "location": "Worldwide",
+      "category": "Data Science · AI-Training-Specialist · AI-Language-Specialist · Data-Annotator · AI-Data-Quality-Specialist · Language-Data-Specialist",
+      "tags": [
+        "Data Science",
+        "AI-Training-Specialist",
+        "AI-Language-Specialist",
+        "Data-Annotator",
+        "AI-Data-Quality-Specialist",
+        "Language-Data-Specialist"
+      ],
+      "description": "About this opportunity.  About Rise Data Labs Rise Data Labs is a leading AI training and data annotation company that specializes in creating high-quality training data for artificial intelligence systems.",
+      "publishedAt": 1796001923000,
+      "expiresAt": 1801185922000,
+      "salary": "",
+      "employmentType": "Contractor",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/rise-data-labs/jobs/vietnamese-linguistic-ai-training-specialist?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/rise-data-labs/jobs/structural-engineering-ai-training-specialist",
+      "title": "Structural Engineering AI Training Specialist",
+      "company": "Rise Data Labs",
+      "location": "Worldwide",
+      "category": "Data Science · AI-Training-Specialist · Data-Annotator · Data-Labeler",
+      "tags": [
+        "Data Science",
+        "AI-Training-Specialist",
+        "Data-Annotator",
+        "Data-Labeler"
+      ],
+      "description": "About this opportunity.  About Rise Data Labs Rise Data Labs is a leading AI training and data annotation company that specializes in creating high-quality training data for artificial intelligence systems.",
+      "publishedAt": 1796000314000,
+      "expiresAt": 1801184313000,
+      "salary": "",
+      "employmentType": "Contractor",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/rise-data-labs/jobs/structural-engineering-ai-training-specialist?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/rise-data-labs/jobs/nuclear-engineering-ai-training-specialist",
+      "title": "Nuclear Engineering AI Training Specialist",
+      "company": "Rise Data Labs",
+      "location": "Worldwide",
+      "category": "Data Science · AI-Training-Specialist · Nuclear-Engineering-Specialist · Data-Annotator · Machine-Learning-Data-Specialist",
+      "tags": [
+        "Data Science",
+        "AI-Training-Specialist",
+        "Nuclear-Engineering-Specialist",
+        "Data-Annotator",
+        "Machine-Learning-Data-Specialist"
+      ],
+      "description": "About this opportunity.  About Rise Data Labs Rise Data Labs is a leading AI training and data annotation company that specializes in creating high-quality training data for artificial intelligence systems.",
+      "publishedAt": 1795997801000,
+      "expiresAt": 1801181801000,
+      "salary": "",
+      "employmentType": "Contractor",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/rise-data-labs/jobs/nuclear-engineering-ai-training-specialist?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/vrinda-international/jobs/technical-data-steward",
+      "title": "Technical Data Steward",
+      "company": "Vrinda International",
+      "location": "India",
+      "category": "Data Science · Data-Steward · Data-Governance-Analyst · Data-Management-Specialist · Data-Quality-Analyst · Data-Catalog-Manager",
+      "tags": [
+        "Data Science",
+        "Data-Steward",
+        "Data-Governance-Analyst",
+        "Data-Management-Specialist",
+        "Data-Quality-Analyst",
+        "Data-Catalog-Manager"
+      ],
+      "description": "Summary We are seeking a skilled Technical Data Steward to join our IT Services division.",
+      "publishedAt": 1795985684000,
+      "expiresAt": 1801169684000,
+      "salary": "",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/vrinda-international/jobs/technical-data-steward?utm_source=api"
+    },
     {
       "id": "himalayas:https://himalayas.app/companies/highlevel/jobs/sr-product-analyst-agency-operating-system",
       "title": "Sr. Product Analyst - Agency Operating System",
@@ -78,33 +466,6 @@
       "applyUrl": "https://himalayas.app/companies/inv/jobs/stem-specialist-fluent-in-hindi-roman-script-ai-trainer?utm_source=api"
     },
     {
-      "id": "himalayas:https://himalayas.app/companies/pradeepit-consulting-services-pvt-ltd/jobs/freelancer-business-analyst-for-google-cloud-platform",
-      "title": "Freelancer Business Analyst for Google Cloud Platform",
-      "company": "PradeepIT Consulting Services Pvt Ltd",
-      "location": "India",
-      "category": "Data Science · Business-Analyst · Data-Analyst · Business-Intelligence-Analyst · Analytics-Consultant · Data-Scientist · Google-Cloud-Business-Analyst · Freelance-Business-Analyst · Cloud-Business-Analyst · Cloud-Business-Analysis",
-      "tags": [
-        "Data Science",
-        "Business-Analyst",
-        "Data-Analyst",
-        "Business-Intelligence-Analyst",
-        "Analytics-Consultant",
-        "Data-Scientist",
-        "Google-Cloud-Business-Analyst",
-        "Freelance-Business-Analyst",
-        "Cloud-Business-Analyst",
-        "Cloud-Business-Analysis"
-      ],
-      "description": "Job description Skill & Role Fitment : Statistics & SQL : - Need to have a technical bent of mind or past Data/ BI analyst experience.",
-      "publishedAt": 1795971974000,
-      "expiresAt": 1801155974000,
-      "salary": "",
-      "employmentType": "Contractor",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/pradeepit-consulting-services-pvt-ltd/jobs/freelancer-business-analyst-for-google-cloud-platform?utm_source=api"
-    },
-    {
       "id": "himalayas:https://himalayas.app/companies/bcd-travel/jobs/business-analyst-in-india-virtual-apac",
       "title": "Business Analyst (IN, India, Virtual, APAC)",
       "company": "BCD Travel",
@@ -145,6 +506,30 @@
       "source": "Himalayas",
       "sourceHome": "https://himalayas.app/",
       "applyUrl": "https://himalayas.app/companies/centurylink/jobs/lead-ai-engineer-consultant-india-home-in-560094?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/foundever/jobs/conversational-ai-engineer-remote-any-location-in",
+      "title": "Conversational AI Engineer (Remote, Any Location, IN)",
+      "company": "Foundever",
+      "location": "India",
+      "category": "Data Science · Developer · Conversational-AI-Engineer · AI-Engineer · Machine-Learning-Engineer · Chatbot-Developer · Voice-AI-Engineer",
+      "tags": [
+        "Data Science",
+        "Developer",
+        "Conversational-AI-Engineer",
+        "AI-Engineer",
+        "Machine-Learning-Engineer",
+        "Chatbot-Developer",
+        "Voice-AI-Engineer"
+      ],
+      "description": "The Conversational AI Engineer (CAI) is responsible for developing and deploying Conversational AI solutions: chatbots and voicebots, using LLMs, Agentic AI, and NLU models.",
+      "publishedAt": 1795970542000,
+      "expiresAt": 1799775000000,
+      "salary": "",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/foundever/jobs/conversational-ai-engineer-remote-any-location-in?utm_source=api"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/nttdata/jobs/security-control-review-compliance-specialist-remote-up-in",
@@ -192,77 +577,6 @@
       "applyUrl": "https://himalayas.app/companies/nttdata/jobs/grc-security-specialist-remote-ka-in?utm_source=api"
     },
     {
-      "id": "himalayas:https://himalayas.app/companies/inv/jobs/html-coding-specialist-ai-trainer",
-      "title": "HTML Coding Specialist - AI Trainer",
-      "company": "Invisible Technologies",
-      "location": "India",
-      "category": "Data Science · Developer · Coding-Specialist · AI-Trainer · Software-Engineer · Front-End-Developer",
-      "tags": [
-        "Data Science",
-        "Developer",
-        "Coding-Specialist",
-        "AI-Trainer",
-        "Software-Engineer",
-        "Front-End-Developer"
-      ],
-      "description": "Are you a coding expert fluent in HTML eager to shape the future of AI?",
-      "publishedAt": 1795959281000,
-      "expiresAt": 1801143280000,
-      "salary": "USD 6–65 hourly",
-      "employmentType": "Contractor",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/inv/jobs/html-coding-specialist-ai-trainer?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/inv/jobs/coding-specialist-fluent-in-hindi-ai-trainer",
-      "title": "Coding Specialist (Fluent in Hindi) - AI Trainer",
-      "company": "Invisible Technologies",
-      "location": "India",
-      "category": "Developer · Data Science · Content Creator · Software-Engineer · Software-Developer · AI-Trainer · Technical-Writer",
-      "tags": [
-        "Developer",
-        "Data Science",
-        "Content Creator",
-        "Software-Engineer",
-        "Software-Developer",
-        "AI-Trainer",
-        "Technical-Writer"
-      ],
-      "description": "Are you a coding expert fluent in Hindi eager to shape the future of AI?",
-      "publishedAt": 1795958052000,
-      "expiresAt": 1801142051000,
-      "salary": "USD 8–65 hourly",
-      "employmentType": "Contractor",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/inv/jobs/coding-specialist-fluent-in-hindi-ai-trainer?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/inv/jobs/coding-specialist-fluent-in-marathi-ai-trainer",
-      "title": "Coding Specialist (Fluent in Marathi) – AI Trainer",
-      "company": "Invisible Technologies",
-      "location": "India",
-      "category": "Data Science · Developer · Content Creator · Coding-Specialist · AI-Trainer · Software-Engineer · Technical-Writer",
-      "tags": [
-        "Data Science",
-        "Developer",
-        "Content Creator",
-        "Coding-Specialist",
-        "AI-Trainer",
-        "Software-Engineer",
-        "Technical-Writer"
-      ],
-      "description": "Are you a coding expert fluent in Marathi eager to shape the future of AI?",
-      "publishedAt": 1795956555000,
-      "expiresAt": 1801140554000,
-      "salary": "USD 8–65 hourly",
-      "employmentType": "Contractor",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/inv/jobs/coding-specialist-fluent-in-marathi-ai-trainer?utm_source=api"
-    },
-    {
       "id": "himalayas:https://himalayas.app/companies/inv/jobs/financial-compliance-specialist-india-freelance-ai-trainer-project",
       "title": "Financial Compliance Specialist (India)  – Freelance AI Trainer Project",
       "company": "Invisible Technologies",
@@ -285,53 +599,6 @@
       "source": "Himalayas",
       "sourceHome": "https://himalayas.app/",
       "applyUrl": "https://himalayas.app/companies/inv/jobs/financial-compliance-specialist-india-freelance-ai-trainer-project?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/inv/jobs/coding-specialist-fluent-in-hindi-roman-script-ai-trainer",
-      "title": "Coding Specialist (Fluent in Hindi - Roman Script) - AI Trainer",
-      "company": "Invisible Technologies",
-      "location": "India",
-      "category": "Data Science · Developer · Coding-Specialist · AI-Trainer · Software-Engineer · Software-Developer",
-      "tags": [
-        "Data Science",
-        "Developer",
-        "Coding-Specialist",
-        "AI-Trainer",
-        "Software-Engineer",
-        "Software-Developer"
-      ],
-      "description": "Are you a coding expert fluent in Hindi (Roman Script) eager to shape the future of AI?",
-      "publishedAt": 1795949609000,
-      "expiresAt": 1801133608000,
-      "salary": "USD 8–65 hourly",
-      "employmentType": "Contractor",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/inv/jobs/coding-specialist-fluent-in-hindi-roman-script-ai-trainer?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/inv/jobs/javascript-coding-specialist-freelance-ai-trainer-project",
-      "title": "JavaScript Coding Specialist - Freelance AI Trainer Project",
-      "company": "Invisible Technologies",
-      "location": "India",
-      "category": "Developer · Data Science · Coding-Specialist · JavaScript-Developer · Software-Engineer · AI-Trainer · Software-Developer",
-      "tags": [
-        "Developer",
-        "Data Science",
-        "Coding-Specialist",
-        "JavaScript-Developer",
-        "Software-Engineer",
-        "AI-Trainer",
-        "Software-Developer"
-      ],
-      "description": "Are you a coding expert fluent in JavaScript eager to shape the future of AI?",
-      "publishedAt": 1795946069000,
-      "expiresAt": 1801130069000,
-      "salary": "USD 8–65 hourly",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/inv/jobs/javascript-coding-specialist-freelance-ai-trainer-project?utm_source=api"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/rws-group/jobs/search-engine-evaluator-english-india",
@@ -804,32 +1071,6 @@
       "applyUrl": "https://himalayas.app/companies/revenuebase-inc/jobs/data-engineer-8143421320?utm_source=api"
     },
     {
-      "id": "himalayas:https://himalayas.app/companies/mercor/jobs/econometrics-specialist-fully-remote-upto-55-hr-889275728",
-      "title": "Econometrics Specialist - Fully Remote | Upto $55/hr",
-      "company": "mercor",
-      "location": "India",
-      "category": "Data Science · Econometrics · Statistical-Analysis · Economics-Research · AI-Evaluation · Data-Science · Data-Scientist · Actuarial-Analyst · Health-Economics-Analyst",
-      "tags": [
-        "Data Science",
-        "Econometrics",
-        "Statistical-Analysis",
-        "Economics-Research",
-        "AI-Evaluation",
-        "Data-Science",
-        "Data-Scientist",
-        "Actuarial-Analyst",
-        "Health-Economics-Analyst"
-      ],
-      "description": "About the job Mercor connects elite creative and technical talent with leading AI research labs.",
-      "publishedAt": 1795826229000,
-      "expiresAt": 1797477834000,
-      "salary": "USD 45–55 hourly",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/mercor/jobs/econometrics-specialist-fully-remote-upto-55-hr-889275728?utm_source=api"
-    },
-    {
       "id": "himalayas:https://himalayas.app/companies/fouress-synergy/jobs/technical-assistant-business-analyst",
       "title": "Technical Assistant Business Analyst",
       "company": "FOURESS SYNERGY",
@@ -923,6 +1164,26 @@
       "applyUrl": "https://himalayas.app/companies/xperteez-technology/jobs/phd-scientist-stem-expert?utm_source=api"
     },
     {
+      "id": "himalayas:https://himalayas.app/companies/xperteez-technology/jobs/ml-engineer-msc-or-phd-remote-contract-5769076085",
+      "title": "🌎 ML Engineer (MSc. or PhD), Remote- Contract",
+      "company": "Xperteez Technology",
+      "location": "Worldwide",
+      "category": "Data Science · Machine-Learning-Engineer · AI-Engineer",
+      "tags": [
+        "Data Science",
+        "Machine-Learning-Engineer",
+        "AI-Engineer"
+      ],
+      "description": "Role TItle: Senior ML Engineer (MSc.  or PhD) Location: Global, fully remote Job Type: Contract(~15 hours per week) Schedule: Flexible—you choose the hours and days you work, including weekends if desired We are looking for highly skilled Machine Learning Experts to contribute to an AI training project involving model development, training and inference systems, numerical computing, performance optimization, and Python.",
+      "publishedAt": 1795825306000,
+      "expiresAt": 1799607045000,
+      "salary": "USD 60–120 hourly",
+      "employmentType": "Contractor",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/xperteez-technology/jobs/ml-engineer-msc-or-phd-remote-contract-5769076085?utm_source=api"
+    },
+    {
       "id": "himalayas:https://himalayas.app/companies/xperteez-technology/jobs/stem-expert-biology-bioinformatics-phd-remote-contract",
       "title": "🌎 STEM Expert – Biology & Bioinformatics (PhD), Remote- Contract",
       "company": "Xperteez Technology",
@@ -991,73 +1252,6 @@
       "applyUrl": "https://himalayas.app/companies/xperteez-technology/jobs/ai-trainer-ml-engineering-remote-contract-9859197544?utm_source=api"
     },
     {
-      "id": "himalayas:https://himalayas.app/companies/rws-group/jobs/ai-data-specialist-hindi",
-      "title": "AI Data Specialist - Hindi",
-      "company": "RWS Group",
-      "location": "India",
-      "category": "Data Science · AI-Data-Specialist · Data-Annotator · Data-Labeling-Specialist · AI-Training-Data-Specialist · Language-Specialist",
-      "tags": [
-        "Data Science",
-        "AI-Data-Specialist",
-        "Data-Annotator",
-        "Data-Labeling-Specialist",
-        "AI-Training-Data-Specialist",
-        "Language-Specialist"
-      ],
-      "description": "We are looking for AIData Specialists to support the improvement of AI-generated content in Hindi.",
-      "publishedAt": 1795825175000,
-      "expiresAt": 1800218827000,
-      "salary": "USD 5–5 hourly",
-      "employmentType": "Contractor",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/rws-group/jobs/ai-data-specialist-hindi?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/evb/jobs/ml-engineer",
-      "title": "ML Engineer",
-      "company": "EVB",
-      "location": "Worldwide",
-      "category": "Data Science · Machine-Learning-Engineer · AI-Engineer · Machine-Learning-Systems-Engineer · MLOps-Engineer",
-      "tags": [
-        "Data Science",
-        "Machine-Learning-Engineer",
-        "AI-Engineer",
-        "Machine-Learning-Systems-Engineer",
-        "MLOps-Engineer"
-      ],
-      "description": "• Senior ML Engineer • Pay: $60–$120/hour • Location: Global, fully remote • Job Type: Contractor (~15 hours per week) • Schedule: Flexible—you choose the hours and days you work, including weekends if desired We are looking for highly skilled Machine Learning Experts to contribute to an AI training project involving model development, training and inference systems, numerical computing, performance optimization, and Python.",
-      "publishedAt": 1795825174000,
-      "expiresAt": 1800224055000,
-      "salary": "USD 60–120 hourly",
-      "employmentType": "Contractor",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/evb/jobs/ml-engineer?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/mercor/jobs/ai-researcher-fully-remote-upto-120-hr",
-      "title": "AI Researcher - Fully Remote | Upto $120/hr",
-      "company": "mercor",
-      "location": "India",
-      "category": "AI-Researcher · Machine-Learning-Research-Scientist · LLM-Research-Scientist · Computer-Vision-Researcher · AI-Research-Scientist",
-      "tags": [
-        "AI-Researcher",
-        "Machine-Learning-Research-Scientist",
-        "LLM-Research-Scientist",
-        "Computer-Vision-Researcher",
-        "AI-Research-Scientist"
-      ],
-      "description": "About the job Mercor connects elite creative and technical talent with leading AI research labs.",
-      "publishedAt": 1795825153000,
-      "expiresAt": 1800215977000,
-      "salary": "USD 100–120 hourly",
-      "employmentType": "Contractor",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/mercor/jobs/ai-researcher-fully-remote-upto-120-hr?utm_source=api"
-    },
-    {
       "id": "himalayas:https://himalayas.app/companies/xperteez-technology/jobs/competitive-data-scientist-kaggle-remote-contract-2855638543",
       "title": "Competitive Data Scientist (Kaggle) | Remote - Contract",
       "company": "Xperteez Technology",
@@ -1099,27 +1293,6 @@
       "source": "Himalayas",
       "sourceHome": "https://himalayas.app/",
       "applyUrl": "https://himalayas.app/companies/xperteez-technology/jobs/competitive-data-scientist-kaggle-remote?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/xperteez-technology/jobs/ml-engineer-remote-contract-627126483",
-      "title": "🌍 ML Engineer, Remote- Contract",
-      "company": "Xperteez Technology",
-      "location": "Worldwide",
-      "category": "Data Science · Machine-Learning-Engineer · AI-Engineer · Contract-ML-Engineer",
-      "tags": [
-        "Data Science",
-        "Machine-Learning-Engineer",
-        "AI-Engineer",
-        "Contract-ML-Engineer"
-      ],
-      "description": "Role Title: Senior ML Engineer Location: Global, fully remote Job Type: Contract (~15 hours per week) Schedule: Flexible—you choose the hours and days you work, including weekends if desired We are looking for highly skilled Machine Learning Experts to contribute to an AI training project involving model development, training and inference systems, numerical computing, performance optimization, and Python.",
-      "publishedAt": 1795825122000,
-      "expiresAt": 1800330630000,
-      "salary": "USD 60–120 hourly",
-      "employmentType": "Contractor",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/xperteez-technology/jobs/ml-engineer-remote-contract-627126483?utm_source=api"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/xperteez-technology/jobs/computational-bioscience-expert-python-remote-contract",
@@ -1442,6 +1615,29 @@
       "applyUrl": "https://himalayas.app/companies/xperteez-technology/jobs/ai-trainer-ml-engineering-remote-contract-5241233149?utm_source=api"
     },
     {
+      "id": "himalayas:https://himalayas.app/companies/platinumlist/jobs/lead-ai-engineer-full-stack",
+      "title": "Lead AI Engineer (Full-Stack)",
+      "company": "Platinumlist",
+      "location": "India",
+      "category": "Data Science · Developer · AI-Engineer · Full-Stack-Engineer · Software-Engineer · Web-Developer",
+      "tags": [
+        "Data Science",
+        "Developer",
+        "AI-Engineer",
+        "Full-Stack-Engineer",
+        "Software-Engineer",
+        "Web-Developer"
+      ],
+      "description": "About Us:Platinumlist. net, a pioneering leader in the online event guide and ticketing solution industry, has been revolutionizing the event landscape in the Gulf region since 2009.",
+      "publishedAt": 1795786030000,
+      "expiresAt": 1800967429000,
+      "salary": "",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/platinumlist/jobs/lead-ai-engineer-full-stack?utm_source=api"
+    },
+    {
       "id": "himalayas:https://himalayas.app/companies/wns-global-services/jobs/consultant-genai-application-development",
       "title": "Consultant - GenAI Application Development",
       "company": "WNS Global Services",
@@ -1464,6 +1660,30 @@
       "source": "Himalayas",
       "sourceHome": "https://himalayas.app/",
       "applyUrl": "https://himalayas.app/companies/wns-global-services/jobs/consultant-genai-application-development?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/berry-virtual-medvirtual-ai-virtual/jobs/ai-forward-deployed-engineer",
+      "title": "AI Forward Deployed Engineer",
+      "company": "Berry Virtual | MedVirtual | AI Virtual",
+      "location": "Colombia, Honduras, India, Mexico, Philippines",
+      "category": "Developer · Data Science · Forward-Deployed-AI-Engineer · Forward-Deployed-Engineer · AI-Engineer · Software-Engineer · Client-Solutions-Engineering",
+      "tags": [
+        "Developer",
+        "Data Science",
+        "Forward-Deployed-AI-Engineer",
+        "Forward-Deployed-Engineer",
+        "AI-Engineer",
+        "Software-Engineer",
+        "Client-Solutions-Engineering"
+      ],
+      "description": "Key Responsibilities: • Build and deploy custom simulation solutions directly with clients • Develop Java-based applications to meet specific business needs • Own end-to-end delivery — from client requirements gathering through production deployment • Integrate large-scale data into simulation and AI frameworks • Collaborate with the core engineering team on architecture decisions for the simulation platform • Work directly with client stakeholders across all levels, from technical teams to executives • Rapidly prototype and iterate solutions based on real client feedback • Drive projects from initial idea through deployment with a high degree of autonomy Requirements Must-Have • MSc or higher in Computer Science or an AI-related field • Ability to work directly with clients, translating business needs into technical solutions • Strong Java proficiency • Working knowledge of Python for data processing and analysis • Experience with large-scale data processing and integration • Strong problem-solving skills applied to complex technical challenges • Comfort operating in a dynamic environment with evolving requirements • 1–2 years of relevant post-university experience Nice-to-Have • C++ experience for performance-critical components • Background in supply chain, logistics, or operations research • Experience with simulation frameworks or modeling tools • Fintech or quantitative analysis experience • Prior client-facing technical consulting experience • Experience working in a law firm, legal operations, or legal tech environment • Hands-on experience with AI tools such as LLMs (e.",
+      "publishedAt": 1795779217000,
+      "expiresAt": 1800963217000,
+      "salary": "",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/berry-virtual-medvirtual-ai-virtual/jobs/ai-forward-deployed-engineer?utm_source=api"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/corporate-web-solutions/jobs/data-science-intern",
@@ -1509,6 +1729,32 @@
       "source": "Himalayas",
       "sourceHome": "https://himalayas.app/",
       "applyUrl": "https://himalayas.app/companies/adfolks/jobs/azure-ai-engineer?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/refold-ai/jobs/senior-ai-engineer-8135590082",
+      "title": "Senior AI Engineer",
+      "company": "Refold AI",
+      "location": "India",
+      "category": "Data Science · AI-Engineer · AI-Engineering · Senior-Lead-AI-Engineer · Artificial-Intelligence-Engineer · AI-ML-Engineer · Software-AI-Engineer · Applied-AI-Engineer · AI-Developer",
+      "tags": [
+        "Data Science",
+        "AI-Engineer",
+        "AI-Engineering",
+        "Senior-Lead-AI-Engineer",
+        "Artificial-Intelligence-Engineer",
+        "AI-ML-Engineer",
+        "Software-AI-Engineer",
+        "Applied-AI-Engineer",
+        "AI-Developer"
+      ],
+      "description": "About Refold AI Refold AI is the AI integration platform built for agents, made for modern SaaS companies that need to ship enterprise integrations at scale.",
+      "publishedAt": 1795751681000,
+      "expiresAt": 1800935680000,
+      "salary": "",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/refold-ai/jobs/senior-ai-engineer-8135590082?utm_source=api"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/clera/jobs/expert-talent-pool-data-operations-expert-5-years-8810923038",
@@ -1564,6 +1810,29 @@
       "source": "Himalayas",
       "sourceHome": "https://himalayas.app/",
       "applyUrl": "https://himalayas.app/companies/featherless-ai/jobs/ai-researcher-training-optimization-6061609945?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/clera/jobs/expert-talent-pool-evals-and-benchmarks-497002310",
+      "title": "Expert Talent Pool, Evals and Benchmarks",
+      "company": "Clera",
+      "location": "Worldwide",
+      "category": "Data Science · Expert-Evaluations-and-Benchmarking · Talent-Evaluation · AI-Evaluator · AI-Evaluation · Evaluation-Engineer",
+      "tags": [
+        "Data Science",
+        "Expert-Evaluations-and-Benchmarking",
+        "Talent-Evaluation",
+        "AI-Evaluator",
+        "AI-Evaluation",
+        "Evaluation-Engineer"
+      ],
+      "description": "About the Role Join a network of senior evaluation experts working on AI model benchmarks and assessments.",
+      "publishedAt": 1795747076000,
+      "expiresAt": 1800931076000,
+      "salary": "USD 75–175 hourly",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/clera/jobs/expert-talent-pool-evals-and-benchmarks-497002310?utm_source=api"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/featherless-ai/jobs/ai-researcher-ai-architecture-research-2050821999",
@@ -1643,6 +1912,36 @@
       "applyUrl": "https://himalayas.app/companies/featherless-ai/jobs/ai-researcher-inference-optimization-969095101?utm_source=api"
     },
     {
+      "id": "himalayas:https://himalayas.app/companies/clera/jobs/technical-co-founder-ai-agents-3876101967",
+      "title": "Technical Co-Founder (AI Agents)",
+      "company": "Clera",
+      "location": "Worldwide",
+      "category": "Developer · Data Science · Technical-Cofounder · AI-Agents-Engineer · AI-Co-Founder · AI-Engineering-Co-Founder · AI-Agent-Engineer · Founding-AI-Engineer · AI-Agents-Developer · Co-Founder-and-CEO-AI-Technology · AI-Agent-Developer · Co-Founder-and-CTO · AI-Engineer",
+      "tags": [
+        "Developer",
+        "Data Science",
+        "Technical-Cofounder",
+        "AI-Agents-Engineer",
+        "AI-Co-Founder",
+        "AI-Engineering-Co-Founder",
+        "AI-Agent-Engineer",
+        "Founding-AI-Engineer",
+        "AI-Agents-Developer",
+        "Co-Founder-and-CEO-AI-Technology",
+        "AI-Agent-Developer",
+        "Co-Founder-and-CTO",
+        "AI-Engineer"
+      ],
+      "description": "About the Role Join an early-stage AI venture as a technical co-founder and build an AI assistant that completes real tasks with human support.",
+      "publishedAt": 1795738048000,
+      "expiresAt": 1800922047000,
+      "salary": "USD 2,00,000–3,00,000 annual",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/clera/jobs/technical-co-founder-ai-agents-3876101967?utm_source=api"
+    },
+    {
       "id": "himalayas:https://himalayas.app/companies/perkinelmer/jobs/data-analyst",
       "title": "Data Analyst",
       "company": "PerkinElmer",
@@ -1710,30 +2009,6 @@
       "applyUrl": "https://himalayas.app/companies/porch-group/jobs/senior-data-scientist-2341708170?utm_source=api"
     },
     {
-      "id": "himalayas:https://himalayas.app/companies/delta-exchange/jobs/quantitative-researcher-mft",
-      "title": "Quantitative Researcher - MFT",
-      "company": "Delta Exchange",
-      "location": "India",
-      "category": "Marketing · Quantitative-Researcher · Quantitative-Analyst · Finance-Researcher · Research-Analyst · Quantitative-Research-Scientist · Quantitative-Scientist",
-      "tags": [
-        "Marketing",
-        "Quantitative-Researcher",
-        "Quantitative-Analyst",
-        "Finance-Researcher",
-        "Research-Analyst",
-        "Quantitative-Research-Scientist",
-        "Quantitative-Scientist"
-      ],
-      "description": "About Delta Exchange: Delta Exchange is a leading digital asset derivatives exchange founded in 2018.",
-      "publishedAt": 1795711926000,
-      "expiresAt": 1800895926000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/delta-exchange/jobs/quantitative-researcher-mft?utm_source=api"
-    },
-    {
       "id": "himalayas:https://himalayas.app/companies/arthan/jobs/manager-data-and-analytics",
       "title": "Manager - Data and Analytics",
       "company": "Arthan",
@@ -1795,6 +2070,28 @@
       "source": "Himalayas",
       "sourceHome": "https://himalayas.app/",
       "applyUrl": "https://himalayas.app/companies/clearwater-analytics/jobs/lead-client-servicing-associate?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/newsweek/jobs/ai-engineer-5371376589",
+      "title": "AI Engineer",
+      "company": "Newsweek",
+      "location": "India",
+      "category": "Developer · Front-End-Software-Engineer · Frontend-Engineer · Front-End-Developer · Web-Developer",
+      "tags": [
+        "Developer",
+        "Front-End-Software-Engineer",
+        "Frontend-Engineer",
+        "Front-End-Developer",
+        "Web-Developer"
+      ],
+      "description": "Newsweek is the global media organization that has earned audience time and trust for more than 90 years.",
+      "publishedAt": 1795682652000,
+      "expiresAt": 1800866652000,
+      "salary": "",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/newsweek/jobs/ai-engineer-5371376589?utm_source=api"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/alphasense/jobs/content-support-analyst-ii",
@@ -2083,6 +2380,29 @@
       "applyUrl": "https://himalayas.app/companies/harris/jobs/sr-tax-analyst-us-tax-analyst?utm_source=api"
     },
     {
+      "id": "himalayas:https://himalayas.app/companies/datacolor-ai/jobs/forward-deployed-engineer",
+      "title": "Forward Deployed Engineer",
+      "company": "Datacolor.ai",
+      "location": "India",
+      "category": "Developer · Data Science · Forward-Deployed-Engineer · Data-Engineer · Cloud-Data-Engineer · BigQuery-Engineer",
+      "tags": [
+        "Developer",
+        "Data Science",
+        "Forward-Deployed-Engineer",
+        "Data-Engineer",
+        "Cloud-Data-Engineer",
+        "BigQuery-Engineer"
+      ],
+      "description": "Category: Technology Location: India This is remote.",
+      "publishedAt": 1795636523000,
+      "expiresAt": 1800820522000,
+      "salary": "",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/datacolor-ai/jobs/forward-deployed-engineer?utm_source=api"
+    },
+    {
       "id": "himalayas:https://himalayas.app/companies/indigo-vc/jobs/acquisition-executive-roblox-games",
       "title": "Acquisition Executive (Roblox Games)",
       "company": "Indigo VC",
@@ -2131,6 +2451,33 @@
       "source": "Himalayas",
       "sourceHome": "https://himalayas.app/",
       "applyUrl": "https://himalayas.app/companies/xperteez-technology/jobs/applied-scientists-machine-learning-remote-contract?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/micro1/jobs/principal-research-scientist-computer-science-computational-physics-7478713262",
+      "title": "Principal Research Scientist (Computer Science / Computational Physics)",
+      "company": "micro1",
+      "location": "Worldwide",
+      "category": "Data Science · Research & Development · Research-Scientist · Computational-Scientist · Computational-Physics-Specialist · HPC-Computational-Scientist · Computational-Physics-Developer · Research-Physicist · R&D-Engineer · AI-Research-Engineer",
+      "tags": [
+        "Data Science",
+        "Research & Development",
+        "Research-Scientist",
+        "Computational-Scientist",
+        "Computational-Physics-Specialist",
+        "HPC-Computational-Scientist",
+        "Computational-Physics-Developer",
+        "Research-Physicist",
+        "R&D-Engineer",
+        "AI-Research-Engineer"
+      ],
+      "description": "Role Title: Principal Research Scientist (Computer Science / Computational Physics) Role Type: Contractor (flexible, Part-Time or Full-Time) Location: Remote micro1 is engaging Principal Research Scientist (Computer Science / Computational Physics)s to contribute to an advanced customer project at the intersection of computational theory and AI.",
+      "publishedAt": 1795612863000,
+      "expiresAt": 1800796862000,
+      "salary": "USD 100–400 hourly",
+      "employmentType": "Contractor",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/micro1/jobs/principal-research-scientist-computer-science-computational-physics-7478713262?utm_source=api"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/micro1/jobs/research-scientist-computer-science-computational-physics-5638297265",
@@ -2369,6 +2716,28 @@
       "applyUrl": "https://himalayas.app/companies/yum-brands/jobs/business-intelligence-analyst-i?utm_source=api"
     },
     {
+      "id": "himalayas:https://himalayas.app/companies/quilr-inc/jobs/solutions-engineer-ai-identity-data-security",
+      "title": "Solutions Engineer (AI, Identity & Data Security)",
+      "company": "Quilr Inc.",
+      "location": "India",
+      "category": "Sales · Developer · Sales-Engineer · Security-Solutions-Engineer · Solutions-Engineer",
+      "tags": [
+        "Sales",
+        "Developer",
+        "Sales-Engineer",
+        "Security-Solutions-Engineer",
+        "Solutions-Engineer"
+      ],
+      "description": "About WhiteMatter WhiteMatter is the first agent-native company that secures and operationalizes the agentic enterprise across the entire agent lifecycle.",
+      "publishedAt": 1795515605000,
+      "expiresAt": 1800699604000,
+      "salary": "",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/quilr-inc/jobs/solutions-engineer-ai-identity-data-security?utm_source=api"
+    },
+    {
       "id": "himalayas:https://himalayas.app/companies/xperteez-technology/jobs/ml-engineer-remote-contract-1794009161",
       "title": "ML Engineer, Remote- Contract",
       "company": "Xperteez Technology",
@@ -2441,6 +2810,36 @@
       "applyUrl": "https://himalayas.app/companies/featherless-ai/jobs/machine-learning-engineer-inference-optimization-1530595301?utm_source=api"
     },
     {
+      "id": "himalayas:https://himalayas.app/companies/clera/jobs/expert-talent-pool-physical-ai-associate-0-5-years",
+      "title": "Expert Talent Pool, Physical AI (Associate, 0-5 Years)",
+      "company": "Clera",
+      "location": "Worldwide",
+      "category": "Developer · Data Science · AI-Engineering-Associate · AI-ML-Entry-Level-Associate · AI-Developer-Associate · AI-Services-Associate · Developer · AI-Engineer · AI-Specialist · AI-Mechanical-Reasoning-Specialist · Applied-AI-Engineer · AI-Research-Engineer · AI-Physics-Specialist",
+      "tags": [
+        "Developer",
+        "Data Science",
+        "AI-Engineering-Associate",
+        "AI-ML-Entry-Level-Associate",
+        "AI-Developer-Associate",
+        "AI-Services-Associate",
+        "Developer",
+        "AI-Engineer",
+        "AI-Specialist",
+        "AI-Mechanical-Reasoning-Specialist",
+        "Applied-AI-Engineer",
+        "AI-Research-Engineer",
+        "AI-Physics-Specialist"
+      ],
+      "description": "About the Role Join an expert network supporting physical AI data-collection projects.",
+      "publishedAt": 1795489863000,
+      "expiresAt": 1800673863000,
+      "salary": "USD 20–40 hourly",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/clera/jobs/expert-talent-pool-physical-ai-associate-0-5-years?utm_source=api"
+    },
+    {
       "id": "himalayas:https://himalayas.app/companies/featherless-ai/jobs/ai-researcher-multilingual-data-7080086955",
       "title": "AI Researcher – Multilingual Data",
       "company": "Featherless AI",
@@ -2465,6 +2864,29 @@
       "source": "Himalayas",
       "sourceHome": "https://himalayas.app/",
       "applyUrl": "https://himalayas.app/companies/featherless-ai/jobs/ai-researcher-multilingual-data-7080086955?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/clera/jobs/expert-talent-pool-physical-ai",
+      "title": "Expert Talent Pool, Physical AI",
+      "company": "Clera",
+      "location": "Worldwide",
+      "category": "Data Science · Physical-AI · Physical-AI-Engineering · AI-Engineer · Applied-AI-Engineer · AI-Research-Engineer",
+      "tags": [
+        "Data Science",
+        "Physical-AI",
+        "Physical-AI-Engineering",
+        "AI-Engineer",
+        "Applied-AI-Engineer",
+        "AI-Research-Engineer"
+      ],
+      "description": "About the Role Lead physical AI data capture programs that help robots learn from human movement and manipulation.",
+      "publishedAt": 1795487533000,
+      "expiresAt": 1800671533000,
+      "salary": "USD 40–90 hourly",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/clera/jobs/expert-talent-pool-physical-ai?utm_source=api"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/featherless-ai/jobs/machine-learning-engineer-distillation-7150229143",
@@ -2592,34 +3014,6 @@
       "applyUrl": "https://himalayas.app/companies/xperteez-technology/jobs/physionet-competitor-biomedical-signal-processing-ml-remote-contract-9858946016?utm_source=api"
     },
     {
-      "id": "himalayas:https://himalayas.app/companies/aptus-data-labs/jobs/sr-lead-data-scientist-4161785697",
-      "title": "Sr /lead Data Scientist",
-      "company": "Aptus Data Labs",
-      "location": "India",
-      "category": "Data Science · Data-Science · Machine-Learning · AI · Deep-Learning · NLP-Engineering · Senior-Data-Scientist-Lead · Senior-Lead-AI-Scientist · Data-Scientist · ML-Data-Scientist · Data-Science-Engineer",
-      "tags": [
-        "Data Science",
-        "Data-Science",
-        "Machine-Learning",
-        "AI",
-        "Deep-Learning",
-        "NLP-Engineering",
-        "Senior-Data-Scientist-Lead",
-        "Senior-Lead-AI-Scientist",
-        "Data-Scientist",
-        "ML-Data-Scientist",
-        "Data-Science-Engineer"
-      ],
-      "description": "This is a remote position.  Job Description: Senior/lead Data Scientist Location: Bangalore/WFH Experience- 6-10 yrsEmployment Type: Full-time About the Role We are seeking a highly skilled Senior /lead Data Scientist with strong expertise in Artificial Intelligence (AI), Machine Learning (ML), Deep Learning, and Natural Language Processing (NLP).",
-      "publishedAt": 1795452620000,
-      "expiresAt": 1800636620000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/aptus-data-labs/jobs/sr-lead-data-scientist-4161785697?utm_source=api"
-    },
-    {
       "id": "himalayas:https://himalayas.app/companies/xperteez-technology/jobs/competitive-data-scientist-kaggle-remote-contract-345741964",
       "title": "Competitive Data Scientist (Kaggle), Remote- Contract",
       "company": "Xperteez Technology",
@@ -2664,137 +3058,6 @@
       "source": "Himalayas",
       "sourceHome": "https://himalayas.app/",
       "applyUrl": "https://himalayas.app/companies/syfe/jobs/ai-engineer?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/micro1/jobs/statistician-796325599",
-      "title": "Statistician",
-      "company": "micro1",
-      "location": "Worldwide",
-      "category": "Statistician · Statistical-Scientist · Statistics-Expert · Statistical-Analyst · Statistical-Data-Scientist · Statistics-Research-Scientist · Applied-Statistician",
-      "tags": [
-        "Statistician",
-        "Statistical-Scientist",
-        "Statistics-Expert",
-        "Statistical-Analyst",
-        "Statistical-Data-Scientist",
-        "Statistics-Research-Scientist",
-        "Applied-Statistician"
-      ],
-      "description": "Role Title: Statistician Role Type: Contractor Location: Remote micro1 is selecting Statistician to contribute expert knowledge to a customer project focused on advancing data-driven solutions.",
-      "publishedAt": 1795440020000,
-      "expiresAt": 1800624020000,
-      "salary": "",
-      "employmentType": "Contractor",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/micro1/jobs/statistician-796325599?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/tolken/jobs/applied-scientist-applied-ml-engineer",
-      "title": "Applied Scientist / Applied ML Engineer",
-      "company": "Tolken ",
-      "location": "India, United States",
-      "category": "Data Science · Applied-AI-ML-Scientist · Applied-Machine-Learning-Scientist · Applied-AI-ML-Engineer · Applied-AI-Scientist · Applied-Machine-Learning-Engineer · Applied-AI-Research-Scientist · Applied-AI-Engineer · Applied-ML-Researcher · Applied-Scientist · Machine-Learning-Engineer",
-      "tags": [
-        "Data Science",
-        "Applied-AI-ML-Scientist",
-        "Applied-Machine-Learning-Scientist",
-        "Applied-AI-ML-Engineer",
-        "Applied-AI-Scientist",
-        "Applied-Machine-Learning-Engineer",
-        "Applied-AI-Research-Scientist",
-        "Applied-AI-Engineer",
-        "Applied-ML-Researcher",
-        "Applied-Scientist",
-        "Machine-Learning-Engineer"
-      ],
-      "description": "The Role We are looking for an Applied Scientist / Applied ML Engineer to design, build, and deploy machine learning models that power pricing, bidding, and decisioning on a cross-border payments platform.",
-      "publishedAt": 1795403989000,
-      "expiresAt": 1800587989000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/tolken/jobs/applied-scientist-applied-ml-engineer?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/g2i-inc/jobs/senior-software-engineer-ai-training-7373703440",
-      "title": "Senior Software Engineer, AI Training",
-      "company": "G2i Inc.",
-      "location": "Worldwide",
-      "category": "Developer · Data Science · Senior-Lead-AI-Engineer · Software-Engineer · AI-Engineer · AI-Developer · AI-Engineering · Artificial-Intelligence-Engineer · AI-ML-Engineer · Software-AI-Engineer",
-      "tags": [
-        "Developer",
-        "Data Science",
-        "Senior-Lead-AI-Engineer",
-        "Software-Engineer",
-        "AI-Engineer",
-        "AI-Developer",
-        "AI-Engineering",
-        "Artificial-Intelligence-Engineer",
-        "AI-ML-Engineer",
-        "Software-AI-Engineer"
-      ],
-      "description": "Contract | Remote, worldwide | $100-$200/hour depending on experience and location | 10-20 hrs/week Please note that eligibility may vary depending on your location, as some regions may not be supported by the client.",
-      "publishedAt": 1795399341000,
-      "expiresAt": 1800583340000,
-      "salary": "USD 100–200 hourly",
-      "employmentType": "Contractor",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/g2i-inc/jobs/senior-software-engineer-ai-training-7373703440?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/mercor/jobs/agent-operations-engineer-fully-remote-upto-500-task-task-based-7547477866",
-      "title": "Agent Operations Engineer - Fully Remote | Upto $500/task Task based",
-      "company": "mercor",
-      "location": "India",
-      "category": "Data Science · Developer · Agent-Engineer · AI-Engineer · LLM-Engineer · Machine-Learning-Engineer · Site-Reliability-Engineer",
-      "tags": [
-        "Data Science",
-        "Developer",
-        "Agent-Engineer",
-        "AI-Engineer",
-        "LLM-Engineer",
-        "Machine-Learning-Engineer",
-        "Site-Reliability-Engineer"
-      ],
-      "description": "About the job Mercor connects elite creative and technical talent with leading AI research labs.",
-      "publishedAt": 1795397084000,
-      "expiresAt": 1800581084000,
-      "salary": "USD 100–500 hourly",
-      "employmentType": "Contractor",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/mercor/jobs/agent-operations-engineer-fully-remote-upto-500-task-task-based-7547477866?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/syd-life-ai/jobs/ai-research-engineer",
-      "title": "AI Research Engineer",
-      "company": "Syd Life AI",
-      "location": "Worldwide",
-      "category": "Data Science · Developer · AI-Research-Engineer · AI-ML-Research-Engineer · ML-AI-Research-Engineer · ML-Research-Engineer · AI-Research-Scientist · AI-LLM-Research-Engineer · Machine-Learning-Research-Engineer · Research-Engineer · AI-Research",
-      "tags": [
-        "Data Science",
-        "Developer",
-        "AI-Research-Engineer",
-        "AI-ML-Research-Engineer",
-        "ML-AI-Research-Engineer",
-        "ML-Research-Engineer",
-        "AI-Research-Scientist",
-        "AI-LLM-Research-Engineer",
-        "Machine-Learning-Research-Engineer",
-        "Research-Engineer",
-        "AI-Research"
-      ],
-      "description": "About Syd Life AI We build life quality infrastructure that compounds validated research and action into better living .",
-      "publishedAt": 1795393228000,
-      "expiresAt": 1797931224000,
-      "salary": "USD 30,000–80,000 annual",
-      "employmentType": "Contractor",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/syd-life-ai/jobs/ai-research-engineer?utm_source=api"
     }
   ]
 }
