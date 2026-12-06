@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-05T20:03:11.199Z",
+  "fetchedAt": "2026-12-06T06:31:02.419Z",
   "sources": [
     "Himalayas",
     "Jobicy",
@@ -8,6 +8,249 @@
   ],
   "failedSources": [],
   "jobs": [
+    {
+      "id": "himalayas:https://himalayas.app/companies/bjak/jobs/backend-software-engineer-ai-finance-agent-3169075016",
+      "title": "Backend Software Engineer - AI Finance Agent",
+      "company": "Bjak",
+      "location": "India",
+      "category": "Developer · Data Science · AI-Fintech-Backend-Engineer · Backend-AI-Engineer · AI-Backend-Engineer · Backend-Software-Engineer-(Fintech) · Backend-Engineer-(Fintech) · Fintech-Backend-Developer · Backend-AI-Engineering · Software-Engineer · Backend-Engineer · AI-Agent-Engineer",
+      "tags": [
+        "Developer",
+        "Data Science",
+        "AI-Fintech-Backend-Engineer",
+        "Backend-AI-Engineer",
+        "AI-Backend-Engineer",
+        "Backend-Software-Engineer-(Fintech)",
+        "Backend-Engineer-(Fintech)",
+        "Fintech-Backend-Developer",
+        "Backend-AI-Engineering",
+        "Software-Engineer",
+        "Backend-Engineer",
+        "AI-Agent-Engineer"
+      ],
+      "description": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money.",
+      "publishedAt": 1796522678000,
+      "expiresAt": 1801706677000,
+      "salary": "",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/bjak/jobs/backend-software-engineer-ai-finance-agent-3169075016?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/cspring/jobs/ai-architect",
+      "title": "AI Architect",
+      "company": "CSpring",
+      "location": "India",
+      "category": "Data Science · Developer · AI-Architect · AI-Engineer · Solutions-Architect · Enterprise-Architect · Machine-Learning-Engineer",
+      "tags": [
+        "Data Science",
+        "Developer",
+        "AI-Architect",
+        "AI-Engineer",
+        "Solutions-Architect",
+        "Enterprise-Architect",
+        "Machine-Learning-Engineer"
+      ],
+      "description": "At CSpring, we believe in the power of data to drive decisions and real-world impact.",
+      "publishedAt": 1796522146000,
+      "expiresAt": 1801706146000,
+      "salary": "",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/cspring/jobs/ai-architect?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/mercor/jobs/language-specialist-fully-remote-upto-20-hr-part-time-633599656",
+      "title": "Language Specialist - Fully Remote | Upto $20/hr Part-time",
+      "company": "Mercor",
+      "location": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
+      "category": "Data Science · AI-Data-Annotation · Language-Specialist · AI-Training · Human-Evaluation-Specialist · Content-Quality-Analyst",
+      "tags": [
+        "Data Science",
+        "AI-Data-Annotation",
+        "Language-Specialist",
+        "AI-Training",
+        "Human-Evaluation-Specialist",
+        "Content-Quality-Analyst"
+      ],
+      "description": "About the job Mercor connects elite creative and technical talent with leading AI research labs.",
+      "publishedAt": 1796521396000,
+      "expiresAt": 1801705395000,
+      "salary": "USD 15–20 hourly",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/mercor/jobs/language-specialist-fully-remote-upto-20-hr-part-time-633599656?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/chabez-tech/jobs/claude-automation-ai-engineer",
+      "title": "Claude Automation AI Engineer",
+      "company": "Chabez Tech",
+      "location": "India",
+      "category": "Data Science · Developer · AI-Engineer · Automation-Engineer · Software-Engineer · CRM-Developer · Full-Stack-Developer",
+      "tags": [
+        "Data Science",
+        "Developer",
+        "AI-Engineer",
+        "Automation-Engineer",
+        "Software-Engineer",
+        "CRM-Developer",
+        "Full-Stack-Developer"
+      ],
+      "description": "Role: Claude Automation AI Engineer Project: AI-Powered IT Recruitment CRM & Dashboard REMOTE Job Overview We are looking for an experienced Claude Automation AI Engineer to design, develop, and implement an AI-powered CRM dashboard specifically for IT Recruitment and Staffing operations.",
+      "publishedAt": 1796519540000,
+      "expiresAt": 1801703539000,
+      "salary": "",
+      "employmentType": "Contractor",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/chabez-tech/jobs/claude-automation-ai-engineer?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/vame-ltd/jobs/digital-growth-intern-luxury-retail",
+      "title": "DIGITAL GROWTH INTERN – LUXURY RETAIL",
+      "company": "VAme Ltd",
+      "location": "Worldwide",
+      "category": "Marketing · Growth · Growth-Marketing · Growth-Specialist · Digital-Marketing · Social-Commerce-Marketing · Digital-Advertising · Digital-Marketing-Analytics-Intern · Growth-Hacking · Growth-Marketer · eCommerce-Marketing-Manager · eCommerce-Marketing-Specialist",
+      "tags": [
+        "Marketing",
+        "Growth",
+        "Growth-Marketing",
+        "Growth-Specialist",
+        "Digital-Marketing",
+        "Social-Commerce-Marketing",
+        "Digital-Advertising",
+        "Digital-Marketing-Analytics-Intern",
+        "Growth-Hacking",
+        "Growth-Marketer",
+        "eCommerce-Marketing-Manager",
+        "eCommerce-Marketing-Specialist"
+      ],
+      "description": "DIGITAL GROWTH INTERN – LUXURY RETAIL Company: The Little Blazer Company Industry: Luxury Fashion / E-commerce Job Type: Internship JOB OVERVIEW The Little Blazer Company is seeking a proactive, creative, and growth-driven Digital Growth Intern to support its digital marketing, content creation, and online growth initiatives.",
+      "publishedAt": 1796508659000,
+      "expiresAt": 1799070030000,
+      "salary": "",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/vame-ltd/jobs/digital-growth-intern-luxury-retail?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/proximity-works/jobs/unpaid-intern-volunteer-lead-monitoring-evaluation-learning-mel",
+      "title": "Unpaid Intern / Volunteer - Lead, Monitoring, Evaluation & Learning (MEL)",
+      "company": "Proximity Works",
+      "location": "India",
+      "category": "Marketing · Social Impact · Monitoring-and-Evaluation-Intern · Monitoring-And-Evaluation-Specialist · Impact-Reporting-Specialist · Research-Analyst · Social-Impact-Analyst",
+      "tags": [
+        "Marketing",
+        "Social Impact",
+        "Monitoring-and-Evaluation-Intern",
+        "Monitoring-And-Evaluation-Specialist",
+        "Impact-Reporting-Specialist",
+        "Research-Analyst",
+        "Social-Impact-Analyst"
+      ],
+      "description": "Note that this is a volunteer position without any pay.",
+      "publishedAt": 1796508018000,
+      "expiresAt": 1801692017000,
+      "salary": "",
+      "employmentType": "Volunteer",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/proximity-works/jobs/unpaid-intern-volunteer-lead-monitoring-evaluation-learning-mel?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/thehivecareers/jobs/pre-sales-proposal-analyst-technical-projects-8389527950",
+      "title": "Pre-Sales Proposal Analyst (Technical Projects)",
+      "company": "TheHiveCareers",
+      "location": "India",
+      "category": "Sales · Pre-Sales-Proposal-Analyst · Proposal-Writer · Technical-Sales · Sales-Engineer · Bid-Manager",
+      "tags": [
+        "Sales",
+        "Pre-Sales-Proposal-Analyst",
+        "Proposal-Writer",
+        "Technical-Sales",
+        "Sales-Engineer",
+        "Bid-Manager"
+      ],
+      "description": "Job Title: Pre-Sales Proposal Analyst (Technical Projects) Overview: We are seeking an experienced Pre-Sales Proposal Analyst to join our team on a freelance or contract basis.",
+      "publishedAt": 1796507774000,
+      "expiresAt": 1801691773000,
+      "salary": "",
+      "employmentType": "Contractor",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/thehivecareers/jobs/pre-sales-proposal-analyst-technical-projects-8389527950?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/thehivecareers/jobs/freelance-data-engineer-ai-sales-development-representative-ai-sdr-1865242660",
+      "title": "Freelance Data Engineer – AI Sales Development Representative (AI SDR)",
+      "company": "TheHiveCareers",
+      "location": "India",
+      "category": "Data Science · Developer · Data-Engineer · Data-Analyst · Integration-Engineer · AI-Automation-Engineer · Sales-Automation-Engineer",
+      "tags": [
+        "Data Science",
+        "Developer",
+        "Data-Engineer",
+        "Data-Analyst",
+        "Integration-Engineer",
+        "AI-Automation-Engineer",
+        "Sales-Automation-Engineer"
+      ],
+      "description": "Freelance Data Engineer – AI Sales Development Representative (AI SDR) Project Duration: 1 Week Start Date: ASAP Delivery Date: One week after start date Engagement: Project-Based / Freelance About the Project We are looking for an experienced Data Engineer / Data Analyst to complete and integrate an existing AI Sales Development Representative (AI SDR) Bot.",
+      "publishedAt": 1796507480000,
+      "expiresAt": 1801691480000,
+      "salary": "",
+      "employmentType": "Contractor",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/thehivecareers/jobs/freelance-data-engineer-ai-sales-development-representative-ai-sdr-1865242660?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/mercor/jobs/chess-expert-game-analyst",
+      "title": "Chess Expert - Game Analyst",
+      "company": "Mercor",
+      "location": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
+      "category": "Chess-Analysis · Game-Reconstruction · Data-Quality-Specialist · AI-Research-Collaboration · Technical-Review",
+      "tags": [
+        "Chess-Analysis",
+        "Game-Reconstruction",
+        "Data-Quality-Specialist",
+        "AI-Research-Collaboration",
+        "Technical-Review"
+      ],
+      "description": "About the job Mercor connects elite creative and technical talent with leading AI research labs.",
+      "publishedAt": 1796502077000,
+      "expiresAt": 1801686077000,
+      "salary": "USD 90–90 hourly",
+      "employmentType": "Contractor",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/mercor/jobs/chess-expert-game-analyst?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/apparatus-ai/jobs/associate-data-scientist",
+      "title": "Associate Data Scientist",
+      "company": "Apparatus.ai",
+      "location": "Worldwide",
+      "category": "Data Science · Data-Scientist · Applied-Data-Scientist · Machine-Learning-Scientist",
+      "tags": [
+        "Data Science",
+        "Data-Scientist",
+        "Applied-Data-Scientist",
+        "Machine-Learning-Scientist"
+      ],
+      "description": "## Company OverviewApparatus. ai is a forward-thinking technology company dedicated to harnessing the power of artificial intelligence to drive innovation and efficiency.",
+      "publishedAt": 1796501824000,
+      "expiresAt": 1801393343000,
+      "salary": "",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/apparatus-ai/jobs/associate-data-scientist?utm_source=api"
+    },
     {
       "id": "himalayas:https://himalayas.app/companies/thehivecareers/jobs/data-governance-analyst-9605264230",
       "title": "DATA GOVERNANCE ANALYST",
@@ -55,37 +298,6 @@
       "source": "Himalayas",
       "sourceHome": "https://himalayas.app/",
       "applyUrl": "https://himalayas.app/companies/startree/jobs/software-engineer-data?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/rocket-learning/jobs/data-scientist",
-      "title": "Data Scientist",
-      "company": "Rocket Learning",
-      "location": "India",
-      "category": "Data Science · Data-Scientist · Machine-Learning-Engineer · NLP-Engineer · AI-Engineer · Search-Data-Scientist · AI-Data-Scientist · Data-Science-Expert · Data-Science · Data-Science-Specialist · ML-Data-Scientist · Statistical-Data-Scientist · Research-Data-Scientist · Data-Scientist-Analytics",
-      "tags": [
-        "Data Science",
-        "Data-Scientist",
-        "Machine-Learning-Engineer",
-        "NLP-Engineer",
-        "AI-Engineer",
-        "Search-Data-Scientist",
-        "AI-Data-Scientist",
-        "Data-Science-Expert",
-        "Data-Science",
-        "Data-Science-Specialist",
-        "ML-Data-Scientist",
-        "Statistical-Data-Scientist",
-        "Research-Data-Scientist",
-        "Data-Scientist-Analytics"
-      ],
-      "description": "This is a remote position.  Data Scientist (3-6 years of experience - Remote/Hybrid Bengaluru) Design, build, and deploy ML and LLM-based systems that drive personalization, assist teachers, and improve programs.",
-      "publishedAt": 1796489328000,
-      "expiresAt": 1801673328000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/rocket-learning/jobs/data-scientist?utm_source=api"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/xperteez-technology/jobs/senior-software-engineer-remote-contract-5064773955",
@@ -177,82 +389,6 @@
       "source": "Himalayas",
       "sourceHome": "https://himalayas.app/",
       "applyUrl": "https://himalayas.app/companies/credibly/jobs/sr-pricing-analyst-india?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/wadhwani-ai/jobs/senior-machine-learning-scientist-machine-learning-scientist-llm",
-      "title": "Senior Machine Learning Scientist / Machine Learning Scientist  (LLM)",
-      "company": "Wadhwani AI",
-      "location": "India",
-      "category": "Data Science · Machine-Learning-Scientist · AI-Research-Scientist · LLM-Research-Scientist · NLP-Scientist · Research-Scientist · AI-ML-Scientist",
-      "tags": [
-        "Data Science",
-        "Machine-Learning-Scientist",
-        "AI-Research-Scientist",
-        "LLM-Research-Scientist",
-        "NLP-Scientist",
-        "Research-Scientist",
-        "AI-ML-Scientist"
-      ],
-      "description": "We are looking for a Machine Learning Scientist with specific background and skills in the LLM space, who is passionate about applying AI and ML to solve high-impact societal challenges.",
-      "publishedAt": 1796458083000,
-      "expiresAt": 1801642083000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/wadhwani-ai/jobs/senior-machine-learning-scientist-machine-learning-scientist-llm?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/elsevier/jobs/senior-data-scientist-i",
-      "title": "Senior Data Scientist I",
-      "company": "Elsevier",
-      "location": "India",
-      "category": "Data Science · ML-Data-Scientist · Data-Scientist · AI-Engineer · Machine-Learning-Engineer · NLP-Engineer · Senior-Data-Scientist-Lead · Data-Science-Specialist · Data-Science",
-      "tags": [
-        "Data Science",
-        "ML-Data-Scientist",
-        "Data-Scientist",
-        "AI-Engineer",
-        "Machine-Learning-Engineer",
-        "NLP-Engineer",
-        "Senior-Data-Scientist-Lead",
-        "Data-Science-Specialist",
-        "Data-Science"
-      ],
-      "description": "Senior Data Scientist I Are you interested in working with data and analytics to solve problems?",
-      "publishedAt": 1796458082000,
-      "expiresAt": 1801642082000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/elsevier/jobs/senior-data-scientist-i?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/relx/jobs/senior-data-scientist-i",
-      "title": "Senior Data Scientist I",
-      "company": "RELX",
-      "location": "India",
-      "category": "Data Science · Data-Scientist · Machine-Learning-Engineer · AI-Engineer · NLP-Engineer · Senior-Data-Scientist-Lead · ML-Data-Scientist · Data-Science-Specialist · Data-Science",
-      "tags": [
-        "Data Science",
-        "Data-Scientist",
-        "Machine-Learning-Engineer",
-        "AI-Engineer",
-        "NLP-Engineer",
-        "Senior-Data-Scientist-Lead",
-        "ML-Data-Scientist",
-        "Data-Science-Specialist",
-        "Data-Science"
-      ],
-      "description": "Senior Data Scientist I Are you interested in working with data and analytics to solve problems?",
-      "publishedAt": 1796458057000,
-      "expiresAt": 1801642057000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/relx/jobs/senior-data-scientist-i?utm_source=api"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/lifelancer/jobs/it-business-analyst",
@@ -474,6 +610,21 @@
       "applyUrl": "https://jobicy.com/jobs/158734-ai-trainers-network-irish"
     },
     {
+      "id": "jobicy:150065",
+      "title": "Data/ Java Engineer (AI/LLM Chatbot, Customer Service)",
+      "company": "Binance",
+      "location": "APAC",
+      "category": "Software Engineering",
+      "tags": [],
+      "description": "Binance is the leading global blockchain ecosystem and cryptocurrency infrastructure provider whose suite of financial products includes the world’s largest digital-asset exchange.Our mission is to accelerate cryptocurrency adoption and increase the freedom of money. If you’re looking for a fast-paced, mission-driven organization where opportunities to learn and excel are endless, then Binance is the place for&hellip;",
+      "publishedAt": 1796439898000,
+      "salary": "",
+      "employmentType": "Full-Time",
+      "source": "Jobicy",
+      "sourceHome": "https://jobicy.com/",
+      "applyUrl": "https://jobicy.com/jobs/150065-data-java-engineer-ai-llm-chatbot-customer-service"
+    },
+    {
       "id": "himalayas:https://himalayas.app/companies/pureprofile/jobs/survey-programmer-decipher-india",
       "title": "Survey Programmer - Decipher (India)",
       "company": "Pureprofile",
@@ -494,57 +645,6 @@
       "source": "Himalayas",
       "sourceHome": "https://himalayas.app/",
       "applyUrl": "https://himalayas.app/companies/pureprofile/jobs/survey-programmer-decipher-india?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/vcluster-labs/jobs/senior-platform-engineer-agentic-infrastructure",
-      "title": "Senior Platform Engineer, Agentic Infrastructure",
-      "company": "vCluster Labs",
-      "location": "Worldwide",
-      "category": "Developer · Data Science · Agentic-AI-Platform-Engineer · Platform-Engineer · Platform-Engineering · Senior-DevOps-Platform-Engineer · AI-Platform-Engineer · AI-Agent-Platform-Engineer · Infrastructure-Platform-Engineer · ML-Infrastructure-Engineer · Infrastructure-Engineer",
-      "tags": [
-        "Developer",
-        "Data Science",
-        "Agentic-AI-Platform-Engineer",
-        "Platform-Engineer",
-        "Platform-Engineering",
-        "Senior-DevOps-Platform-Engineer",
-        "AI-Platform-Engineer",
-        "AI-Agent-Platform-Engineer",
-        "Infrastructure-Platform-Engineer",
-        "ML-Infrastructure-Engineer",
-        "Infrastructure-Engineer"
-      ],
-      "description": "As a Senior Platform Engineer at vCluster Labs, you aren't just keeping infrastructure running; you are building the platform our agents run on.",
-      "publishedAt": 1796434693000,
-      "expiresAt": 1801618693000,
-      "salary": "EUR 60,000–1,25,000 annual",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/vcluster-labs/jobs/senior-platform-engineer-agentic-infrastructure?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/turing/jobs/prompt-verifier",
-      "title": "Prompt & Verifier",
-      "company": "Turing",
-      "location": "Bangladesh, Brazil, Egypt, Ghana, India, Kenya, Mexico, Nigeria, Pakistan, Turkey",
-      "category": "Data Science · GenAI-Prompt-Specialist · AI-Policy-Analyst · Prompt-Engineer · AI-Safety-Specialist · AI-Operations-Specialist",
-      "tags": [
-        "Data Science",
-        "GenAI-Prompt-Specialist",
-        "AI-Policy-Analyst",
-        "Prompt-Engineer",
-        "AI-Safety-Specialist",
-        "AI-Operations-Specialist"
-      ],
-      "description": "Role Overview We are seeking an AI Prompt & Policy Specialist to help design, evaluate, and improve how AI systems interact with tools, APIs, and users across multiple locales.",
-      "publishedAt": 1796432827000,
-      "expiresAt": 1801616826000,
-      "salary": "",
-      "employmentType": "Contractor",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/turing/jobs/prompt-verifier?utm_source=api"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/lifelancer/jobs/data-scientist-clinical-operational-analytics",
@@ -645,50 +745,6 @@
       "applyUrl": "https://himalayas.app/companies/miraclefeet/jobs/digital-systems-officer?utm_source=api"
     },
     {
-      "id": "himalayas:https://himalayas.app/companies/xperteez-technology/jobs/ai-trainer-swe-remote-contract-3631597170",
-      "title": "AI Trainer (SWE), Remote - Contract",
-      "company": "Xperteez Technology",
-      "location": "Worldwide",
-      "category": "Data Science · Developer · AI-Training · Software-Engineer · AI-Evaluation-Specialist · Technical-Reviewer",
-      "tags": [
-        "Data Science",
-        "Developer",
-        "AI-Training",
-        "Software-Engineer",
-        "AI-Evaluation-Specialist",
-        "Technical-Reviewer"
-      ],
-      "description": "Pay: $60–$120/hour equivalent, paid per accepted task Location: Global, fully remote Job Type: Contract Time Commitment: 15+ hours per week Schedule: Flexible Required Skills: Software engineering, AI training You will use your software engineering expertise to create challenging technical tasks, evaluate model-generated code, identify failures, and establish objective standards for correct solutions.",
-      "publishedAt": 1796426721000,
-      "expiresAt": 1801610721000,
-      "salary": "USD 60–120 hourly",
-      "employmentType": "Contractor",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/xperteez-technology/jobs/ai-trainer-swe-remote-contract-3631597170?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/turing/jobs/senior-software-engineer-c-llm-evaluation-repository-validation-3882951675",
-      "title": "Senior Software Engineer – C++(LLM Evaluation & Repository Validation)",
-      "company": "Turing",
-      "location": "Bangladesh, Egypt, Ghana, India, Kenya, Mexico, Nigeria, Pakistan, Turkey",
-      "category": "Developer · Software-Engineer · C++-Developer · AI-Evaluation-Engineer",
-      "tags": [
-        "Developer",
-        "Software-Engineer",
-        "C++-Developer",
-        "AI-Evaluation-Engineer"
-      ],
-      "description": "Role Overview We are looking for experienced software engineers (tech lead level) who are familiar with high-quality public GitHub repositories and can contribute to this project.",
-      "publishedAt": 1796426585000,
-      "expiresAt": 1801610585000,
-      "salary": "",
-      "employmentType": "Contractor",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/turing/jobs/senior-software-engineer-c-llm-evaluation-repository-validation-3882951675?utm_source=api"
-    },
-    {
       "id": "himalayas:https://himalayas.app/companies/turing/jobs/mle-bench-data-analyst",
       "title": "MLE Bench – Data Analyst",
       "company": "Turing",
@@ -731,26 +787,6 @@
       "source": "Himalayas",
       "sourceHome": "https://himalayas.app/",
       "applyUrl": "https://himalayas.app/companies/mercor/jobs/cricket-analyst-ai-evaluator?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/handshake/jobs/senior-software-engineer-ai-data-in",
-      "title": "Senior Software Engineer - AI Data (IN)",
-      "company": "Handshake",
-      "location": "India",
-      "category": "Developer · Software-Engineer · Artificial-Intelligence-Engineer",
-      "tags": [
-        "Developer",
-        "Software-Engineer",
-        "Artificial-Intelligence-Engineer"
-      ],
-      "description": "$2,400/week · 40 hours a week · Paid weekly · Fully remote · 4+ years experience About the role Frontier AI labs are building coding agents that do real engineering work.",
-      "publishedAt": 1796417427000,
-      "expiresAt": 1801601426000,
-      "salary": "USD 2,400–2,400 weekly",
-      "employmentType": "Contractor",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/handshake/jobs/senior-software-engineer-ai-data-in?utm_source=api"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/newrocket/jobs/ai-ml-architect-1705299674",
@@ -818,31 +854,6 @@
       "source": "Himalayas",
       "sourceHome": "https://himalayas.app/",
       "applyUrl": "https://himalayas.app/companies/agilent-technologies/jobs/finance-reporting-analytics-ai-lead?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/volga-partners/jobs/ai-evaluators-t2-manufacturing-sme-engineers-inventory-clerks-supervisors",
-      "title": "AI Evaluators, T2 | Manufacturing SME | Engineers, Inventory Clerks, Supervisors",
-      "company": "Volga Partners",
-      "location": "India, Indonesia, Malaysia, Pakistan, Philippines",
-      "category": "Data Science · Hardware Engineer · Logistics · AI-Evaluator · Manufacturing-Expert · Mechanical-Engineer · Industrial-Engineer · Inventory-Control-Specialist",
-      "tags": [
-        "Data Science",
-        "Hardware Engineer",
-        "Logistics",
-        "AI-Evaluator",
-        "Manufacturing-Expert",
-        "Mechanical-Engineer",
-        "Industrial-Engineer",
-        "Inventory-Control-Specialist"
-      ],
-      "description": "About Us Volga Partners is preparing for upcoming projects in the Manufacturing domain and is seeking experienced professionals to support Artificial Intelligence (AI) content evaluation work.",
-      "publishedAt": 1796414268000,
-      "expiresAt": 1801598268000,
-      "salary": "USD 6–26 hourly",
-      "employmentType": "Contractor",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/volga-partners/jobs/ai-evaluators-t2-manufacturing-sme-engineers-inventory-clerks-supervisors?utm_source=api"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/turing/jobs/technical-content-writer",
@@ -1008,30 +1019,6 @@
       "applyUrl": "https://himalayas.app/companies/proximity-works/jobs/principal-engineer-applied-ai-data?utm_source=api"
     },
     {
-      "id": "himalayas:https://himalayas.app/companies/supersub/jobs/data-scientist-remote",
-      "title": "Data Scientist - Remote",
-      "company": "Supersub",
-      "location": "Afghanistan, Albania, Algeria, Andorra, Angola, Antarctica, Armenia, Austria, Azerbaijan, Bahrain, Belarus, Belgium, Benin, Bosnia and Herzegovina, Botswana, Bouvet Island, Bulgaria, Burkina Faso, Burundi, Cabo Verde, Cameroon, Central African Republic, Chad, Comoros, Congo, Congo, The Democratic Republic of the, Cook Islands, Croatia, Curaçao, Cyprus, Czechia, Côte d'Ivoire, Denmark, Djibouti, Egypt, Equatorial Guinea, Eritrea, Estonia, Eswatini, Ethiopia, Faroe Islands, Finland, France, French Guiana, French Southern Territories, Gabon, Gambia, Georgia, Germany, Ghana, Gibraltar, Greece, Greenland, Guadeloupe, Guernsey, Guinea, Guinea-Bissau, Heard Island and McDonald Islands, Holy See (Vatican City State), Hungary, Iceland, India, Iran, Iraq, Ireland, Isle of Man, Israel, Italy, Jersey, Jordan, Kazakhstan, Kenya, Kosovo, Kuwait, Kyrgyzstan, Latvia, Lebanon, Lesotho, Liberia, Libya, Liechtenstein, Lithuania, Luxembourg, Madagascar, Malawi, Mali, Malta, Martinique, Mauritania, Mauritius, Mayotte, Moldova, Monaco, Montenegro, Morocco, Mozambique, Namibia, Netherlands, Niger, Nigeria, North Macedonia, Norway, Oman, Palestine, State of, Poland, Portugal, Qatar, Romania, Rwanda, Réunion, Saint Barthélemy, Saint Helena, Ascension and Tristan da Cunha, Saint Martin (French part), Saint Pierre and Miquelon, San Marino, Sao Tome and Principe, Saudi Arabia, Senegal, Serbia, Seychelles, Sierra Leone, Sint Maarten (Dutch part), Slovakia, Slovenia, Somalia, South Africa, South Sudan, Spain, Sudan, Svalbard and Jan Mayen, Sweden, Switzerland, Syrian Arab Republic, Tajikistan, Tanzania, Togo, Tunisia, Turkey, Turkmenistan, Uganda, Ukraine, United Arab Emirates, United Kingdom, Uzbekistan, Western Sahara, Yemen, Zambia, Zimbabwe, Åland Islands",
-      "category": "Data Science · Data-Scientist · Data-Analyst · Business-Intelligence-Analyst · Machine-Learning-Engineer · Data-Engineer · Data-Science",
-      "tags": [
-        "Data Science",
-        "Data-Scientist",
-        "Data-Analyst",
-        "Business-Intelligence-Analyst",
-        "Machine-Learning-Engineer",
-        "Data-Engineer",
-        "Data-Science"
-      ],
-      "description": "About the Role: We seek a skilled Data Scientist to join a Saudi Fintech.",
-      "publishedAt": 1796403708000,
-      "expiresAt": 1801587708000,
-      "salary": "USD 3,000–4,000 annual",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/supersub/jobs/data-scientist-remote?utm_source=api"
-    },
-    {
       "id": "himalayas:https://himalayas.app/companies/turing/jobs/dockerfile-data-validation-engineer",
       "title": "Dockerfile Data Validation Engineer",
       "company": "Turing",
@@ -1192,30 +1179,6 @@
       "source": "Himalayas",
       "sourceHome": "https://himalayas.app/",
       "applyUrl": "https://himalayas.app/companies/empower-com/jobs/engineer-ai-ml?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/nagarro/jobs/associate-principal-engineer-ai-architect",
-      "title": "Associate Principal Engineer, AI Architect",
-      "company": "Nagarro",
-      "location": "India",
-      "category": "Data Science · Developer · AI-Architect · AI-Engineer · AI-Solutions-Architect · Principal-Software-Engineer · Enterprise-Architect",
-      "tags": [
-        "Data Science",
-        "Developer",
-        "AI-Architect",
-        "AI-Engineer",
-        "AI-Solutions-Architect",
-        "Principal-Software-Engineer",
-        "Enterprise-Architect"
-      ],
-      "description": "REQUIREMENTS: • Total experience 9+ years • Should have experience in software engineering, with strong depth in Python.",
-      "publishedAt": 1796366995000,
-      "expiresAt": 1801550995000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/nagarro/jobs/associate-principal-engineer-ai-architect?utm_source=api"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/learntastic/jobs/data-analytics-specialist",
@@ -2097,28 +2060,6 @@
       "applyUrl": "https://himalayas.app/companies/alignerr/jobs/software-engineer-machine-learning?utm_source=api"
     },
     {
-      "id": "himalayas:https://himalayas.app/companies/eplus-inc/jobs/agentic-ai-developer-req-1512",
-      "title": "Agentic AI Developer, Req #1512",
-      "company": "ePlus inc.",
-      "location": "India",
-      "category": "Developer · Agentic-AI-Developer · AI-Developer · Software-Developer · Software-Engineer",
-      "tags": [
-        "Developer",
-        "Agentic-AI-Developer",
-        "AI-Developer",
-        "Software-Developer",
-        "Software-Engineer"
-      ],
-      "description": "Overview We are looking for a hands-on Agentic AI Developer with strong software development experience to build and integrate AI-powered agents and workflows for enterprise IT and security operations.",
-      "publishedAt": 1796340477000,
-      "expiresAt": 1801524476000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/eplus-inc/jobs/agentic-ai-developer-req-1512?utm_source=api"
-    },
-    {
       "id": "himalayas:https://himalayas.app/companies/lingaro/jobs/sap-bw-developer-architect",
       "title": "SAP BW Developer/Architect",
       "company": "Lingaro",
@@ -2291,28 +2232,6 @@
       "applyUrl": "https://himalayas.app/companies/alignerr/jobs/principal-python-engineer-ml-infrastructure?utm_source=api"
     },
     {
-      "id": "himalayas:https://himalayas.app/companies/sme-careers/jobs/java-engineer",
-      "title": "Java Engineer",
-      "company": "SME Careers",
-      "location": "Bangladesh, Bhutan, Brazil, Cambodia, Germany, India, Indonesia, Malaysia, Nepal, Pakistan, Philippines, Singapore, Sri Lanka, Thailand, Timor-Leste, United States, Vietnam",
-      "category": "Developer · Java-Developer · Backend-Engineer · Software-Engineer · AI-Training-Data-Reviewer",
-      "tags": [
-        "Developer",
-        "Java-Developer",
-        "Backend-Engineer",
-        "Software-Engineer",
-        "AI-Training-Data-Reviewer"
-      ],
-      "description": "As a Senior Java Engineer, you will work remotely on an hourly paid basis to review AI-generated Java code, architectural solutions, and technical explanations, as well as generate high-quality reference implementations and reasoning steps.",
-      "publishedAt": 1796300923000,
-      "expiresAt": 1801484922000,
-      "salary": "",
-      "employmentType": "Contractor",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/sme-careers/jobs/java-engineer?utm_source=api"
-    },
-    {
       "id": "himalayas:https://himalayas.app/companies/alignerr/jobs/marketing-task-author",
       "title": "Marketing Task Author",
       "company": "Alignerr",
@@ -2335,28 +2254,6 @@
       "source": "Himalayas",
       "sourceHome": "https://himalayas.app/",
       "applyUrl": "https://himalayas.app/companies/alignerr/jobs/marketing-task-author?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/sme-careers/jobs/mechanical-engineer",
-      "title": "Mechanical Engineer",
-      "company": "SME Careers",
-      "location": "Bangladesh, Bhutan, Brazil, Cambodia, Germany, India, Indonesia, Malaysia, Nepal, Pakistan, Philippines, Singapore, Sri Lanka, Thailand, Timor-Leste, United States, Vietnam",
-      "category": "Hardware Engineer · Mechanical-Engineer · Mechanical-Engineering-Review · AI-Data-Specialist · AI-Training-Data-Specialist",
-      "tags": [
-        "Hardware Engineer",
-        "Mechanical-Engineer",
-        "Mechanical-Engineering-Review",
-        "AI-Data-Specialist",
-        "AI-Training-Data-Specialist"
-      ],
-      "description": "In this hourly, remote contractor role, you will review AI-generated engineering solutions and/or generate expert Mechanical Engineering content, evaluating reasoning quality and step-by-step problem-solving while providing crisp written feedback.",
-      "publishedAt": 1796300407000,
-      "expiresAt": 1801484406000,
-      "salary": "",
-      "employmentType": "Contractor",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/sme-careers/jobs/mechanical-engineer?utm_source=api"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/granicus/jobs/analytics-engineer-3",
@@ -2425,29 +2322,6 @@
       "applyUrl": "https://himalayas.app/companies/centurylink/jobs/sr-ai-engineer-consultant-i-india-home-in-560094?utm_source=api"
     },
     {
-      "id": "himalayas:https://himalayas.app/companies/sme-careers/jobs/full-stack-engineer-node-js-and-react",
-      "title": "Full Stack Engineer (Node.js and React)",
-      "company": "SME Careers",
-      "location": "Germany, India, United States",
-      "category": "Developer · Full-Stack-Engineer · Backend-Engineer · Frontend-Engineer · Software-Engineer · AI-Training-Data-Specialist",
-      "tags": [
-        "Developer",
-        "Full-Stack-Engineer",
-        "Backend-Engineer",
-        "Frontend-Engineer",
-        "Software-Engineer",
-        "AI-Training-Data-Specialist"
-      ],
-      "description": "As a Full Stack Engineer (Node. js + React), you will work remotely on an hourly paid basis to review AI-generated full-stack code, system designs, and technical explanations, as well as produce high-quality reference implementations and step-by-step reasoning for complex engineering problems.",
-      "publishedAt": 1796298979000,
-      "expiresAt": 1801482978000,
-      "salary": "",
-      "employmentType": "Contractor",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/sme-careers/jobs/full-stack-engineer-node-js-and-react?utm_source=api"
-    },
-    {
       "id": "himalayas:https://himalayas.app/companies/sme-careers/jobs/physics-quality-assurance-lead-qal",
       "title": "Physics Quality Assurance Lead (QAL)",
       "company": "SME Careers",
@@ -2470,74 +2344,6 @@
       "source": "Himalayas",
       "sourceHome": "https://himalayas.app/",
       "applyUrl": "https://himalayas.app/companies/sme-careers/jobs/physics-quality-assurance-lead-qal?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/sme-careers/jobs/punjabi-team-lead-with-mathematical-background",
-      "title": "Punjabi Team Lead with Mathematical Background",
-      "company": "SME Careers",
-      "location": "Canada, India, Pakistan",
-      "category": "Developer · QA-Engineer · Linguistic-Quality-Lead · AI-Data-Quality-Specialist · Localization-Quality-Manager · AI-Training-Project-Lead",
-      "tags": [
-        "Developer",
-        "QA-Engineer",
-        "Linguistic-Quality-Lead",
-        "AI-Data-Quality-Specialist",
-        "Localization-Quality-Manager",
-        "AI-Training-Project-Lead"
-      ],
-      "description": "In this hourly, remote contractor role, you will work as a Punjabi Quality Assurance Lead (QAL) to oversee quality, consistency, and trainer performance across Punjabi AI training projects.",
-      "publishedAt": 1796295704000,
-      "expiresAt": 1801479704000,
-      "salary": "",
-      "employmentType": "Contractor",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/sme-careers/jobs/punjabi-team-lead-with-mathematical-background?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/sme-careers/jobs/go-engineer",
-      "title": "Go Engineer",
-      "company": "SME Careers",
-      "location": "Bangladesh, Bhutan, Brazil, Cambodia, Germany, India, Indonesia, Malaysia, Nepal, Pakistan, Philippines, Singapore, Sri Lanka, Thailand, United States, Vietnam",
-      "category": "Developer · Go-Engineer · Backend-Engineer · Software-Engineer · AI-Data-Trainer · AI-Evaluation-Specialist",
-      "tags": [
-        "Developer",
-        "Go-Engineer",
-        "Backend-Engineer",
-        "Software-Engineer",
-        "AI-Data-Trainer",
-        "AI-Evaluation-Specialist"
-      ],
-      "description": "As an hourly paid, fully remote Go Engineer for AI Data Training, you will review AI-generated Go code and explanations or generate your own, evaluate the reasoning quality and step-by-step problem-solving, and provide expert feedback that helps models produce answers that are accurate, logical, and clearly explained.",
-      "publishedAt": 1796295380000,
-      "expiresAt": 1801479380000,
-      "salary": "",
-      "employmentType": "Contractor",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/sme-careers/jobs/go-engineer?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/mcfadyen-digital/jobs/senior-qa-analyst-ai-assisted-qa-remote",
-      "title": "Senior QA Analyst | AI-Assisted QA - Remote",
-      "company": "McFadyen Digital",
-      "location": "India",
-      "category": "Developer · QA-Analyst · QA-Engineer · Automation-Testing · Software-Testing-Engineer",
-      "tags": [
-        "Developer",
-        "QA-Analyst",
-        "QA-Engineer",
-        "Automation-Testing",
-        "Software-Testing-Engineer"
-      ],
-      "description": "Company Description McFadyen Digital is the leading advisor and implementer of eCommerce Marketplace solutions.",
-      "publishedAt": 1796295184000,
-      "expiresAt": 1801479183000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/mcfadyen-digital/jobs/senior-qa-analyst-ai-assisted-qa-remote?utm_source=api"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/sme-careers/jobs/ubuntu-linux-user-for-ai-data-training",
@@ -3049,52 +2855,6 @@
       "applyUrl": "https://himalayas.app/companies/spotter-labs/jobs/remote-machine-learning-engineer-2944706149?utm_source=api"
     },
     {
-      "id": "himalayas:https://himalayas.app/companies/sme-careers/jobs/javascript-engineer",
-      "title": "JavaScript Engineer",
-      "company": "SME Careers",
-      "location": "Bangladesh, Bhutan, Brazil, Cambodia, Germany, India, Indonesia, Malaysia, Nepal, Pakistan, Philippines, Singapore, Sri Lanka, Thailand, Timor-Leste, United States, Vietnam",
-      "category": "Developer · JavaScript-Developer · Frontend-Engineer · Software-Engineer · AI-Data-Trainer · Code-Reviewer",
-      "tags": [
-        "Developer",
-        "JavaScript-Developer",
-        "Frontend-Engineer",
-        "Software-Engineer",
-        "AI-Data-Trainer",
-        "Code-Reviewer"
-      ],
-      "description": "As an hourly paid, fully remote JavaScript Engineer for AI Data Training, you will review complex AI-generated code and explanations or generate new ones, evaluate the reasoning quality and step-by-step problem-solving, and provide expert feedback that helps models produce answers that are accurate, logical, and clearly explained.",
-      "publishedAt": 1796260372000,
-      "expiresAt": 1801444371000,
-      "salary": "",
-      "employmentType": "Contractor",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/sme-careers/jobs/javascript-engineer?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/sme-careers/jobs/urdu-team-lead",
-      "title": "Urdu Team Lead",
-      "company": "SME Careers",
-      "location": "India, Pakistan, Saudi Arabia, United Arab Emirates",
-      "category": "Developer · QA-Engineer · AI-Training-Quality-Assurance · Language-Quality-Specialist · Korean-Language-Reviewer · Data-Annotation-QA",
-      "tags": [
-        "Developer",
-        "QA-Engineer",
-        "AI-Training-Quality-Assurance",
-        "Language-Quality-Specialist",
-        "Korean-Language-Reviewer",
-        "Data-Annotation-QA"
-      ],
-      "description": "In this hourly, remote contractor role, you will work as an Urdu Quality Assurance Lead (QAL) to oversee quality, consistency, and trainer performance across Urdu AI training projects.",
-      "publishedAt": 1796259665000,
-      "expiresAt": 1801443664000,
-      "salary": "",
-      "employmentType": "Contractor",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/sme-careers/jobs/urdu-team-lead?utm_source=api"
-    },
-    {
       "id": "himalayas:https://himalayas.app/companies/sme-careers/jobs/mathematics-specialist",
       "title": "Mathematics Specialist",
       "company": "SME Careers",
@@ -3136,28 +2896,6 @@
       "source": "Himalayas",
       "sourceHome": "https://himalayas.app/",
       "applyUrl": "https://himalayas.app/companies/sme-careers/jobs/pandas-specialist?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/sme-careers/jobs/social-sciences-education-team-lead",
-      "title": "Social Sciences & Education Team Lead",
-      "company": "SME Careers",
-      "location": "India",
-      "category": "Developer · Social-Sciences-and-Education-Quality-Assurance-Lead · QA-Engineer · Training-Data-Quality-Specialist · Curriculum-Quality-Specialist",
-      "tags": [
-        "Developer",
-        "Social-Sciences-and-Education-Quality-Assurance-Lead",
-        "QA-Engineer",
-        "Training-Data-Quality-Specialist",
-        "Curriculum-Quality-Specialist"
-      ],
-      "description": "In this hourly, remote contractor role, you will work as a Social Sciences & Education Quality Assurance Lead (QAL) to oversee quality, consistency, and trainer performance across social science, education, and learning-focused AI training projects.",
-      "publishedAt": 1796257052000,
-      "expiresAt": 1801441052000,
-      "salary": "",
-      "employmentType": "Contractor",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/sme-careers/jobs/social-sciences-education-team-lead?utm_source=api"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/sme-careers/jobs/insurance-expert",
@@ -3202,32 +2940,6 @@
       "source": "Himalayas",
       "sourceHome": "https://himalayas.app/",
       "applyUrl": "https://himalayas.app/companies/fusemachines/jobs/senior-data-engineer?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/microcom/jobs/generative-ai-engineer-llm-rag-python",
-      "title": "Generative AI Engineer – LLM, RAG, Python",
-      "company": "Microcom",
-      "location": "India",
-      "category": "Data Science · Generative-AI-Engineer · Generative-AI-Platform-Engineer · Generative-AI-Developer · AI-LLM-Engineer · Generative-AI-Engineering · AI-Engineer · LLM-Engineer · Applied-AI-Engineer",
-      "tags": [
-        "Data Science",
-        "Generative-AI-Engineer",
-        "Generative-AI-Platform-Engineer",
-        "Generative-AI-Developer",
-        "AI-LLM-Engineer",
-        "Generative-AI-Engineering",
-        "AI-Engineer",
-        "LLM-Engineer",
-        "Applied-AI-Engineer"
-      ],
-      "description": "Ref: A01-IN · Remote, India · Team based in Montreal, Canada · Full-time, local contract We are building an AI-driven management system for SMEs: personal assistant, unified inbox, task automation, timesheets, projects and accounting, plus AI agents that develop and maintain software and that monitor and secure IT infrastructure, all connected.",
-      "publishedAt": 1796247437000,
-      "expiresAt": 1798767133000,
-      "salary": "INR 12,00,000–22,00,000 annual",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/microcom/jobs/generative-ai-engineer-llm-rag-python?utm_source=api"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/mdoc/jobs/lead-ml-scientist",
@@ -3299,27 +3011,6 @@
       "source": "Himalayas",
       "sourceHome": "https://himalayas.app/",
       "applyUrl": "https://himalayas.app/companies/sme-careers/jobs/jupyter-notebook-specialist?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/apparatus-ai/jobs/associate-data-scientist",
-      "title": "Associate Data Scientist",
-      "company": "Apparatus.ai",
-      "location": "Worldwide",
-      "category": "Data Science · Data-Scientist · Applied-Data-Scientist · Machine-Learning-Scientist",
-      "tags": [
-        "Data Science",
-        "Data-Scientist",
-        "Applied-Data-Scientist",
-        "Machine-Learning-Scientist"
-      ],
-      "description": "## Company OverviewApparatus. ai is a forward-thinking technology company dedicated to harnessing the power of artificial intelligence to drive innovation and efficiency.",
-      "publishedAt": 1796229871000,
-      "expiresAt": 1801393343000,
-      "salary": "NPR 1,20,000–3,50,000 annual",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/apparatus-ai/jobs/associate-data-scientist?utm_source=api"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/mercor/jobs/data-analyst-insights-specialist-700183871",
@@ -3842,29 +3533,6 @@
       "source": "Himalayas",
       "sourceHome": "https://himalayas.app/",
       "applyUrl": "https://himalayas.app/companies/mercor/jobs/originpro-expert-data-analyst?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/mercor/jobs/czech-stem-phd-safety-expert",
-      "title": "Czech STEM PhD - Safety Expert",
-      "company": "Mercor",
-      "location": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
-      "category": "Data Science · AI-Safety-Expert · AI-Research-Specialist · STEM-Expert · AI-Safety-Researcher · Safety-Scientist",
-      "tags": [
-        "Data Science",
-        "AI-Safety-Expert",
-        "AI-Research-Specialist",
-        "STEM-Expert",
-        "AI-Safety-Researcher",
-        "Safety-Scientist"
-      ],
-      "description": "About the job Mercor connects elite creative and technical talent with leading AI research labs.",
-      "publishedAt": 1796168312000,
-      "expiresAt": 1801352311000,
-      "salary": "USD 53–57 hourly",
-      "employmentType": "Contractor",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/mercor/jobs/czech-stem-phd-safety-expert?utm_source=api"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/mercor/jobs/clinical-laboratory-expert-lis-specialist-ai-trainer",
@@ -4390,28 +4058,6 @@
       "applyUrl": "https://himalayas.app/companies/mercor/jobs/japanese-finance-expert-analyst?utm_source=api"
     },
     {
-      "id": "himalayas:https://himalayas.app/companies/mercor/jobs/applied-mathematics-phd-benchmark-expert-ai-trainer",
-      "title": "Applied Mathematics PhD - Benchmark Expert - AI Trainer",
-      "company": "Mercor",
-      "location": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
-      "category": "Data Science · Mathematician · Math-Subject-Matter-Expert · Data-Scientist · AI-Training",
-      "tags": [
-        "Data Science",
-        "Mathematician",
-        "Math-Subject-Matter-Expert",
-        "Data-Scientist",
-        "AI-Training"
-      ],
-      "description": "About the job Mercor connects elite creative and technical talent with leading AI research labs.",
-      "publishedAt": 1796127046000,
-      "expiresAt": 1801311046000,
-      "salary": "USD 61–77 hourly",
-      "employmentType": "Contractor",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/mercor/jobs/applied-mathematics-phd-benchmark-expert-ai-trainer?utm_source=api"
-    },
-    {
       "id": "himalayas:https://himalayas.app/companies/mercor/jobs/bilingual-content-evaluator-ai-trainer",
       "title": "Bilingual Content Evaluator - AI Trainer",
       "company": "Mercor",
@@ -4531,28 +4177,6 @@
       "applyUrl": "https://himalayas.app/companies/mercor/jobs/finance-professional-ai-trainer?utm_source=api"
     },
     {
-      "id": "himalayas:https://himalayas.app/companies/mercor/jobs/biotechnology-research-scientist-genomics-4208632764",
-      "title": "Biotechnology Research Scientist - Genomics",
-      "company": "Mercor",
-      "location": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
-      "category": "Data Science · Research-Scientist · Biology-Research-Scientist · Genomics-Research-Scientist · Genomics-Specialist",
-      "tags": [
-        "Data Science",
-        "Research-Scientist",
-        "Biology-Research-Scientist",
-        "Genomics-Research-Scientist",
-        "Genomics-Specialist"
-      ],
-      "description": "About the job Mercor connects elite creative and technical talent with leading AI research labs.",
-      "publishedAt": 1796116026000,
-      "expiresAt": 1801300025000,
-      "salary": "",
-      "employmentType": "Contractor",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/mercor/jobs/biotechnology-research-scientist-genomics-4208632764?utm_source=api"
-    },
-    {
       "id": "himalayas:https://himalayas.app/companies/mercor/jobs/llm-agent-engineer-specialist",
       "title": "LLM Agent Engineer - Specialist",
       "company": "Mercor",
@@ -4575,29 +4199,6 @@
       "source": "Himalayas",
       "sourceHome": "https://himalayas.app/",
       "applyUrl": "https://himalayas.app/companies/mercor/jobs/llm-agent-engineer-specialist?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/mercor/jobs/adc-bispecifics-r-d-scientist-ai-trainer",
-      "title": "ADC/Bispecifics R&D Scientist - AI Trainer",
-      "company": "Mercor",
-      "location": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
-      "category": "Data Science · Research-Scientist · Preclinical-Research-Scientist · Antibody-Engineering · Medicinal-Chemistry · AI-Data-Annotator",
-      "tags": [
-        "Data Science",
-        "Research-Scientist",
-        "Preclinical-Research-Scientist",
-        "Antibody-Engineering",
-        "Medicinal-Chemistry",
-        "AI-Data-Annotator"
-      ],
-      "description": "About the job Mercor connects elite creative and technical talent with leading AI research labs.",
-      "publishedAt": 1796113871000,
-      "expiresAt": 1801297870000,
-      "salary": "USD 85–142 hourly",
-      "employmentType": "Contractor",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/mercor/jobs/adc-bispecifics-r-d-scientist-ai-trainer?utm_source=api"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/mercor/jobs/cs-phd-ai-benchmark-specialist",
@@ -4691,53 +4292,6 @@
       "applyUrl": "https://himalayas.app/companies/mercor/jobs/audio-quality-analyst-ai-trainer-9151653887?utm_source=api"
     },
     {
-      "id": "himalayas:https://himalayas.app/companies/mercor/jobs/data-science-evaluator-expert",
-      "title": "Data Science Evaluator - Expert",
-      "company": "Mercor",
-      "location": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
-      "category": "Data Science · Data-Scientist · Data-Science-Expert · AI-Evaluation-Specialist · AI-Training-Data-Specialist",
-      "tags": [
-        "Data Science",
-        "Data-Scientist",
-        "Data-Science-Expert",
-        "AI-Evaluation-Specialist",
-        "AI-Training-Data-Specialist"
-      ],
-      "description": "About the job Mercor connects elite creative and technical talent with leading AI research labs.",
-      "publishedAt": 1796095783000,
-      "expiresAt": 1801279783000,
-      "salary": "USD 100–150 hourly",
-      "employmentType": "Contractor",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/mercor/jobs/data-science-evaluator-expert?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/mercor/jobs/computational-biologist-fully-remote-up-to-110-hr",
-      "title": "Computational Biologist - Fully Remote | Up to $110/hr",
-      "company": "Mercor",
-      "location": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
-      "category": "Research & Development · Computational-Biologist · Bioinformatics-Scientist · Bioinformatics-Analyst · Bioinformatics-Engineer · Genomics-Analyst · Computational-Biology-Developer · Computational-Biology",
-      "tags": [
-        "Research & Development",
-        "Computational-Biologist",
-        "Bioinformatics-Scientist",
-        "Bioinformatics-Analyst",
-        "Bioinformatics-Engineer",
-        "Genomics-Analyst",
-        "Computational-Biology-Developer",
-        "Computational-Biology"
-      ],
-      "description": "About the job Mercor connects elite creative and technical talent with leading AI research labs.",
-      "publishedAt": 1796088441000,
-      "expiresAt": 1797181618000,
-      "salary": "USD 90–110 hourly",
-      "employmentType": "Contractor",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/mercor/jobs/computational-biologist-fully-remote-up-to-110-hr?utm_source=api"
-    },
-    {
       "id": "himalayas:https://himalayas.app/companies/mercor/jobs/ai-research-expert-fully-remote-upto-145-hr",
       "title": "AI Research Expert - Fully Remote | Upto $145/hr",
       "company": "Mercor",
@@ -4806,29 +4360,6 @@
       "applyUrl": "https://himalayas.app/companies/rise-data-labs/jobs/ai-training-specialist-computer-science-expert?utm_source=api"
     },
     {
-      "id": "himalayas:https://himalayas.app/companies/rise-data-labs/jobs/finance-expert-ai-training-evaluation-global",
-      "title": "Finance Expert - AI Training & Evaluation | Global",
-      "company": "Rise Data Labs",
-      "location": "Worldwide",
-      "category": "Finance · Finance-Expert · Financial-Analyst · Investment-Banking-Analyst · Private-Equity-Analyst · Financial-Modeling-Analyst",
-      "tags": [
-        "Finance",
-        "Finance-Expert",
-        "Financial-Analyst",
-        "Investment-Banking-Analyst",
-        "Private-Equity-Analyst",
-        "Financial-Modeling-Analyst"
-      ],
-      "description": "About this opportunity.  Rise Data Labs is seeking experienced finance professionals for a short-term AI training and evaluation project.",
-      "publishedAt": 1796078671000,
-      "expiresAt": 1801262671000,
-      "salary": "USD 150–150 hourly",
-      "employmentType": "Contractor",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/rise-data-labs/jobs/finance-expert-ai-training-evaluation-global?utm_source=api"
-    },
-    {
       "id": "himalayas:https://himalayas.app/companies/rise-data-labs/jobs/ai-training-specialist-java-expert",
       "title": "AI Training Specialist - Java Expert",
       "company": "Rise Data Labs",
@@ -4872,27 +4403,6 @@
       "source": "Himalayas",
       "sourceHome": "https://himalayas.app/",
       "applyUrl": "https://himalayas.app/companies/rise-data-labs/jobs/tamil-language-ai-training-specialist?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/uvation/jobs/ecommerce-product-catalog-research-analyst",
-      "title": "Ecommerce Product Catalog & Research Analyst",
-      "company": "uvation",
-      "location": "Worldwide",
-      "category": "E-Commerce-Product-Analyst · Product-Research-Analyst · Ecommerce-Product-Manager · Catalog-Analyst",
-      "tags": [
-        "E-Commerce-Product-Analyst",
-        "Product-Research-Analyst",
-        "Ecommerce-Product-Manager",
-        "Catalog-Analyst"
-      ],
-      "description": "Job Overview At Uvation, we are committed to delivering innovative technology solutions and maintaining a high-quality product marketplace.",
-      "publishedAt": 1796076294000,
-      "expiresAt": 1801260293000,
-      "salary": "",
-      "employmentType": "Contractor",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/uvation/jobs/ecommerce-product-catalog-research-analyst?utm_source=api"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/rise-data-labs/jobs/ai-training-specialist-java-coding-expert",
@@ -5032,30 +4542,6 @@
       "applyUrl": "https://himalayas.app/companies/rise-data-labs/jobs/ai-sound-engineering-trainer?utm_source=api"
     },
     {
-      "id": "himalayas:https://himalayas.app/companies/rise-data-labs/jobs/government-public-sector-ai-training-specialist-task-creation-model-evalua",
-      "title": "Government & Public Sector AI Training Specialist — Task Creation & Model Evalua",
-      "company": "Rise Data Labs",
-      "location": "Worldwide",
-      "category": "Data Science · Social Impact · AI-Training-Specialist · AI-Evaluation-Specialist · Data-Annotator · Policy-Analyst · Government-Program-Manager",
-      "tags": [
-        "Data Science",
-        "Social Impact",
-        "AI-Training-Specialist",
-        "AI-Evaluation-Specialist",
-        "Data-Annotator",
-        "Policy-Analyst",
-        "Government-Program-Manager"
-      ],
-      "description": "About this opportunity.  About Rise Data LabsRise Data Labs is a leading AI training and data annotation company that specializes in creating high-quality training data for artificial intelligence systems.",
-      "publishedAt": 1796069315000,
-      "expiresAt": 1801253313000,
-      "salary": "",
-      "employmentType": "Contractor",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/rise-data-labs/jobs/government-public-sector-ai-training-specialist-task-creation-model-evalua?utm_source=api"
-    },
-    {
       "id": "himalayas:https://himalayas.app/companies/rise-data-labs/jobs/synthetic-chemistry-ai-trainer-specialist",
       "title": "Synthetic Chemistry AI Trainer Specialist",
       "company": "Rise Data Labs",
@@ -5102,27 +4588,6 @@
       "applyUrl": "https://himalayas.app/companies/rise-data-labs/jobs/ai-data-annotation-and-sql-specialist?utm_source=api"
     },
     {
-      "id": "himalayas:https://himalayas.app/companies/rise-data-labs/jobs/legal-document-analysis-for-ai-training",
-      "title": "Legal Document Analysis for AI Training",
-      "company": "Rise Data Labs",
-      "location": "Worldwide",
-      "category": "Legal-Analyst · Legal-Review-Specialist · Contract-Specialist · Legal-Annotation-Specialist",
-      "tags": [
-        "Legal-Analyst",
-        "Legal-Review-Specialist",
-        "Contract-Specialist",
-        "Legal-Annotation-Specialist"
-      ],
-      "description": "About this opportunity.  We need legal experts to help train our AI systems for legal document analysis.",
-      "publishedAt": 1796066638000,
-      "expiresAt": 1801250638000,
-      "salary": "",
-      "employmentType": "Contractor",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/rise-data-labs/jobs/legal-document-analysis-for-ai-training?utm_source=api"
-    },
-    {
       "id": "himalayas:https://himalayas.app/companies/rise-data-labs/jobs/ai-training-specialist-korean-language-expert",
       "title": "AI Training Specialist - Korean Language Expert",
       "company": "Rise Data Labs",
@@ -5144,28 +4609,6 @@
       "source": "Himalayas",
       "sourceHome": "https://himalayas.app/",
       "applyUrl": "https://himalayas.app/companies/rise-data-labs/jobs/ai-training-specialist-korean-language-expert?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/rise-data-labs/jobs/manufacturing-ai-training-specialist-task-creation-model-evaluation-contrac",
-      "title": "Manufacturing AI Training Specialist — Task Creation & Model Evaluation (Contrac",
-      "company": "Rise Data Labs",
-      "location": "Worldwide",
-      "category": "AI-Training-Specialist · AI-Evaluation-Specialist · Manufacturing-Data-Analyst · Manufacturing-Specialist · Supply-Chain-Specialist",
-      "tags": [
-        "AI-Training-Specialist",
-        "AI-Evaluation-Specialist",
-        "Manufacturing-Data-Analyst",
-        "Manufacturing-Specialist",
-        "Supply-Chain-Specialist"
-      ],
-      "description": "About this opportunity.  About Rise Data Labs Rise Data Labs is a leading AI training and data annotation company that specializes in creating high-quality training data for artificial intelligence systems.",
-      "publishedAt": 1796065069000,
-      "expiresAt": 1801249068000,
-      "salary": "",
-      "employmentType": "Contractor",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/rise-data-labs/jobs/manufacturing-ai-training-specialist-task-creation-model-evaluation-contrac?utm_source=api"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/rise-data-labs/jobs/ai-training-specialist-electrical-engineering-focus",
@@ -5232,29 +4675,6 @@
       "source": "Himalayas",
       "sourceHome": "https://himalayas.app/",
       "applyUrl": "https://himalayas.app/companies/rise-data-labs/jobs/nuclear-physics-ai-training-specialist?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/anyone-ai/jobs/computer-science-phd-india",
-      "title": "Computer Science PhD (India)",
-      "company": "Anyone AI",
-      "location": "India",
-      "category": "Data Science · Machine-Learning-Expert · AI-Research-Engineer · AI-Researcher · Applied-Scientist · Data-Scientist",
-      "tags": [
-        "Data Science",
-        "Machine-Learning-Expert",
-        "AI-Research-Engineer",
-        "AI-Researcher",
-        "Applied-Scientist",
-        "Data-Scientist"
-      ],
-      "description": "Overview We are looking for experienced Machine Learning and AI Experts to help train and evaluate advanced AI models.",
-      "publishedAt": 1796059180000,
-      "expiresAt": 1801160107000,
-      "salary": "USD 150–150 hourly",
-      "employmentType": "Part Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/anyone-ai/jobs/computer-science-phd-india?utm_source=api"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/rise-data-labs/jobs/ai-training-specialist-analytical-chemistry-expert",
@@ -5573,29 +4993,6 @@
       "applyUrl": "https://himalayas.app/companies/rise-data-labs/jobs/natural-language-processing-specialist?utm_source=api"
     },
     {
-      "id": "himalayas:https://himalayas.app/companies/rise-data-labs/jobs/finance-expert-ai-training-evaluation",
-      "title": "Finance Expert — AI Training & Evaluation",
-      "company": "Rise Data Labs",
-      "location": "Worldwide",
-      "category": "Finance · Finance-Expert · Financial-Analyst · Investment-Analyst · Financial-Modeller · AI-Data-Trainer",
-      "tags": [
-        "Finance",
-        "Finance-Expert",
-        "Financial-Analyst",
-        "Investment-Analyst",
-        "Financial-Modeller",
-        "AI-Data-Trainer"
-      ],
-      "description": "About this opportunity.  Rise Data Labs is seeking experienced finance professionals for a short-term AI training and evaluation project.",
-      "publishedAt": 1796041437000,
-      "expiresAt": 1801225437000,
-      "salary": "USD 50–100 hourly",
-      "employmentType": "Contractor",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/rise-data-labs/jobs/finance-expert-ai-training-evaluation?utm_source=api"
-    },
-    {
       "id": "himalayas:https://himalayas.app/companies/rise-data-labs/jobs/c-ai-training-specialist-8418308681",
       "title": "C++ AI Training Specialist",
       "company": "Rise Data Labs",
@@ -5727,52 +5124,6 @@
       "source": "Himalayas",
       "sourceHome": "https://himalayas.app/",
       "applyUrl": "https://himalayas.app/companies/rise-data-labs/jobs/ai-training-specialist-hindi-roman-script-expert?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/rise-data-labs/jobs/management-consulting-expert-ai-training-evaluation",
-      "title": "Management Consulting Expert — AI Training & Evaluation",
-      "company": "Rise Data Labs",
-      "location": "Worldwide",
-      "category": "Operations · Data Science · Management-Consultant · Strategy-Consultant · Business-Analyst · Corporate-Development-Advisor · AI-Evaluator",
-      "tags": [
-        "Operations",
-        "Data Science",
-        "Management-Consultant",
-        "Strategy-Consultant",
-        "Business-Analyst",
-        "Corporate-Development-Advisor",
-        "AI-Evaluator"
-      ],
-      "description": "About this opportunity.  Rise Data Labs is seeking experienced management consultants and strategy professionals for AI training and evaluation projects.",
-      "publishedAt": 1796033498000,
-      "expiresAt": 1801217498000,
-      "salary": "USD 60–150 hourly",
-      "employmentType": "Contractor",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/rise-data-labs/jobs/management-consulting-expert-ai-training-evaluation?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/rise-data-labs/jobs/ai-model-evaluation-specialist",
-      "title": "AI Model Evaluation Specialist",
-      "company": "Rise Data Labs",
-      "location": "Worldwide",
-      "category": "AI-Model-Evaluation-Specialist · AI-ML-Evaluation-Specialist · AI-Testing-Specialist · AI-Quality-Specialist · AI-Evaluation-Analyst",
-      "tags": [
-        "AI-Model-Evaluation-Specialist",
-        "AI-ML-Evaluation-Specialist",
-        "AI-Testing-Specialist",
-        "AI-Quality-Specialist",
-        "AI-Evaluation-Analyst"
-      ],
-      "description": "About this opportunity.  We are seeking an expert to evaluate and improve our AI models through comprehensive testing and analysis.",
-      "publishedAt": 1796029483000,
-      "expiresAt": 1801213482000,
-      "salary": "",
-      "employmentType": "Contractor",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/rise-data-labs/jobs/ai-model-evaluation-specialist?utm_source=api"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/rise-data-labs/jobs/marathi-language-ai-training-specialist",
@@ -5910,29 +5261,6 @@
       "applyUrl": "https://himalayas.app/companies/rise-data-labs/jobs/ai-training-implementation-specialist?utm_source=api"
     },
     {
-      "id": "himalayas:https://himalayas.app/companies/rise-data-labs/jobs/advanced-sciences-phd-expert-ai-training-evaluation",
-      "title": "Advanced Sciences PhD Expert — AI Training & Evaluation",
-      "company": "Rise Data Labs",
-      "location": "Worldwide",
-      "category": "Data Science · AI-Evaluation-Specialist · AI-Training-Specialist · AI-Research-Specialist · Research-Scientist · Quantitative-Researcher",
-      "tags": [
-        "Data Science",
-        "AI-Evaluation-Specialist",
-        "AI-Training-Specialist",
-        "AI-Research-Specialist",
-        "Research-Scientist",
-        "Quantitative-Researcher"
-      ],
-      "description": "About this opportunity.  Rise Data Labs is seeking PhD-trained researchers for AI training and evaluation projects in physics, chemistry, materials science, applied mathematics, computational science, and related fields.",
-      "publishedAt": 1796019541000,
-      "expiresAt": 1801203540000,
-      "salary": "USD 70–150 hourly",
-      "employmentType": "Contractor",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/rise-data-labs/jobs/advanced-sciences-phd-expert-ai-training-evaluation?utm_source=api"
-    },
-    {
       "id": "himalayas:https://himalayas.app/companies/rise-data-labs/jobs/c-ai-training-specialist",
       "title": "C# AI Training Specialist",
       "company": "Rise Data Labs",
@@ -6000,28 +5328,6 @@
       "applyUrl": "https://himalayas.app/companies/rise-data-labs/jobs/ai-training-specialist-indonesian-language-expert?utm_source=api"
     },
     {
-      "id": "himalayas:https://himalayas.app/companies/rise-data-labs/jobs/ai-training-specialist-organic-inorganic-chemistry-expert",
-      "title": "AI Training Specialist - Organic & Inorganic Chemistry Expert",
-      "company": "Rise Data Labs",
-      "location": "Worldwide",
-      "category": "Data Science · AI-Training-Specialist · Data-Annotator · Machine-Learning-Data-Specialist · Chemistry-Data-Quality-Analyst",
-      "tags": [
-        "Data Science",
-        "AI-Training-Specialist",
-        "Data-Annotator",
-        "Machine-Learning-Data-Specialist",
-        "Chemistry-Data-Quality-Analyst"
-      ],
-      "description": "About this opportunity.  About Rise Data Labs Rise Data Labs is a leading AI training and data annotation company that specializes in creating high-quality training data for artificial intelligence systems.",
-      "publishedAt": 1796012748000,
-      "expiresAt": 1801196747000,
-      "salary": "",
-      "employmentType": "Contractor",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/rise-data-labs/jobs/ai-training-specialist-organic-inorganic-chemistry-expert?utm_source=api"
-    },
-    {
       "id": "himalayas:https://himalayas.app/companies/vrinda-international/jobs/business-intelligence-bi-specialist",
       "title": "Business Intelligence (BI) Specialist",
       "company": "Vrinda International",
@@ -6046,29 +5352,6 @@
       "applyUrl": "https://himalayas.app/companies/vrinda-international/jobs/business-intelligence-bi-specialist?utm_source=api"
     },
     {
-      "id": "himalayas:https://himalayas.app/companies/vrinda-international/jobs/technical-data-steward",
-      "title": "Technical Data Steward",
-      "company": "Vrinda International",
-      "location": "India",
-      "category": "Data Science · Data-Steward · Data-Governance-Analyst · Data-Management-Specialist · Data-Quality-Analyst · Data-Catalog-Manager",
-      "tags": [
-        "Data Science",
-        "Data-Steward",
-        "Data-Governance-Analyst",
-        "Data-Management-Specialist",
-        "Data-Quality-Analyst",
-        "Data-Catalog-Manager"
-      ],
-      "description": "Summary We are seeking a skilled Technical Data Steward to join our IT Services division.",
-      "publishedAt": 1795985684000,
-      "expiresAt": 1801169684000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/vrinda-international/jobs/technical-data-steward?utm_source=api"
-    },
-    {
       "id": "himalayas:https://himalayas.app/companies/highlevel/jobs/sr-product-analyst-agency-operating-system",
       "title": "Sr. Product Analyst - Agency Operating System",
       "company": "HighLevel",
@@ -6089,30 +5372,6 @@
       "source": "Himalayas",
       "sourceHome": "https://himalayas.app/",
       "applyUrl": "https://himalayas.app/companies/highlevel/jobs/sr-product-analyst-agency-operating-system?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/inv/jobs/financial-compliance-specialist-india-freelance-ai-trainer-project",
-      "title": "Financial Compliance Specialist (India)  – Freelance AI Trainer Project",
-      "company": "Invisible Technologies",
-      "location": "India",
-      "category": "Legal · Data Science · Financial-Compliance-Specialist · Compliance-Analyst · Regulatory-Compliance-Specialist · Financial-Risk-Analyst · AI-Training",
-      "tags": [
-        "Legal",
-        "Data Science",
-        "Financial-Compliance-Specialist",
-        "Compliance-Analyst",
-        "Regulatory-Compliance-Specialist",
-        "Financial-Risk-Analyst",
-        "AI-Training"
-      ],
-      "description": "Are you an experienced financial professional with hands-on knowledge of Indian Financial Regulations, regulatory compliance, and tax laws eager to independently contract and help shape how AI understands financial advisory work?",
-      "publishedAt": 1795950677000,
-      "expiresAt": 1801134676000,
-      "salary": "USD 6–65 hourly",
-      "employmentType": "Contractor",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/inv/jobs/financial-compliance-specialist-india-freelance-ai-trainer-project?utm_source=api"
     }
   ]
 }
