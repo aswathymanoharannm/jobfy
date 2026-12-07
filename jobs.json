@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-06T20:01:58.134Z",
+  "fetchedAt": "2026-12-07T07:00:04.256Z",
   "sources": [
     "Himalayas",
     "Jobicy",
@@ -8,6 +8,53 @@
   ],
   "failedSources": [],
   "jobs": [
+    {
+      "id": "himalayas:https://himalayas.app/companies/mercor/jobs/egocentric-video-analyst-fully-remote-upto-25-hr",
+      "title": "Egocentric Video Analyst - Fully Remote | Upto $25/hr",
+      "company": "Mercor",
+      "location": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
+      "category": "Developer · Video-Annotation · Data-Labeling · AI-Data-Specialist · Computer-Vision · Quality-Assurance",
+      "tags": [
+        "Developer",
+        "Video-Annotation",
+        "Data-Labeling",
+        "AI-Data-Specialist",
+        "Computer-Vision",
+        "Quality-Assurance"
+      ],
+      "description": "About the job Mercor connects elite creative and technical talent with leading AI research labs.",
+      "publishedAt": 1796609662000,
+      "expiresAt": 1801793661000,
+      "salary": "USD 20–25 hourly",
+      "employmentType": "Contractor",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/mercor/jobs/egocentric-video-analyst-fully-remote-upto-25-hr?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/mercor/jobs/data-engineer-ai-coding-expert-9145548129",
+      "title": "Data Engineer - AI Coding Expert",
+      "company": "Mercor",
+      "location": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
+      "category": "Data Science · Developer · Data-Engineering · AI-Coding · Software-Engineer · Data-Infrastructure · AI-Evaluation",
+      "tags": [
+        "Data Science",
+        "Developer",
+        "Data-Engineering",
+        "AI-Coding",
+        "Software-Engineer",
+        "Data-Infrastructure",
+        "AI-Evaluation"
+      ],
+      "description": "About the job Mercor connects elite creative and technical talent with leading AI research labs.",
+      "publishedAt": 1796606636000,
+      "expiresAt": 1801790636000,
+      "salary": "USD 80–80 hourly",
+      "employmentType": "Contractor",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/mercor/jobs/data-engineer-ai-coding-expert-9145548129?utm_source=api"
+    },
     {
       "id": "himalayas:https://himalayas.app/companies/tjx/jobs/staff-engineer-data-engineering-analytics-ai-ml",
       "title": "Staff Engineer - Data Engineering, Analytics & AI/ML",
@@ -29,6 +76,52 @@
       "source": "Himalayas",
       "sourceHome": "https://himalayas.app/",
       "applyUrl": "https://himalayas.app/companies/tjx/jobs/staff-engineer-data-engineering-analytics-ai-ml?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/pontoonglobal/jobs/gcp-machine-learning-specialist",
+      "title": "GCP Machine Learning Specialist",
+      "company": "Pontoonglobal",
+      "location": "India",
+      "category": "Data Science · Machine-Learning-Engineer · Data-Engineer · Data-Scientist · GCP-Machine-Learning · Machine-Learning-Specialist",
+      "tags": [
+        "Data Science",
+        "Machine-Learning-Engineer",
+        "Data-Engineer",
+        "Data-Scientist",
+        "GCP-Machine-Learning",
+        "Machine-Learning-Specialist"
+      ],
+      "description": "Contractor Profile – GCP Machine Learning Specialist Remote Key Responsibilities: • Design, develop, and deploy machine learning models using Google Cloud Platform, particularly with Vertex AI.",
+      "publishedAt": 1796585414000,
+      "expiresAt": 1799054502000,
+      "salary": "INR 10,00,000–20,00,000 annual",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/pontoonglobal/jobs/gcp-machine-learning-specialist?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/mashreq/jobs/avp-treasury-product-controller",
+      "title": "AVP-Treasury Product Controller",
+      "company": "Mashreq",
+      "location": "India",
+      "category": "Finance · Treasury-Product-Controller · Product-Control · Financial-Controller · Valuation-Controller · Financial-Control-Analyst",
+      "tags": [
+        "Finance",
+        "Treasury-Product-Controller",
+        "Product-Control",
+        "Financial-Controller",
+        "Valuation-Controller",
+        "Financial-Control-Analyst"
+      ],
+      "description": "Job Purpose: To execute independent daily Product Control activities covering TGM P&L, positions, valuations, reconciliations and control exceptions.",
+      "publishedAt": 1796583945000,
+      "expiresAt": 1801767944000,
+      "salary": "",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/mashreq/jobs/avp-treasury-product-controller?utm_source=api"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/tjx/jobs/principal-engineer",
@@ -336,28 +429,6 @@
       "source": "Himalayas",
       "sourceHome": "https://himalayas.app/",
       "applyUrl": "https://himalayas.app/companies/thehivecareers/jobs/freelance-data-engineer-ai-sales-development-representative-ai-sdr-1865242660?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/mercor/jobs/chess-expert-game-analyst",
-      "title": "Chess Expert - Game Analyst",
-      "company": "Mercor",
-      "location": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
-      "category": "Chess-Analysis · Game-Reconstruction · Data-Quality-Specialist · AI-Research-Collaboration · Technical-Review",
-      "tags": [
-        "Chess-Analysis",
-        "Game-Reconstruction",
-        "Data-Quality-Specialist",
-        "AI-Research-Collaboration",
-        "Technical-Review"
-      ],
-      "description": "About the job Mercor connects elite creative and technical talent with leading AI research labs.",
-      "publishedAt": 1796502077000,
-      "expiresAt": 1801686077000,
-      "salary": "USD 90–90 hourly",
-      "employmentType": "Contractor",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/mercor/jobs/chess-expert-game-analyst?utm_source=api"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/apparatus-ai/jobs/associate-data-scientist",
@@ -1160,28 +1231,6 @@
       "source": "Himalayas",
       "sourceHome": "https://himalayas.app/",
       "applyUrl": "https://himalayas.app/companies/newrocket/jobs/ai-ml-architect-1705299674?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/turing/jobs/ml-engineer-llm-agentic-evaluations",
-      "title": "ML Engineer - LLM & Agentic Evaluations",
-      "company": "Turing",
-      "location": "India, Pakistan, Turkey",
-      "category": "Data Science · Machine-Learning-Engineer · AI-Engineer · ML-Evaluation-Engineer · Data-Scientist",
-      "tags": [
-        "Data Science",
-        "Machine-Learning-Engineer",
-        "AI-Engineer",
-        "ML-Evaluation-Engineer",
-        "Data-Scientist"
-      ],
-      "description": "Role Overview We are hiring ML Engineers to join our AI Evaluation team, where you will help design and execute evaluations for Large Language Models (LLMs) and agentic AI workflows.",
-      "publishedAt": 1796416526000,
-      "expiresAt": 1801600526000,
-      "salary": "",
-      "employmentType": "Contractor",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/turing/jobs/ml-engineer-llm-agentic-evaluations?utm_source=api"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/agilent-technologies/jobs/finance-reporting-analytics-ai-lead",
@@ -3298,29 +3347,6 @@
       "applyUrl": "https://himalayas.app/companies/zensar/jobs/ai-engineering-manager?utm_source=api"
     },
     {
-      "id": "himalayas:https://himalayas.app/companies/sme-careers/jobs/rust-engineer",
-      "title": "Rust Engineer",
-      "company": "SME Careers",
-      "location": "Bangladesh, Bhutan, Brazil, Cambodia, Germany, India, Indonesia, Malaysia, Nepal, Pakistan, Philippines, Singapore, Sri Lanka, Thailand, Timor-Leste, United States, Vietnam",
-      "category": "Developer · Rust-Engineers · Software-Engineer · Backend-Engineer · Systems-Programmer · AI-Data-Trainer",
-      "tags": [
-        "Developer",
-        "Rust-Engineers",
-        "Software-Engineer",
-        "Backend-Engineer",
-        "Systems-Programmer",
-        "AI-Data-Trainer"
-      ],
-      "description": "As an hourly paid, fully remote Rust Engineer for AI Data Training, you will review AI-generated Rust code and explanations or generate your own, evaluate the reasoning quality and step-by-step problem-solving, and provide expert feedback that helps models produce answers that are accurate, logical, and clearly explained.",
-      "publishedAt": 1796268215000,
-      "expiresAt": 1801452215000,
-      "salary": "",
-      "employmentType": "Contractor",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/sme-careers/jobs/rust-engineer?utm_source=api"
-    },
-    {
       "id": "himalayas:https://himalayas.app/companies/sme-careers/jobs/sql-engineer",
       "title": "SQL Engineer",
       "company": "SME Careers",
@@ -3937,28 +3963,6 @@
       "source": "Himalayas",
       "sourceHome": "https://himalayas.app/",
       "applyUrl": "https://himalayas.app/companies/mercor/jobs/korean-finance-expert-research?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/mercor/jobs/customer-success-specialist-analytics",
-      "title": "Customer Success Specialist - Analytics",
-      "company": "Mercor",
-      "location": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
-      "category": "Customer Service · Customer-Success-Specialist · Customer-Support-Specialist · Analytics-Specialist · Quality-Review-Specialist",
-      "tags": [
-        "Customer Service",
-        "Customer-Success-Specialist",
-        "Customer-Support-Specialist",
-        "Analytics-Specialist",
-        "Quality-Review-Specialist"
-      ],
-      "description": "About the job Mercor connects elite creative and technical talent with leading AI research labs.",
-      "publishedAt": 1796182715000,
-      "expiresAt": 1801366714000,
-      "salary": "USD 80–160 hourly",
-      "employmentType": "Contractor",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/mercor/jobs/customer-success-specialist-analytics?utm_source=api"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/mercor/jobs/econometrics-specialist-fully-remote-upto-55-hr-3435251432",
@@ -6161,143 +6165,6 @@
       "source": "Himalayas",
       "sourceHome": "https://himalayas.app/",
       "applyUrl": "https://himalayas.app/companies/rise-data-labs/jobs/ai-training-specialist-drug-discovery-expert?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/rise-data-labs/jobs/ai-training-implementation-specialist",
-      "title": "AI Training Implementation Specialist",
-      "company": "Rise Data Labs",
-      "location": "Worldwide",
-      "category": "Data Science · AI-Training-and-Implementation-Specialist · AI-Training-Specialist · Data-Annotator · Data-Labeling-Specialist · Machine-Learning-Data-Specialist",
-      "tags": [
-        "Data Science",
-        "AI-Training-and-Implementation-Specialist",
-        "AI-Training-Specialist",
-        "Data-Annotator",
-        "Data-Labeling-Specialist",
-        "Machine-Learning-Data-Specialist"
-      ],
-      "description": "About this opportunity.  About Rise Data Labs Rise Data Labs is a leading AI training and data annotation company that specializes in creating high-quality training data for artificial intelligence systems.",
-      "publishedAt": 1796020887000,
-      "expiresAt": 1801204878000,
-      "salary": "",
-      "employmentType": "Contractor",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/rise-data-labs/jobs/ai-training-implementation-specialist?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/rise-data-labs/jobs/advanced-sciences-phd-expert-ai-training-evaluation",
-      "title": "Advanced Sciences PhD Expert — AI Training & Evaluation",
-      "company": "Rise Data Labs",
-      "location": "Worldwide",
-      "category": "Data Science · AI-Evaluation-Specialist · AI-Training-Specialist · AI-Research-Specialist · Research-Scientist · Quantitative-Researcher",
-      "tags": [
-        "Data Science",
-        "AI-Evaluation-Specialist",
-        "AI-Training-Specialist",
-        "AI-Research-Specialist",
-        "Research-Scientist",
-        "Quantitative-Researcher"
-      ],
-      "description": "About this opportunity.  Rise Data Labs is seeking PhD-trained researchers for AI training and evaluation projects in physics, chemistry, materials science, applied mathematics, computational science, and related fields.",
-      "publishedAt": 1796019541000,
-      "expiresAt": 1801203540000,
-      "salary": "USD 70–150 hourly",
-      "employmentType": "Contractor",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/rise-data-labs/jobs/advanced-sciences-phd-expert-ai-training-evaluation?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/rise-data-labs/jobs/c-ai-training-specialist",
-      "title": "C# AI Training Specialist",
-      "company": "Rise Data Labs",
-      "location": "Worldwide",
-      "category": "Data Science · AI-Training-Specialist · Data-Annotator · AI-Data-Quality-Specialist · C++-Developer · Machine-Learning-Data-Specialist",
-      "tags": [
-        "Data Science",
-        "AI-Training-Specialist",
-        "Data-Annotator",
-        "AI-Data-Quality-Specialist",
-        "C++-Developer",
-        "Machine-Learning-Data-Specialist"
-      ],
-      "description": "About this opportunity.  About Rise Data Labs Rise Data Labs is a leading AI training and data annotation company that specializes in creating high-quality training data for artificial intelligence systems.",
-      "publishedAt": 1796018008000,
-      "expiresAt": 1801202007000,
-      "salary": "",
-      "employmentType": "Contractor",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/rise-data-labs/jobs/c-ai-training-specialist?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/rise-data-labs/jobs/korean-ai-training-specialist",
-      "title": "Korean AI Training Specialist",
-      "company": "Rise Data Labs",
-      "location": "Worldwide",
-      "category": "Data Science · AI-Training-Specialist · Data-Annotator · Data-Quality-Specialist · Korean-Language-Specialist",
-      "tags": [
-        "Data Science",
-        "AI-Training-Specialist",
-        "Data-Annotator",
-        "Data-Quality-Specialist",
-        "Korean-Language-Specialist"
-      ],
-      "description": "About this opportunity.  About Rise Data Labs Rise Data Labs is a leading AI training and data annotation company that specializes in creating high-quality training data for artificial intelligence systems.",
-      "publishedAt": 1796016480000,
-      "expiresAt": 1801200480000,
-      "salary": "",
-      "employmentType": "Contractor",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/rise-data-labs/jobs/korean-ai-training-specialist?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/rise-data-labs/jobs/ai-training-specialist-organic-inorganic-chemistry-expert",
-      "title": "AI Training Specialist - Organic & Inorganic Chemistry Expert",
-      "company": "Rise Data Labs",
-      "location": "Worldwide",
-      "category": "Data Science · AI-Training-Specialist · Data-Annotator · Machine-Learning-Data-Specialist · Chemistry-Data-Quality-Analyst",
-      "tags": [
-        "Data Science",
-        "AI-Training-Specialist",
-        "Data-Annotator",
-        "Machine-Learning-Data-Specialist",
-        "Chemistry-Data-Quality-Analyst"
-      ],
-      "description": "About this opportunity.  About Rise Data Labs Rise Data Labs is a leading AI training and data annotation company that specializes in creating high-quality training data for artificial intelligence systems.",
-      "publishedAt": 1796012748000,
-      "expiresAt": 1801196747000,
-      "salary": "",
-      "employmentType": "Contractor",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/rise-data-labs/jobs/ai-training-specialist-organic-inorganic-chemistry-expert?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/vrinda-international/jobs/business-intelligence-bi-specialist",
-      "title": "Business Intelligence (BI) Specialist",
-      "company": "Vrinda International",
-      "location": "India",
-      "category": "Data Science · Developer · Business-Intelligence-Specialist · Business-Intelligence-Analyst · Data-Analytics-Specialist · ETL-Developer · Data-Warehouse-Specialist",
-      "tags": [
-        "Data Science",
-        "Developer",
-        "Business-Intelligence-Specialist",
-        "Business-Intelligence-Analyst",
-        "Data-Analytics-Specialist",
-        "ETL-Developer",
-        "Data-Warehouse-Specialist"
-      ],
-      "description": "Business Intelligence (BI) Specialist Summary We are seeking an experienced Business Intelligence (BI) Specialist to drive data-driven decision-making within our IT Services sector.",
-      "publishedAt": 1796003179000,
-      "expiresAt": 1801187178000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/vrinda-international/jobs/business-intelligence-bi-specialist?utm_source=api"
     }
   ]
 }
