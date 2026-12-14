@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-13T12:21:02.272Z",
+  "fetchedAt": "2026-12-14T07:29:11.155Z",
   "sources": [
     "Himalayas",
     "Jobicy",
@@ -8,6 +8,116 @@
   ],
   "failedSources": [],
   "jobs": [
+    {
+      "id": "himalayas:https://himalayas.app/companies/clear-demand/jobs/machine-learning-engineer-ml-systems",
+      "title": "Machine Learning Engineer - ML Systems",
+      "company": "Clear Demand",
+      "location": "India",
+      "category": "Data Science · Machine-Learning-Engineer · ML-Systems-Engineer · MLOps-Engineer · AI-Engineer",
+      "tags": [
+        "Data Science",
+        "Machine-Learning-Engineer",
+        "ML-Systems-Engineer",
+        "MLOps-Engineer",
+        "AI-Engineer"
+      ],
+      "description": "Role Summary This role is suited for a candidate with deeper interest and capability in machine learning systems, model development, model evaluation, inference workflows, experimentation, and analytical problem-solving.",
+      "publishedAt": 1797216443000,
+      "expiresAt": 1802400442000,
+      "salary": "",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/clear-demand/jobs/machine-learning-engineer-ml-systems?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/benchmark-construction-technology-corp/jobs/junior-lead-ml-engineer-computer-vision",
+      "title": "Junior Lead ML Engineer - Computer Vision",
+      "company": "Benchmark Construction Technology Corp",
+      "location": "India",
+      "category": "Data Science · Machine-Learning-Engineer · Computer-Vision-Engineer",
+      "tags": [
+        "Data Science",
+        "Machine-Learning-Engineer",
+        "Computer-Vision-Engineer"
+      ],
+      "description": "About Benchmark Construction Technology Benchmark (formerly BotBuilt, Y Combinator W21) is building the next generation of technology behind American homebuilding.",
+      "publishedAt": 1797184759000,
+      "expiresAt": 1802368758000,
+      "salary": "",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/benchmark-construction-technology-corp/jobs/junior-lead-ml-engineer-computer-vision?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/mercor/jobs/computational-biologist-fully-remote-up-to-110-hr",
+      "title": "Computational Biologist - Fully Remote | Up to $110/hr",
+      "company": "Mercor",
+      "location": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
+      "category": "Research & Development · Computational-Biologist · Bioinformatics-Scientist · Bioinformatics-Analyst · Bioinformatics-Engineer · Genomics-Analyst · Computational-Biology-Developer · Computational-Biology",
+      "tags": [
+        "Research & Development",
+        "Computational-Biologist",
+        "Bioinformatics-Scientist",
+        "Bioinformatics-Analyst",
+        "Bioinformatics-Engineer",
+        "Genomics-Analyst",
+        "Computational-Biology-Developer",
+        "Computational-Biology"
+      ],
+      "description": "About the job Mercor connects elite creative and technical talent with leading AI research labs.",
+      "publishedAt": 1797183910000,
+      "expiresAt": 1802367910000,
+      "salary": "USD 90–110 hourly",
+      "employmentType": "Contractor",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/mercor/jobs/computational-biologist-fully-remote-up-to-110-hr?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/forbes/jobs/lead-data-engineer",
+      "title": "Lead Data Engineer",
+      "company": "Forbes",
+      "location": "India",
+      "category": "Data Science · Data-Engineer · Data-Engineering-Manager · Data-Platform-Lead",
+      "tags": [
+        "Data Science",
+        "Data-Engineer",
+        "Data-Engineering-Manager",
+        "Data-Platform-Lead"
+      ],
+      "description": "Forbes Advisor is a high-growth digital media and technology company dedicated to helping consumers make confident, informed decisions about their money, health, careers, and everyday life.",
+      "publishedAt": 1797171053000,
+      "expiresAt": 1802355052000,
+      "salary": "",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/forbes/jobs/lead-data-engineer?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/srijan-technologies/jobs/ai-engineer",
+      "title": "AI Engineer",
+      "company": "Srijan Technologies",
+      "location": "India",
+      "category": "Data Science · AI-Engineer · Agentic-AI-Engineer · Generative-AI-Engineer · Machine-Learning-Engineer",
+      "tags": [
+        "Data Science",
+        "AI-Engineer",
+        "Agentic-AI-Engineer",
+        "Generative-AI-Engineer",
+        "Machine-Learning-Engineer"
+      ],
+      "description": "About US:- We turn customer challenges into growth opportunities.",
+      "publishedAt": 1797162254000,
+      "expiresAt": 1802346253000,
+      "salary": "",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/srijan-technologies/jobs/ai-engineer?utm_source=api"
+    },
     {
       "id": "himalayas:https://himalayas.app/companies/syscort-mena-fzco/jobs/consultant-finance-ai-automation-analytics",
       "title": "Consultant - Finance AI, Automation & Analytics",
@@ -30,6 +140,30 @@
       "source": "Himalayas",
       "sourceHome": "https://himalayas.app/",
       "applyUrl": "https://himalayas.app/companies/syscort-mena-fzco/jobs/consultant-finance-ai-automation-analytics?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/wex/jobs/senior-software-engineer-semantic-data-lake",
+      "title": "Senior Software Engineer - Semantic Data Lake",
+      "company": "wex",
+      "location": "India",
+      "category": "Developer · Data Science · Software-Engineer · Data-Engineering · Semantic-Layer-Semantic-Data-Platforms · AI-Native-Engineering · Platform-Engineering",
+      "tags": [
+        "Developer",
+        "Data Science",
+        "Software-Engineer",
+        "Data-Engineering",
+        "Semantic-Layer-Semantic-Data-Platforms",
+        "AI-Native-Engineering",
+        "Platform-Engineering"
+      ],
+      "description": "About the team / Role Senior Software Engineer, Semantic Data Team WEX is reimagining its enterprise data platform with a powerful goal: transforming raw data into semantically meaningful, reusable, and trusted business assets.",
+      "publishedAt": 1797158674000,
+      "expiresAt": 1802342674000,
+      "salary": "",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/wex/jobs/senior-software-engineer-semantic-data-lake?utm_source=api"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/revvity/jobs/vmware-system-engineer",
@@ -55,6 +189,30 @@
       "applyUrl": "https://himalayas.app/companies/revvity/jobs/vmware-system-engineer?utm_source=api"
     },
     {
+      "id": "himalayas:https://himalayas.app/companies/evs-inc/jobs/ai-solutions-engineer",
+      "title": "AI Solutions Engineer",
+      "company": "EVS, Inc.",
+      "location": "India",
+      "category": "Data Science · Developer · AI-Solutions-Engineer · Machine-Learning-Engineer · AI-Engineer · LLM-Engineer · Software-Engineer",
+      "tags": [
+        "Data Science",
+        "Developer",
+        "AI-Solutions-Engineer",
+        "Machine-Learning-Engineer",
+        "AI-Engineer",
+        "LLM-Engineer",
+        "Software-Engineer"
+      ],
+      "description": "COMPANY Ready to join EVS?  We're not just engineers and surveyors; we're the dream team of innovation!",
+      "publishedAt": 1797149482000,
+      "expiresAt": 1802333482000,
+      "salary": "",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/evs-inc/jobs/ai-solutions-engineer?utm_source=api"
+    },
+    {
       "id": "himalayas:https://himalayas.app/companies/endava/jobs/sap-process-analyst-make-pom",
       "title": "SAP Process Analyst -MAKE/POM",
       "company": "Endava",
@@ -77,30 +235,6 @@
       "applyUrl": "https://himalayas.app/companies/endava/jobs/sap-process-analyst-make-pom?utm_source=api"
     },
     {
-      "id": "himalayas:https://himalayas.app/companies/webengage/jobs/growth-associate-mar-tech",
-      "title": "Growth Associate, Mar-tech",
-      "company": "WebEngage",
-      "location": "India",
-      "category": "Customer Service · Marketing · Growth-Associate · Customer-Success-Manager · Marketing-Technology-Consultant · Marketing-Analytics-Specialist · Marketing-Automation-Specialist",
-      "tags": [
-        "Customer Service",
-        "Marketing",
-        "Growth-Associate",
-        "Customer-Success-Manager",
-        "Marketing-Technology-Consultant",
-        "Marketing-Analytics-Specialist",
-        "Marketing-Automation-Specialist"
-      ],
-      "description": "About the role The role focuses on managing customer success in the context of marketing technology (Martech) and delivering value through consulting services.",
-      "publishedAt": 1797149062000,
-      "expiresAt": 1802333061000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/webengage/jobs/growth-associate-mar-tech?utm_source=api"
-    },
-    {
       "id": "jobicy:161693",
       "title": "FinOps Data Engineer",
       "company": "Supabase",
@@ -116,66 +250,25 @@
       "applyUrl": "https://jobicy.com/jobs/161693-finops-data-engineer"
     },
     {
-      "id": "jobicy:161669",
-      "title": "Engineering Manager - MLOps & Analytics",
-      "company": "Canonical",
-      "location": "Anywhere",
-      "category": "Software Engineering",
-      "tags": [],
-      "description": "The role of an Engineering Manager at Canonical As an Engineering Manager at Canonical, you must be technically strong, but your main responsibility is to run an effective team and develop the colleagues you manage. You will develop and review code as a leader, while at the same time staying aware of that the best&hellip;",
-      "publishedAt": 1797132736000,
-      "salary": "",
-      "employmentType": "Full-Time",
-      "source": "Jobicy",
-      "sourceHome": "https://jobicy.com/",
-      "applyUrl": "https://jobicy.com/jobs/161669-engineering-manager-mlops-analytics-2"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/clera/jobs/ai-engineer-core-product",
-      "title": "AI Engineer, Core Product",
-      "company": "Clera",
-      "location": "Worldwide",
-      "category": "Data Science · AI-Product-Engineer · Core-AI-Engineering · AI-Engineer · Applied-AI-Engineer · AI-Developer",
-      "tags": [
-        "Data Science",
-        "AI-Product-Engineer",
-        "Core-AI-Engineering",
-        "AI-Engineer",
-        "Applied-AI-Engineer",
-        "AI-Developer"
-      ],
-      "description": "About the Role Build and operate production AI features for a recruiting marketplace, working across LLM-powered agents, retrieval and ranking, RAG, and evaluation systems.",
-      "publishedAt": 1797122478000,
-      "expiresAt": 1802306478000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/clera/jobs/ai-engineer-core-product?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/webengage/jobs/data-engineer",
-      "title": "Data Engineer",
-      "company": "WebEngage",
+      "id": "himalayas:https://himalayas.app/companies/saaf-finance/jobs/senior-data-engineer-4609520236",
+      "title": "Senior Data Engineer",
+      "company": "Saaf Finance",
       "location": "India",
-      "category": "Data Science · Developer · Data-Engineer · Data-Pipeline-Engineer · ETL-Developer · Analytics-Engineer · Data-Warehouse-Engineer",
+      "category": "Data Science · Data-Engineering · Data-Engineer · Data-Platform-Engineer",
       "tags": [
         "Data Science",
-        "Developer",
+        "Data-Engineering",
         "Data-Engineer",
-        "Data-Pipeline-Engineer",
-        "ETL-Developer",
-        "Analytics-Engineer",
-        "Data-Warehouse-Engineer"
+        "Data-Platform-Engineer"
       ],
-      "description": "About WebEngage: WebEngage is an enterprise-grade customer engagement and retention platform that helps global brands across industries such as e-commerce, fintech, travel, edtech, gaming, media, and consumer apps.",
-      "publishedAt": 1797118379000,
-      "expiresAt": 1802302378000,
+      "description": "About This Role Saaf AI is building the future of mortgage lending by combining cutting-edge AI with robust data infrastructure.",
+      "publishedAt": 1797131941000,
+      "expiresAt": 1802315941000,
       "salary": "",
       "employmentType": "Full Time",
       "source": "Himalayas",
       "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/webengage/jobs/data-engineer?utm_source=api"
+      "applyUrl": "https://himalayas.app/companies/saaf-finance/jobs/senior-data-engineer-4609520236?utm_source=api"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/mondelez-international/jobs/data-scientist-3865983620",
@@ -1766,6 +1859,26 @@
       "applyUrl": "https://himalayas.app/companies/path/jobs/senior-technical-advisor-monitoring-evaluation-and-learning-mel-integrated?utm_source=api"
     },
     {
+      "id": "himalayas:https://himalayas.app/companies/forbes/jobs/data-engineering-manager",
+      "title": "Data Engineering Manager",
+      "company": "Forbes",
+      "location": "India",
+      "category": "Data-Engineering-Manager · Data-Engineering-Lead · Senior-Analytics-Engineering-Manager",
+      "tags": [
+        "Data-Engineering-Manager",
+        "Data-Engineering-Lead",
+        "Senior-Analytics-Engineering-Manager"
+      ],
+      "description": "Forbes Advisor is an initiative for consumers under the Forbes Marketplace umbrella that provides journalist- and expert-written insights, news and reviews on all things personal finance, health, business, and everyday life decisions.",
+      "publishedAt": 1796646789000,
+      "expiresAt": 1801830789000,
+      "salary": "",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/forbes/jobs/data-engineering-manager?utm_source=api"
+    },
+    {
       "id": "himalayas:https://himalayas.app/companies/lifted-an-upwork-company/jobs/ai-creative-intelligence-analysts-south-asia-central-asia",
       "title": "AI Creative Intelligence Analysts - South Asia & Central Asia",
       "company": "Lifted (an Upwork Company)",
@@ -1810,122 +1923,6 @@
       "source": "Himalayas",
       "sourceHome": "https://himalayas.app/",
       "applyUrl": "https://himalayas.app/companies/capgemini-technology-services/jobs/fbs-data-engineer-4212071181?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/tjx/jobs/staff-engineer-data-engineering-analytics-ai-ml",
-      "title": "Staff Engineer - Data Engineering, Analytics & AI/ML",
-      "company": "TJX",
-      "location": "India",
-      "category": "Data Science · Data-Engineer · Data-Engineering-Manager · Analytics-Engineer · Machine-Learning-Engineer",
-      "tags": [
-        "Data Science",
-        "Data-Engineer",
-        "Data-Engineering-Manager",
-        "Analytics-Engineer",
-        "Machine-Learning-Engineer"
-      ],
-      "description": "TJX CompaniesAt TJX Companies, every day brings new opportunities for growth, exploration, and achievement.",
-      "publishedAt": 1796586878000,
-      "expiresAt": 1801770877000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/tjx/jobs/staff-engineer-data-engineering-analytics-ai-ml?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/pontoonglobal/jobs/gcp-machine-learning-specialist",
-      "title": "GCP Machine Learning Specialist",
-      "company": "Pontoonglobal",
-      "location": "India",
-      "category": "Data Science · Machine-Learning-Engineer · Data-Engineer · Data-Scientist · GCP-Machine-Learning · Machine-Learning-Specialist",
-      "tags": [
-        "Data Science",
-        "Machine-Learning-Engineer",
-        "Data-Engineer",
-        "Data-Scientist",
-        "GCP-Machine-Learning",
-        "Machine-Learning-Specialist"
-      ],
-      "description": "Contractor Profile – GCP Machine Learning Specialist Remote Key Responsibilities: • Design, develop, and deploy machine learning models using Google Cloud Platform, particularly with Vertex AI.",
-      "publishedAt": 1796585414000,
-      "expiresAt": 1799054502000,
-      "salary": "INR 10,00,000–20,00,000 annual",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/pontoonglobal/jobs/gcp-machine-learning-specialist?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/mashreq/jobs/avp-treasury-product-controller",
-      "title": "AVP-Treasury Product Controller",
-      "company": "Mashreq",
-      "location": "India",
-      "category": "Finance · Treasury-Product-Controller · Product-Control · Financial-Controller · Valuation-Controller · Financial-Control-Analyst",
-      "tags": [
-        "Finance",
-        "Treasury-Product-Controller",
-        "Product-Control",
-        "Financial-Controller",
-        "Valuation-Controller",
-        "Financial-Control-Analyst"
-      ],
-      "description": "Job Purpose: To execute independent daily Product Control activities covering TGM P&L, positions, valuations, reconciliations and control exceptions.",
-      "publishedAt": 1796583945000,
-      "expiresAt": 1801767944000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/mashreq/jobs/avp-treasury-product-controller?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/tjx/jobs/principal-engineer",
-      "title": "Principal Engineer",
-      "company": "TJX",
-      "location": "India",
-      "category": "Developer · Data Science · Principal-Engineer · Data-Engineer · Data-Platform-Engineer · Analytics-Engineer · Cloud-Data-Engineer",
-      "tags": [
-        "Developer",
-        "Data Science",
-        "Principal-Engineer",
-        "Data-Engineer",
-        "Data-Platform-Engineer",
-        "Analytics-Engineer",
-        "Cloud-Data-Engineer"
-      ],
-      "description": "TJX CompaniesAt TJX Companies, every day brings new opportunities for growth, exploration, and achievement.",
-      "publishedAt": 1796582741000,
-      "expiresAt": 1801766740000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/tjx/jobs/principal-engineer?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/tjx/jobs/sr-staff-engineer-data-modeler-and-analyst",
-      "title": "Sr.Staff Engineer – Data Modeler and Analyst",
-      "company": "TJX",
-      "location": "India",
-      "category": "Data Science · Developer · Data-Engineer · Data-Modeler · Data-Architect · Analytics-Engineer · Database-Engineer",
-      "tags": [
-        "Data Science",
-        "Developer",
-        "Data-Engineer",
-        "Data-Modeler",
-        "Data-Architect",
-        "Analytics-Engineer",
-        "Database-Engineer"
-      ],
-      "description": "TJX CompaniesAt TJX Companies, every day brings new opportunities for growth, exploration, and achievement.",
-      "publishedAt": 1796568985000,
-      "expiresAt": 1801752984000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/tjx/jobs/sr-staff-engineer-data-modeler-and-analyst?utm_source=api"
     }
   ]
 }
