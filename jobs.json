@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-14T07:29:11.155Z",
+  "fetchedAt": "2026-12-15T09:44:17.889Z",
   "sources": [
     "Himalayas",
     "Jobicy",
@@ -9,46 +9,256 @@
   "failedSources": [],
   "jobs": [
     {
-      "id": "himalayas:https://himalayas.app/companies/clear-demand/jobs/machine-learning-engineer-ml-systems",
-      "title": "Machine Learning Engineer - ML Systems",
-      "company": "Clear Demand",
+      "id": "himalayas:https://himalayas.app/companies/hcltech/jobs/sme-citrix-virtual-desktops-essentials-in",
+      "title": "SME - Citrix Virtual Desktops Essentials (IN)",
+      "company": "HCLTech",
       "location": "India",
-      "category": "Data Science · Machine-Learning-Engineer · ML-Systems-Engineer · MLOps-Engineer · AI-Engineer",
+      "category": "Customer Service · Technical-Support-Specialist · Desktop-Support-Engineer · Citrix-Administrator · IT-Support-Engineer · Service-Desk-Analyst",
       "tags": [
-        "Data Science",
-        "Machine-Learning-Engineer",
-        "ML-Systems-Engineer",
-        "MLOps-Engineer",
-        "AI-Engineer"
+        "Customer Service",
+        "Technical-Support-Specialist",
+        "Desktop-Support-Engineer",
+        "Citrix-Administrator",
+        "IT-Support-Engineer",
+        "Service-Desk-Analyst"
       ],
-      "description": "Role Summary This role is suited for a candidate with deeper interest and capability in machine learning systems, model development, model evaluation, inference workflows, experimentation, and analytical problem-solving.",
-      "publishedAt": 1797216443000,
-      "expiresAt": 1802400442000,
+      "description": "Job Summary The Subject Matter Expert (Support & Ops) plays a critical role in ensuring the timely resolution of escalated incidents while maintaining high standards of quality and customer satisfaction.",
+      "publishedAt": 1797324186000,
+      "expiresAt": 1802508185000,
       "salary": "",
       "employmentType": "Full Time",
       "source": "Himalayas",
       "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/clear-demand/jobs/machine-learning-engineer-ml-systems?utm_source=api"
+      "applyUrl": "https://himalayas.app/companies/hcltech/jobs/sme-citrix-virtual-desktops-essentials-in?utm_source=api"
     },
     {
-      "id": "himalayas:https://himalayas.app/companies/benchmark-construction-technology-corp/jobs/junior-lead-ml-engineer-computer-vision",
-      "title": "Junior Lead ML Engineer - Computer Vision",
-      "company": "Benchmark Construction Technology Corp",
+      "id": "himalayas:https://himalayas.app/companies/productive-playhouse/jobs/bilingual-project-contributor-marathi-english",
+      "title": "Bilingual Project Contributor (Marathi / English)",
+      "company": "Productive Playhouse",
       "location": "India",
-      "category": "Data Science · Machine-Learning-Engineer · Computer-Vision-Engineer",
+      "category": "Bilingual-Project-Contributor · Language-Quality-Specialist · Linguistic-QA-Analyst · Translation-Reviewer · Localization-Reviewer",
+      "tags": [
+        "Bilingual-Project-Contributor",
+        "Language-Quality-Specialist",
+        "Linguistic-QA-Analyst",
+        "Translation-Reviewer",
+        "Localization-Reviewer"
+      ],
+      "description": "🗣️ Get Paid to Be an Expert in Marathi You’re the person who spots a misplaced comma and catches the subtle phrasing that feels slightly off—and you know the exact grammar rules and cultural nuance to make both right.",
+      "publishedAt": 1797313086000,
+      "expiresAt": 1802497086000,
+      "salary": "",
+      "employmentType": "Contractor",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/productive-playhouse/jobs/bilingual-project-contributor-marathi-english?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/outsourced-pro-global/jobs/full-stack-ai-engineer-react-nestjs-india",
+      "title": "Full-Stack AI Engineer (React + NestJS) - INDIA",
+      "company": "Outsourced Pro Global",
+      "location": "India",
+      "category": "Developer · Data Science · Full-Stack-Engineer · AI-Engineer · Software-Engineer · Web-Developer · Backend-Engineer",
+      "tags": [
+        "Developer",
+        "Data Science",
+        "Full-Stack-Engineer",
+        "AI-Engineer",
+        "Software-Engineer",
+        "Web-Developer",
+        "Backend-Engineer"
+      ],
+      "description": "Benefits: • Service Fee: 150,000 INR per month - 200,000 INR per month (depending on experience) • Location: Remote – India • Job Type: Full Time | Day Shift (Sydney, Australia Time Zone) • 28 days of paid time off per year • Clear path for career growth and development Essential Requirements: • 3–5 years of full-stack development experience building web applications with TypeScript, React or Next.",
+      "publishedAt": 1797305466000,
+      "expiresAt": 1802489465000,
+      "salary": "INR 1,50,000–2,00,000 monthly",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/outsourced-pro-global/jobs/full-stack-ai-engineer-react-nestjs-india?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/productive-playhouse/jobs/bilingual-project-contributor-kannada-english",
+      "title": "Bilingual Project Contributor (Kannada / English)",
+      "company": "Productive Playhouse",
+      "location": "India",
+      "category": "Content Creator · Bilingual-Project-Contributor · Language-Quality-Reviewer · Localization-Specialist · Linguistic-QA-Analyst",
+      "tags": [
+        "Content Creator",
+        "Bilingual-Project-Contributor",
+        "Language-Quality-Reviewer",
+        "Localization-Specialist",
+        "Linguistic-QA-Analyst"
+      ],
+      "description": "🗣️ Get Paid to Be the Expert in Kannada You’re the person who spots a misplaced comma and catches the subtle phrasing that feels slightly off—and you know the exact grammar rules and cultural nuance to make both right.",
+      "publishedAt": 1797301583000,
+      "expiresAt": 1802485583000,
+      "salary": "",
+      "employmentType": "Contractor",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/productive-playhouse/jobs/bilingual-project-contributor-kannada-english?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/synthlane-technologies-private-limited/jobs/ai-engineer",
+      "title": "AI Engineer",
+      "company": "Synthlane Technologies Private Limited",
+      "location": "India",
+      "category": "Data Science · AI-Engineer · LLM-Engineer · AI-Platform-Engineer · AI-Agent-Systems-Engineer · Machine-Learning-Engineer",
       "tags": [
         "Data Science",
-        "Machine-Learning-Engineer",
-        "Computer-Vision-Engineer"
+        "AI-Engineer",
+        "LLM-Engineer",
+        "AI-Platform-Engineer",
+        "AI-Agent-Systems-Engineer",
+        "Machine-Learning-Engineer"
       ],
-      "description": "About Benchmark Construction Technology Benchmark (formerly BotBuilt, Y Combinator W21) is building the next generation of technology behind American homebuilding.",
-      "publishedAt": 1797184759000,
-      "expiresAt": 1802368758000,
+      "description": "Gurugram or Remote · Contract-to-hire · 3–5 years AI Engineer Agent Execution Platform · Digital Manufacturing Agents We are hiring an AI Engineer to build production agents that plan, act inside real systems and check their own results, for a global pharmaceutical manufacturing client.",
+      "publishedAt": 1797279679000,
+      "expiresAt": 1802463679000,
+      "salary": "",
+      "employmentType": "Temporary",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/synthlane-technologies-private-limited/jobs/ai-engineer?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/porch-group/jobs/compensation-analyst-5652402822",
+      "title": "Compensation Analyst",
+      "company": "Porch Group",
+      "location": "India",
+      "category": "Compensation-Analyst · Total-Rewards-Analyst · Compensation-Specialist · HR-Compensation-Analyst",
+      "tags": [
+        "Compensation-Analyst",
+        "Total-Rewards-Analyst",
+        "Compensation-Specialist",
+        "HR-Compensation-Analyst"
+      ],
+      "description": "Porch Group is a leading vertical software and insurance platform and is positioned to be the best partner to help homebuyers move, maintain, and fully protect their homes.",
+      "publishedAt": 1797279094000,
+      "expiresAt": 1802463093000,
+      "salary": "INR 10,68,800–14,96,300 annual",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/porch-group/jobs/compensation-analyst-5652402822?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/productive-playhouse/jobs/gujarati-language-project-contributor",
+      "title": "Gujarati Language Project Contributor",
+      "company": "Productive Playhouse",
+      "location": "India",
+      "category": "Content Creator · Language-Project-Contributor · Gujarati-Translator · Transcriptionist · Language-Data-Annotator · Linguistic-QA-Analyst",
+      "tags": [
+        "Content Creator",
+        "Language-Project-Contributor",
+        "Gujarati-Translator",
+        "Transcriptionist",
+        "Language-Data-Annotator",
+        "Linguistic-QA-Analyst"
+      ],
+      "description": "🗣️ Get Paid to Put Your Gujarati Skills to Work You have a sharp eye for clean grammar and punctuation, plus the cultural instinct to know when phrasing sounds genuinely natural—and when it doesn’t.",
+      "publishedAt": 1797268138000,
+      "expiresAt": 1802452138000,
+      "salary": "",
+      "employmentType": "Contractor",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/productive-playhouse/jobs/gujarati-language-project-contributor?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/atlassian/jobs/principal-analyst-sales-operations-apac",
+      "title": "Principal Analyst, Sales Operations - APAC",
+      "company": "Atlassian",
+      "location": "India",
+      "category": "Sales · Sales-Operations-Analyst · Revenue-Operations-Analyst · Sales-Operations-Manager",
+      "tags": [
+        "Sales",
+        "Sales-Operations-Analyst",
+        "Revenue-Operations-Analyst",
+        "Sales-Operations-Manager"
+      ],
+      "description": "Overview Working at Atlassian Atlassians can choose where they work – whether in an office, from home, or a combination of the two.",
+      "publishedAt": 1797266955000,
+      "expiresAt": 1802450955000,
       "salary": "",
       "employmentType": "Full Time",
       "source": "Himalayas",
       "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/benchmark-construction-technology-corp/jobs/junior-lead-ml-engineer-computer-vision?utm_source=api"
+      "applyUrl": "https://himalayas.app/companies/atlassian/jobs/principal-analyst-sales-operations-apac?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/globalization-partners/jobs/principal-data-scientist",
+      "title": "Principal Data Scientist",
+      "company": "Globalization Partners",
+      "location": "India",
+      "category": "Data Science · Data-Science · Product-Analytics · Applied-Data-Science · Machine-Learning-Engineering · AI-ML · Data-Scientist",
+      "tags": [
+        "Data Science",
+        "Data-Science",
+        "Product-Analytics",
+        "Applied-Data-Science",
+        "Machine-Learning-Engineering",
+        "AI-ML",
+        "Data-Scientist"
+      ],
+      "description": "About Us Our leading SaaS-based Global Employment Platform™ enables clients to expand into over 180 countries quickly and efficiently, without the complexities of establishing local entities.",
+      "publishedAt": 1797266646000,
+      "expiresAt": 1802450646000,
+      "salary": "",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/globalization-partners/jobs/principal-data-scientist?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/productive-playhouse/jobs/bilingual-project-contributor-telugu-english",
+      "title": "Bilingual Project Contributor (Telugu / English)",
+      "company": "Productive Playhouse",
+      "location": "India",
+      "category": "Bilingual-Project-Contributor · Language-Quality-Reviewer · Linguistic-QA-Analyst · Tamil-Language-Specialist · Localization-Reviewer",
+      "tags": [
+        "Bilingual-Project-Contributor",
+        "Language-Quality-Reviewer",
+        "Linguistic-QA-Analyst",
+        "Tamil-Language-Specialist",
+        "Localization-Reviewer"
+      ],
+      "description": "🗣️ Get Paid to Be an Expert in Telugu You’re the person who spots a misplaced comma and catches the subtle phrasing that feels slightly off—and you know the exact grammar rules and cultural nuance to make both right.",
+      "publishedAt": 1797258432000,
+      "expiresAt": 1802439482000,
+      "salary": "",
+      "employmentType": "Contractor",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/productive-playhouse/jobs/bilingual-project-contributor-telugu-english?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/micro1/jobs/ai-trainer-ml-engineering",
+      "title": "AI Trainer (ML Engineering)",
+      "company": "micro1",
+      "location": "Worldwide",
+      "category": "Data Science · AI-Model-Trainer · AI-ML-Training · Freelance-Engineering-AI-Trainer · AI-Training-Data-Engineer · Technical-AI-Trainer · AI-Data-Trainer · AI-Language-Model-Trainer · Data-Science · AI-Training",
+      "tags": [
+        "Data Science",
+        "AI-Model-Trainer",
+        "AI-ML-Training",
+        "Freelance-Engineering-AI-Trainer",
+        "AI-Training-Data-Engineer",
+        "Technical-AI-Trainer",
+        "AI-Data-Trainer",
+        "AI-Language-Model-Trainer",
+        "Data-Science",
+        "AI-Training"
+      ],
+      "description": "Pay: $60–$120/hour equivalent, paid per accepted task Location: Global, fully remote Job Type: Contractor Time Commitment: 15+ hours per week Schedule: Flexible micro1 is looking for Machine Learning Engineers with prior professional AI-training or model-evaluation experience to support a project focused on improving advanced AI systems.",
+      "publishedAt": 1797253210000,
+      "expiresAt": 1799425517000,
+      "salary": "",
+      "employmentType": "Contractor",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/micro1/jobs/ai-trainer-ml-engineering?utm_source=api"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/mercor/jobs/computational-biologist-fully-remote-up-to-110-hr",
@@ -142,30 +352,6 @@
       "applyUrl": "https://himalayas.app/companies/syscort-mena-fzco/jobs/consultant-finance-ai-automation-analytics?utm_source=api"
     },
     {
-      "id": "himalayas:https://himalayas.app/companies/wex/jobs/senior-software-engineer-semantic-data-lake",
-      "title": "Senior Software Engineer - Semantic Data Lake",
-      "company": "wex",
-      "location": "India",
-      "category": "Developer · Data Science · Software-Engineer · Data-Engineering · Semantic-Layer-Semantic-Data-Platforms · AI-Native-Engineering · Platform-Engineering",
-      "tags": [
-        "Developer",
-        "Data Science",
-        "Software-Engineer",
-        "Data-Engineering",
-        "Semantic-Layer-Semantic-Data-Platforms",
-        "AI-Native-Engineering",
-        "Platform-Engineering"
-      ],
-      "description": "About the team / Role Senior Software Engineer, Semantic Data Team WEX is reimagining its enterprise data platform with a powerful goal: transforming raw data into semantically meaningful, reusable, and trusted business assets.",
-      "publishedAt": 1797158674000,
-      "expiresAt": 1802342674000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/wex/jobs/senior-software-engineer-semantic-data-lake?utm_source=api"
-    },
-    {
       "id": "himalayas:https://himalayas.app/companies/revvity/jobs/vmware-system-engineer",
       "title": "VMware System Engineer",
       "company": "Revvity",
@@ -250,25 +436,19 @@
       "applyUrl": "https://jobicy.com/jobs/161693-finops-data-engineer"
     },
     {
-      "id": "himalayas:https://himalayas.app/companies/saaf-finance/jobs/senior-data-engineer-4609520236",
-      "title": "Senior Data Engineer",
-      "company": "Saaf Finance",
-      "location": "India",
-      "category": "Data Science · Data-Engineering · Data-Engineer · Data-Platform-Engineer",
-      "tags": [
-        "Data Science",
-        "Data-Engineering",
-        "Data-Engineer",
-        "Data-Platform-Engineer"
-      ],
-      "description": "About This Role Saaf AI is building the future of mortgage lending by combining cutting-edge AI with robust data infrastructure.",
-      "publishedAt": 1797131941000,
-      "expiresAt": 1802315941000,
+      "id": "jobicy:161669",
+      "title": "Engineering Manager - MLOps & Analytics",
+      "company": "Canonical",
+      "location": "Anywhere",
+      "category": "Software Engineering",
+      "tags": [],
+      "description": "The role of an Engineering Manager at Canonical As an Engineering Manager at Canonical, you must be technically strong, but your main responsibility is to run an effective team and develop the colleagues you manage. You will develop and review code as a leader, while at the same time staying aware of that the best&hellip;",
+      "publishedAt": 1797132736000,
       "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/saaf-finance/jobs/senior-data-engineer-4609520236?utm_source=api"
+      "employmentType": "Full-Time",
+      "source": "Jobicy",
+      "sourceHome": "https://jobicy.com/",
+      "applyUrl": "https://jobicy.com/jobs/161669-engineering-manager-mlops-analytics-2"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/mondelez-international/jobs/data-scientist-3865983620",
@@ -446,29 +626,6 @@
       "applyUrl": "https://himalayas.app/companies/ciena/jobs/insider-risk-associate-corporate-security?utm_source=api"
     },
     {
-      "id": "himalayas:https://himalayas.app/companies/clanx/jobs/senior-applied-ai-engineer-remote",
-      "title": "Senior Applied AI Engineer - Remote",
-      "company": "ClanX",
-      "location": "India",
-      "category": "Data Science · Applied-AI-Engineer · Machine-Learning-Engineer · AI-Engineer · MLOps-Engineer · LLM-Engineer",
-      "tags": [
-        "Data Science",
-        "Applied-AI-Engineer",
-        "Machine-Learning-Engineer",
-        "AI-Engineer",
-        "MLOps-Engineer",
-        "LLM-Engineer"
-      ],
-      "description": "Applied AI Engineer with 3+ years of experience in core machine learning, model training, fine-tuning, and production deployment, building scalable AI systems and LLM-powered applications.",
-      "publishedAt": 1797094206000,
-      "expiresAt": 1802211691000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/clanx/jobs/senior-applied-ai-engineer-remote?utm_source=api"
-    },
-    {
       "id": "himalayas:https://himalayas.app/companies/mercor/jobs/analytics-leader-fully-remote-upto-70-hr",
       "title": "Analytics Leader - Fully Remote | Upto $70/hr",
       "company": "Mercor",
@@ -587,28 +744,6 @@
       "applyUrl": "https://himalayas.app/companies/altera-digital-health/jobs/sr-operations-consultant?utm_source=api"
     },
     {
-      "id": "himalayas:https://himalayas.app/companies/firmable/jobs/data-engineer",
-      "title": "Data Engineer",
-      "company": "Firmable",
-      "location": "India",
-      "category": "Data Science · Data-Engineer · Data-Platform-Engineer · Analytics-Engineer · Machine-Learning-Engineer",
-      "tags": [
-        "Data Science",
-        "Data-Engineer",
-        "Data-Platform-Engineer",
-        "Analytics-Engineer",
-        "Machine-Learning-Engineer"
-      ],
-      "description": "Read this first.  This role is not for you if: • Your LLM work is limited to ChatGPT, Copilot autocomplete, or a notebook demo that never ran in production • You've never measured how often an LLM step in your pipeline gets it wrong • You've only worked with tables of thousands of rows, not millions or billions • You've only built pipelines in drag-and-drop ETL tools (Informatica, SSIS, ADF), not in code • You've never owned a production pipeline, including fixing it when it breaks • Your experience is mostly services or consulting delivery, moving between client projects without long-term ownership • You need detailed specs, fixed hours, or close supervision • You don't use AI coding tools daily, or you can't show work you shipped with them Firmable sells company and people data to sales teams across Asia Pacific and the US, and we're taking it worldwide.",
-      "publishedAt": 1797073774000,
-      "expiresAt": 1802257774000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/firmable/jobs/data-engineer?utm_source=api"
-    },
-    {
       "id": "himalayas:https://himalayas.app/companies/rediminds-inc/jobs/security-analyst-ind",
       "title": "Security Analyst - IND",
       "company": "RediMinds, Inc.",
@@ -671,35 +806,6 @@
       "applyUrl": "https://jobicy.com/jobs/155031-compliance-analyst-senior-compliance-analyst-special-investigations"
     },
     {
-      "id": "himalayas:https://himalayas.app/companies/bjak/jobs/backend-software-engineer-ai-finance-agent-630278728",
-      "title": "Backend Software Engineer - AI Finance Agent",
-      "company": "Bjak",
-      "location": "India",
-      "category": "Developer · Data Science · AI-Fintech-Backend-Engineer · Backend-AI-Engineer · AI-Backend-Engineer · Backend-Software-Engineer-(Fintech) · Backend-Engineer-(Fintech) · Fintech-Backend-Developer · Backend-AI-Engineering · Backend-Engineer · AI-Agent-Engineer · Software-Engineer",
-      "tags": [
-        "Developer",
-        "Data Science",
-        "AI-Fintech-Backend-Engineer",
-        "Backend-AI-Engineer",
-        "AI-Backend-Engineer",
-        "Backend-Software-Engineer-(Fintech)",
-        "Backend-Engineer-(Fintech)",
-        "Fintech-Backend-Developer",
-        "Backend-AI-Engineering",
-        "Backend-Engineer",
-        "AI-Agent-Engineer",
-        "Software-Engineer"
-      ],
-      "description": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money.",
-      "publishedAt": 1797043923000,
-      "expiresAt": 1802227923000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/bjak/jobs/backend-software-engineer-ai-finance-agent-630278728?utm_source=api"
-    },
-    {
       "id": "himalayas:https://himalayas.app/companies/ensemble-health-partners/jobs/senior-ai-engineer",
       "title": "Senior AI Engineer",
       "company": "Ensemble Health Partners",
@@ -721,30 +827,6 @@
       "source": "Himalayas",
       "sourceHome": "https://himalayas.app/",
       "applyUrl": "https://himalayas.app/companies/ensemble-health-partners/jobs/senior-ai-engineer?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/clipbook-com/jobs/media-intelligence-associate-part-time-weekend-coverage-india-5882108528",
-      "title": "Media Intelligence Associate (Part-Time, Weekend Coverage) - India",
-      "company": "Clipbook",
-      "location": "India",
-      "category": "Marketing · Media-Intelligence-Analyst · Media-Analytics-Specialist · Media-Research-Analyst · Media-Researcher · Media-Assistant · Market-Research-Analyst",
-      "tags": [
-        "Marketing",
-        "Media-Intelligence-Analyst",
-        "Media-Analytics-Specialist",
-        "Media-Research-Analyst",
-        "Media-Researcher",
-        "Media-Assistant",
-        "Market-Research-Analyst"
-      ],
-      "description": "Clipbook is seeking a detail-oriented, client-focused Part-Time Media Intelligence Associate to support weekend media monitoring and reporting needs.",
-      "publishedAt": 1797036149000,
-      "expiresAt": 1802220149000,
-      "salary": "USD 20–20 hourly",
-      "employmentType": "Part Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/clipbook-com/jobs/media-intelligence-associate-part-time-weekend-coverage-india-5882108528?utm_source=api"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/appen/jobs/applied-ai-research-engineer-3805186317",
@@ -864,57 +946,26 @@
       "applyUrl": "https://himalayas.app/companies/xtglobal-infotech-limited/jobs/data-engineer?utm_source=api"
     },
     {
-      "id": "himalayas:https://himalayas.app/companies/accuknox/jobs/ai-ml-trainee",
-      "title": "AI/ML Trainee",
-      "company": "AccuKnox",
+      "id": "himalayas:https://himalayas.app/companies/firstsourc/jobs/senior-analyst-underwriting-remote-tt",
+      "title": "Senior Analyst - Underwriting (Remote, TT)",
+      "company": "firstsourc",
       "location": "India",
-      "category": "Data Science · Developer · Machine-Learning-Engineer · AI-Engineer · Python-Developer · Data-Scientist · ML-Data-Scientist · Internship-In-AI-ML · AI-ML-Entry-Level-Associate · Artificial-Intelligence-Intern · AI-Data-Science · Machine-Learning · AI-ML · AI",
+      "category": "Legal · Underwriting-Analyst · Underwriting-Associate · Insurance-Analyst · Risk-Analyst",
       "tags": [
-        "Data Science",
-        "Developer",
-        "Machine-Learning-Engineer",
-        "AI-Engineer",
-        "Python-Developer",
-        "Data-Scientist",
-        "ML-Data-Scientist",
-        "Internship-In-AI-ML",
-        "AI-ML-Entry-Level-Associate",
-        "Artificial-Intelligence-Intern",
-        "AI-Data-Science",
-        "Machine-Learning",
-        "AI-ML",
-        "AI"
+        "Legal",
+        "Underwriting-Analyst",
+        "Underwriting-Associate",
+        "Insurance-Analyst",
+        "Risk-Analyst"
       ],
-      "description": "This is a remote position.  About Us AccuKnox provides a Zero Trust Cloud Native Application Security (CNAPP) platform.",
-      "publishedAt": 1797007380000,
-      "expiresAt": 1802191380000,
+      "description": "Job Title: Senior Analyst - Underwriting (Associate) Location: Brigade Tech Gardens, Bangalore Job Summary: We are seeking a highly skilled and detail-oriented Senior Analyst - Underwriting (Associate) to join our dynamic team at Brigade Tech Gardens, Bangalore.",
+      "publishedAt": 1797006513000,
+      "expiresAt": 1798502400000,
       "salary": "",
-      "employmentType": "Intern",
+      "employmentType": "Full Time",
       "source": "Himalayas",
       "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/accuknox/jobs/ai-ml-trainee?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/wai-global/jobs/product-support-catalog-analyst",
-      "title": "Product Support & Catalog Analyst",
-      "company": "WAI Global",
-      "location": "India",
-      "category": "Product-Support-Analyst · Catalog-Analyst · Product-Data-Analyst · Product-Management-Analyst · Master-Data-Analyst",
-      "tags": [
-        "Product-Support-Analyst",
-        "Catalog-Analyst",
-        "Product-Data-Analyst",
-        "Product-Management-Analyst",
-        "Master-Data-Analyst"
-      ],
-      "description": "The Product Support & Catalog Analyst plays a key role in executing product and catalog initiatives by supporting research, product data management, and the setup and release of parts for regional vehicle applications.",
-      "publishedAt": 1797001424000,
-      "expiresAt": 1802185422000,
-      "salary": "",
-      "employmentType": "Contractor",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/wai-global/jobs/product-support-catalog-analyst?utm_source=api"
+      "applyUrl": "https://himalayas.app/companies/firstsourc/jobs/senior-analyst-underwriting-remote-tt?utm_source=api"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/cision/jobs/business-systems-analyst-iii",
@@ -1084,29 +1135,6 @@
       "applyUrl": "https://himalayas.app/companies/motorola-solutions/jobs/oracle-incentive-compensation-product-owner-1910065451?utm_source=api"
     },
     {
-      "id": "himalayas:https://himalayas.app/companies/alight-solutions/jobs/ai-ml-architect",
-      "title": "AI/ML Architect",
-      "company": "Alight Solutions",
-      "location": "India",
-      "category": "Data Science · AI-ML-Architect · Machine-Learning-Architect · Generative-AI-Architect · Applied-AI-Engineer · Machine-Learning-Engineer",
-      "tags": [
-        "Data Science",
-        "AI-ML-Architect",
-        "Machine-Learning-Architect",
-        "Generative-AI-Architect",
-        "Applied-AI-Engineer",
-        "Machine-Learning-Engineer"
-      ],
-      "description": "Our Story At Alight, we believe a company’s success starts with its people.",
-      "publishedAt": 1796931129000,
-      "expiresAt": 1802115128000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/alight-solutions/jobs/ai-ml-architect?utm_source=api"
-    },
-    {
       "id": "himalayas:https://himalayas.app/companies/worldwide-clinical-trials/jobs/senior-medical-writer-and-evidence-analyst-9972767786",
       "title": "Senior Medical Writer and Evidence Analyst",
       "company": "Worldwide Clinical Trials",
@@ -1156,32 +1184,6 @@
       "applyUrl": "https://himalayas.app/companies/quantum-strides-llc/jobs/ai-engineer-with-watsonx-experience?utm_source=api"
     },
     {
-      "id": "himalayas:https://himalayas.app/companies/micro1/jobs/ai-ml-engineer-internal-platforms-5918134720",
-      "title": "AI/ML Engineer, Internal Platforms",
-      "company": "micro1",
-      "location": "Worldwide",
-      "category": "Data Science · Developer · AI-ML-Platform-Engineer · Internal-Platform-Engineer · AI-Platform-Engineer · Platform-AI-Engineer · ML-Infrastructure-Engineer · MLOps-Engineer · Platform-Engineer",
-      "tags": [
-        "Data Science",
-        "Developer",
-        "AI-ML-Platform-Engineer",
-        "Internal-Platform-Engineer",
-        "AI-Platform-Engineer",
-        "Platform-AI-Engineer",
-        "ML-Infrastructure-Engineer",
-        "MLOps-Engineer",
-        "Platform-Engineer"
-      ],
-      "description": "Job Title: AI/ML Engineer, Internal Platforms Job Type: Full-time Location: Remote The Role Join our team to build and improve a next-generation AI recruiting agent.",
-      "publishedAt": 1796916610000,
-      "expiresAt": 1802100609000,
-      "salary": "USD 2,20,000–3,00,000 annual",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/micro1/jobs/ai-ml-engineer-internal-platforms-5918134720?utm_source=api"
-    },
-    {
       "id": "himalayas:https://himalayas.app/companies/okto-payments/jobs/payops-specialist-in126-pay",
       "title": "PayOps Specialist (IN126-PAY)",
       "company": "OKTO PAYMENTS",
@@ -1202,28 +1204,6 @@
       "source": "Himalayas",
       "sourceHome": "https://himalayas.app/",
       "applyUrl": "https://himalayas.app/companies/okto-payments/jobs/payops-specialist-in126-pay?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/v4c-ai/jobs/lead-data-engineer",
-      "title": "Lead Data Engineer",
-      "company": "V4C.ai",
-      "location": "India",
-      "category": "Data Science · Data-Engineer · Data-Engineering-Manager · Analytics-Engineer · Big-Data-Engineer",
-      "tags": [
-        "Data Science",
-        "Data-Engineer",
-        "Data-Engineering-Manager",
-        "Analytics-Engineer",
-        "Big-Data-Engineer"
-      ],
-      "description": "We are seeking a highly experienced and hands-on Lead Data Engineer to drive the development and optimization of high-performance data pipelines and Lakehouse solutions.",
-      "publishedAt": 1796908680000,
-      "expiresAt": 1802092679000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/v4c-ai/jobs/lead-data-engineer?utm_source=api"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/majesco/jobs/principal-business-analyst",
@@ -1247,30 +1227,6 @@
       "source": "Himalayas",
       "sourceHome": "https://himalayas.app/",
       "applyUrl": "https://himalayas.app/companies/majesco/jobs/principal-business-analyst?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/nerdy/jobs/principal-software-engineer",
-      "title": "Principal Software Engineer",
-      "company": "Nerdy",
-      "location": "India",
-      "category": "Developer · Data Science · Principal-Software-Engineer · Software-Engineer · Software-Architect · AI-ML-Engineer · Machine-Learning-Engineer",
-      "tags": [
-        "Developer",
-        "Data Science",
-        "Principal-Software-Engineer",
-        "Software-Engineer",
-        "Software-Architect",
-        "AI-ML-Engineer",
-        "Machine-Learning-Engineer"
-      ],
-      "description": "Overview: As the principal engineer, you will define and drive Nerdy’s technical vision and architecture across multiple teams, architect complex systems at scale, and elevate engineering quality—while advancing AI-powered capabilities that improve how learners and tutors connect and succeed.",
-      "publishedAt": 1796890305000,
-      "expiresAt": 1802074304000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/nerdy/jobs/principal-software-engineer?utm_source=api"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/marrina-decisions/jobs/remote-india-ai-engineer-saas-platform",
@@ -1422,6 +1378,38 @@
       "applyUrl": "https://himalayas.app/companies/quantum-strides-llc/jobs/ai-engineer-with-aws-experience?utm_source=api"
     },
     {
+      "id": "himalayas:https://himalayas.app/companies/mercor/jobs/astrophysics-software-designer-expert-5765030042",
+      "title": "Astrophysics Software Designer - Expert",
+      "company": "Mercor",
+      "location": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
+      "category": "Data Science · Developer · Research-Scientist · Software-Engineer · Computational-Scientist · AI-Researcher · Assessment-Designer · Scientific-Software-Developer · Computational-Astrophysicist · Astrophysics-Engineer · Astrophysics-Specialist · Software-Designer · Scientific-Software-Engineer · Scientific-Computing-Expert · Astrophysics-Researcher",
+      "tags": [
+        "Data Science",
+        "Developer",
+        "Research-Scientist",
+        "Software-Engineer",
+        "Computational-Scientist",
+        "AI-Researcher",
+        "Assessment-Designer",
+        "Scientific-Software-Developer",
+        "Computational-Astrophysicist",
+        "Astrophysics-Engineer",
+        "Astrophysics-Specialist",
+        "Software-Designer",
+        "Scientific-Software-Engineer",
+        "Scientific-Computing-Expert",
+        "Astrophysics-Researcher"
+      ],
+      "description": "About the job Mercor connects elite creative and technical talent with leading AI research labs.",
+      "publishedAt": 1796858909000,
+      "expiresAt": 1802042909000,
+      "salary": "USD 70–100 hourly",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/mercor/jobs/astrophysics-software-designer-expert-5765030042?utm_source=api"
+    },
+    {
       "id": "himalayas:https://himalayas.app/companies/tensorpass/jobs/ai-engineer",
       "title": "AI Engineer",
       "company": "TensorPass",
@@ -1471,6 +1459,29 @@
       "source": "Himalayas",
       "sourceHome": "https://himalayas.app/",
       "applyUrl": "https://himalayas.app/companies/cynet-com/jobs/senior-salesforce-admin-analyst?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/centene-corporation/jobs/business-analyst-iii-claims-drg",
+      "title": "Business Analyst III Claims, DRG",
+      "company": "Centene Corporation",
+      "location": "India",
+      "category": "Data Science · Business-Analyst · Healthcare-Business-Analyst · Claims-Business-Analyst · Data-Analyst · Project-Analyst",
+      "tags": [
+        "Data Science",
+        "Business-Analyst",
+        "Healthcare-Business-Analyst",
+        "Claims-Business-Analyst",
+        "Data-Analyst",
+        "Project-Analyst"
+      ],
+      "description": "Position Purpose: Perform various analysis and interpretation to link business needs and objectives for assigned function.",
+      "publishedAt": 1796833726000,
+      "expiresAt": 1802017726000,
+      "salary": "USD 70,100–1,26,200 annual",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/centene-corporation/jobs/business-analyst-iii-claims-drg?utm_source=api"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/veralto/jobs/senior-data-scientist",
@@ -1713,216 +1724,6 @@
       "source": "Himalayas",
       "sourceHome": "https://himalayas.app/",
       "applyUrl": "https://himalayas.app/companies/micro1/jobs/pharmacovigilance-expert?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/firmable/jobs/senior-engineer-quality",
-      "title": "Senior Engineer, Quality",
-      "company": "Firmable",
-      "location": "India",
-      "category": "Data Science · Data-Engineer · Data-Quality-Engineer · Analytics-Engineer · Data-Platform-Engineer",
-      "tags": [
-        "Data Science",
-        "Data-Engineer",
-        "Data-Quality-Engineer",
-        "Analytics-Engineer",
-        "Data-Platform-Engineer"
-      ],
-      "description": "Firmable is the market-leading B2B sales intelligence platform in Asia Pacific, backed by leading investors, 2,000+ customers strong and growing in the US.",
-      "publishedAt": 1796718064000,
-      "expiresAt": 1801902063000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/firmable/jobs/senior-engineer-quality?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/tjx/jobs/senior-staff-engineer-data-integration",
-      "title": "Senior Staff Engineer - Data Integration",
-      "company": "TJX",
-      "location": "India",
-      "category": "Developer · Data Science · Data-Integration-Engineer · Software-Engineer · Data-Platform-Engineer · Cloud-Data-Engineer",
-      "tags": [
-        "Developer",
-        "Data Science",
-        "Data-Integration-Engineer",
-        "Software-Engineer",
-        "Data-Platform-Engineer",
-        "Cloud-Data-Engineer"
-      ],
-      "description": "TJX CompaniesAt TJX Companies, every day brings new opportunities for growth, exploration, and achievement.",
-      "publishedAt": 1796712454000,
-      "expiresAt": 1801896454000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/tjx/jobs/senior-staff-engineer-data-integration?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/rew-technology/jobs/domain-architect-ai-networking",
-      "title": "Domain Architect - AI Networking",
-      "company": "REW Technology",
-      "location": "Worldwide",
-      "category": "Developer · Hardware Engineer · Network-Architect · Solutions-Architect · Data-Center-Architect · Infrastructure-Architect · Network-Engineer",
-      "tags": [
-        "Developer",
-        "Hardware Engineer",
-        "Network-Architect",
-        "Solutions-Architect",
-        "Data-Center-Architect",
-        "Infrastructure-Architect",
-        "Network-Engineer"
-      ],
-      "description": "About the Role As Domain Architect - AI Networking, you will be the primary technical authority for the physical and logical lifecycle of high-performance interconnect fabrics across a diverse portfolio of client environments, bridging the gap between architectural design and hands-on execution.",
-      "publishedAt": 1796688576000,
-      "expiresAt": 1801872576000,
-      "salary": "",
-      "employmentType": "Contractor",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/rew-technology/jobs/domain-architect-ai-networking?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/tjx/jobs/data-platform-governance-manager-individual-contributor",
-      "title": "Data Platform & Governance Manager (Individual Contributor)",
-      "company": "TJX",
-      "location": "India",
-      "category": "Data Science · Data-Platform-Manager · Data-Governance-Manager · Senior-Analytics-Engineering-Manager · Manager-Of-Data-Architecture · Analytics-Solutions-Manager",
-      "tags": [
-        "Data Science",
-        "Data-Platform-Manager",
-        "Data-Governance-Manager",
-        "Senior-Analytics-Engineering-Manager",
-        "Manager-Of-Data-Architecture",
-        "Analytics-Solutions-Manager"
-      ],
-      "description": "TJX CompaniesAt TJX Companies, every day brings new opportunities for growth, exploration, and achievement.",
-      "publishedAt": 1796669585000,
-      "expiresAt": 1801853583000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/tjx/jobs/data-platform-governance-manager-individual-contributor?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/cerence/jobs/principal-ai-researcher-llm",
-      "title": "Principal AI Researcher, LLM",
-      "company": "Cerence",
-      "location": "Canada, India, United States",
-      "category": "Data Science · AI-Research-Scientist · Machine-Learning-Research-Scientist · LLM-Research-Engineer · AI-Research-Engineer · NLP-Scientist · AI-Researcher · AI-LLM-Research-Engineer · LLM-Research-Scientist · AI-Research-Lead · AI-ML-Research-Scientist · AI-Scientist",
-      "tags": [
-        "Data Science",
-        "AI-Research-Scientist",
-        "Machine-Learning-Research-Scientist",
-        "LLM-Research-Engineer",
-        "AI-Research-Engineer",
-        "NLP-Scientist",
-        "AI-Researcher",
-        "AI-LLM-Research-Engineer",
-        "LLM-Research-Scientist",
-        "AI-Research-Lead",
-        "AI-ML-Research-Scientist",
-        "AI-Scientist"
-      ],
-      "description": "A Moving Experience.  Do you have a passion for pushing the boundaries of innovation?",
-      "publishedAt": 1796662124000,
-      "expiresAt": 1801846124000,
-      "salary": "USD 1,41,400–2,26,300 annual",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/cerence/jobs/principal-ai-researcher-llm?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/path/jobs/senior-technical-advisor-monitoring-evaluation-and-learning-mel-integrated",
-      "title": "Senior Technical Advisor, Monitoring, Evaluation, and Learning (MEL), Integrated",
-      "company": "PATH",
-      "location": "Belgium, Congo, The Democratic Republic of the, Ethiopia, Ghana, India, Indonesia, Kenya, Malawi, Nigeria, Senegal, Switzerland, Tanzania, Uganda, United Kingdom, United States, Vietnam, Zambia",
-      "category": "Data Science · Monitoring-And-Evaluation-Consultant · Technical-Advisor · Research-Scientist · Public-Health-Advisor · Health-Systems-Specialist",
-      "tags": [
-        "Data Science",
-        "Monitoring-And-Evaluation-Consultant",
-        "Technical-Advisor",
-        "Research-Scientist",
-        "Public-Health-Advisor",
-        "Health-Systems-Specialist"
-      ],
-      "description": "PATH current employees - please log in and apply Here PATH is a global nonprofit advancing health innovations for the people who need them most.",
-      "publishedAt": 1796653764000,
-      "expiresAt": 1801837763000,
-      "salary": "USD 1,20,000–1,60,000 annual",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/path/jobs/senior-technical-advisor-monitoring-evaluation-and-learning-mel-integrated?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/forbes/jobs/data-engineering-manager",
-      "title": "Data Engineering Manager",
-      "company": "Forbes",
-      "location": "India",
-      "category": "Data-Engineering-Manager · Data-Engineering-Lead · Senior-Analytics-Engineering-Manager",
-      "tags": [
-        "Data-Engineering-Manager",
-        "Data-Engineering-Lead",
-        "Senior-Analytics-Engineering-Manager"
-      ],
-      "description": "Forbes Advisor is an initiative for consumers under the Forbes Marketplace umbrella that provides journalist- and expert-written insights, news and reviews on all things personal finance, health, business, and everyday life decisions.",
-      "publishedAt": 1796646789000,
-      "expiresAt": 1801830789000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/forbes/jobs/data-engineering-manager?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/lifted-an-upwork-company/jobs/ai-creative-intelligence-analysts-south-asia-central-asia",
-      "title": "AI Creative Intelligence Analysts - South Asia & Central Asia",
-      "company": "Lifted (an Upwork Company)",
-      "location": "Afghanistan, Bangladesh, Bhutan, India, Iran, Kazakhstan, Kyrgyzstan, Maldives, Nepal, Pakistan, Sri Lanka, Tajikistan, Turkmenistan, Uzbekistan",
-      "category": "Data Science · Data-Annotator · Multimedia-Annotation · Data-Quality-Analyst · AI-Training-Data-Specialist · Digital-Content-Analyst",
-      "tags": [
-        "Data Science",
-        "Data-Annotator",
-        "Multimedia-Annotation",
-        "Data-Quality-Analyst",
-        "AI-Training-Data-Specialist",
-        "Digital-Content-Analyst"
-      ],
-      "description": "• Review video and audio assets to accurately identify and evaluate relevant creative elements.",
-      "publishedAt": 1796635271000,
-      "expiresAt": 1801819270000,
-      "salary": "",
-      "employmentType": "Contractor",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/lifted-an-upwork-company/jobs/ai-creative-intelligence-analysts-south-asia-central-asia?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/capgemini-technology-services/jobs/fbs-data-engineer-4212071181",
-      "title": "FBS Data Engineer",
-      "company": "Capgemini Technology Services",
-      "location": "India",
-      "category": "Data Science · Developer · Data-Engineer · Analytics-Engineer · ETL-Developer · Data-Pipeline-Engineer",
-      "tags": [
-        "Data Science",
-        "Developer",
-        "Data-Engineer",
-        "Analytics-Engineer",
-        "ETL-Developer",
-        "Data-Pipeline-Engineer"
-      ],
-      "description": "FBS – Farmer Business Services is part of Farmers operations with the purpose of building a global approach to identifying, recruiting, hiring, and retaining top talent.",
-      "publishedAt": 1796629242000,
-      "expiresAt": 1801813241000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/capgemini-technology-services/jobs/fbs-data-engineer-4212071181?utm_source=api"
     }
   ]
 }
