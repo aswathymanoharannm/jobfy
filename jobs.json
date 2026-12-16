@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-16T05:41:42.676Z",
+  "fetchedAt": "2026-12-16T16:51:15.004Z",
   "sources": [
     "Himalayas",
     "Jobicy",
@@ -8,6 +8,138 @@
   ],
   "failedSources": [],
   "jobs": [
+    {
+      "id": "himalayas:https://himalayas.app/companies/clanx/jobs/senior-ai-engineer-llm-inference-fine-tuning",
+      "title": "Senior AI Engineer (LLM Inference & Fine-Tuning)",
+      "company": "ClanX",
+      "location": "India",
+      "category": "Data Science · AI-Engineer · Machine-Learning-Engineer · Applied-AI-Engineer · LLM-Engineer",
+      "tags": [
+        "Data Science",
+        "AI-Engineer",
+        "Machine-Learning-Engineer",
+        "Applied-AI-Engineer",
+        "LLM-Engineer"
+      ],
+      "description": "Applied AI Engineer with 3+ years of experience in core machine learning, model training, fine-tuning, and production deployment, building scalable AI systems and LLM-powered applications.",
+      "publishedAt": 1797425571000,
+      "expiresAt": 1802609570000,
+      "salary": "",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/clanx/jobs/senior-ai-engineer-llm-inference-fine-tuning?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/thakral-one/jobs/test-data-management-analyst",
+      "title": "Test Data Management Analyst",
+      "company": "Thakral One",
+      "location": "India",
+      "category": "Data Science · Developer · Test-Data-Management-Analyst · Data-Engineer · Data-Quality-Analyst · Data-Analyst · ETL-Developer",
+      "tags": [
+        "Data Science",
+        "Developer",
+        "Test-Data-Management-Analyst",
+        "Data-Engineer",
+        "Data-Quality-Analyst",
+        "Data-Analyst",
+        "ETL-Developer"
+      ],
+      "description": "As a Test Data Management Analyst, you will design, engineer, and operate secure, compliant, and scalable Test Data Management (TDM) capabilities across enterprise applications and data platforms.",
+      "publishedAt": 1797418525000,
+      "expiresAt": 1802602524000,
+      "salary": "",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/thakral-one/jobs/test-data-management-analyst?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/gartner/jobs/sr-director-analyst-hr-technology-talent-learning",
+      "title": "Sr Director Analyst, HR Technology – Talent & Learning",
+      "company": "Gartner",
+      "location": "India",
+      "category": "HR-Technology-Analyst · HR-Research-Analyst · HR-Technology-Research-Director · Talent-Management-Research-Analyst",
+      "tags": [
+        "HR-Technology-Analyst",
+        "HR-Research-Analyst",
+        "HR-Technology-Research-Director",
+        "Talent-Management-Research-Analyst"
+      ],
+      "description": "Sr Director Analyst, HR Technology – Talent & Learning *This is an individual contributor role, based remotely in India (strong preference for Gurgaon).",
+      "publishedAt": 1797417225000,
+      "expiresAt": 1802601224000,
+      "salary": "",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/gartner/jobs/sr-director-analyst-hr-technology-talent-learning?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/motorola-solutions/jobs/business-analyst-intern",
+      "title": "Business Analyst - Intern",
+      "company": "Motorola Solutions",
+      "location": "India",
+      "category": "Data Science · Business-Analyst · Data-Analyst · Business-Intelligence-Analyst · Systems-Analyst",
+      "tags": [
+        "Data Science",
+        "Business-Analyst",
+        "Data-Analyst",
+        "Business-Intelligence-Analyst",
+        "Systems-Analyst"
+      ],
+      "description": "Company Overview At Motorola Solutions, we believe that everything starts with our people.",
+      "publishedAt": 1797406043000,
+      "expiresAt": 1802589736000,
+      "salary": "",
+      "employmentType": "Intern",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/motorola-solutions/jobs/business-analyst-intern?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/avalara/jobs/sr-property-tax-compliance-analyst-4380805007",
+      "title": "Sr Property Tax Compliance Analyst",
+      "company": "Avalara",
+      "location": "India",
+      "category": "Property-Tax-Analyst · Tax-Compliance-Analyst · Tax-Operations-Analyst",
+      "tags": [
+        "Property-Tax-Analyst",
+        "Tax-Compliance-Analyst",
+        "Tax-Operations-Analyst"
+      ],
+      "description": "What You'll Do Role Summary (Why This Role Exists Now) The Sr.",
+      "publishedAt": 1797404891000,
+      "expiresAt": 1802588891000,
+      "salary": "",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/avalara/jobs/sr-property-tax-compliance-analyst-4380805007?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/oportun/jobs/staff-machine-learning-scientist-r14406",
+      "title": "Staff Machine Learning Scientist (R14406)",
+      "company": "Oportun",
+      "location": "India",
+      "category": "Data Science · Machine-Learning-Scientist · Applied-Machine-Learning-Scientist · Data-Scientist · Research-Scientist · Machine-Learning-Research-Engineer",
+      "tags": [
+        "Data Science",
+        "Machine-Learning-Scientist",
+        "Applied-Machine-Learning-Scientist",
+        "Data-Scientist",
+        "Research-Scientist",
+        "Machine-Learning-Research-Engineer"
+      ],
+      "description": "Who We Are Oportun (Nasdaq: OPRT) is a mission-driven financial services company that puts its members' financial goals within reach.",
+      "publishedAt": 1797397807000,
+      "expiresAt": 1802581806000,
+      "salary": "",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/oportun/jobs/staff-machine-learning-scientist-r14406?utm_source=api"
+    },
     {
       "id": "himalayas:https://himalayas.app/companies/cfra/jobs/senior-analyst-etf-and-fund-holdings",
       "title": "Senior Analyst - ETF and Fund Holdings",
@@ -29,6 +161,52 @@
       "source": "Himalayas",
       "sourceHome": "https://himalayas.app/",
       "applyUrl": "https://himalayas.app/companies/cfra/jobs/senior-analyst-etf-and-fund-holdings?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/velocix-solutions-usa-inc/jobs/ai-research-specialist",
+      "title": "AI Research Specialist",
+      "company": "Velocix Solutions USA Inc.",
+      "location": "India",
+      "category": "Data Science · Developer · AI-Research-Specialist · AI-Research-Engineer · AI-Engineer · Machine-Learning-Engineer · DevOps-Engineer",
+      "tags": [
+        "Data Science",
+        "Developer",
+        "AI-Research-Specialist",
+        "AI-Research-Engineer",
+        "AI-Engineer",
+        "Machine-Learning-Engineer",
+        "DevOps-Engineer"
+      ],
+      "description": "Key Responsibilities 1.  AI Research & Innovation - Conduct research on Agentic AI architectures and multi-agent orchestration for developer workflow automation.",
+      "publishedAt": 1797394976000,
+      "expiresAt": 1802578975000,
+      "salary": "",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/velocix-solutions-usa-inc/jobs/ai-research-specialist?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/oportun/jobs/sr-machine-learning-scientist-r14403",
+      "title": "Sr. Machine Learning Scientist (R14403)",
+      "company": "Oportun",
+      "location": "India",
+      "category": "Data Science · Machine-Learning-Scientist · Quantitative-Scientist · Applied-Scientist · Statistical-Scientist",
+      "tags": [
+        "Data Science",
+        "Machine-Learning-Scientist",
+        "Quantitative-Scientist",
+        "Applied-Scientist",
+        "Statistical-Scientist"
+      ],
+      "description": "Who We Are Oportun (Nasdaq: OPRT) is a mission-driven financial services company that puts its members' financial goals within reach.",
+      "publishedAt": 1797388618000,
+      "expiresAt": 1802572617000,
+      "salary": "",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/oportun/jobs/sr-machine-learning-scientist-r14403?utm_source=api"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/mercor/jobs/cosmology-specialist-fully-remote-upto-100-hr-6032285769",
@@ -104,28 +282,6 @@
       "source": "Himalayas",
       "sourceHome": "https://himalayas.app/",
       "applyUrl": "https://himalayas.app/companies/akamai-technologies/jobs/senior-site-reliability-engineer-data-centric-engineering?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/path/jobs/data-analytics-ai-intern-monitoring-evaluation",
-      "title": "Data Analytics & AI Intern (Monitoring & Evaluation)",
-      "company": "PATH",
-      "location": "India",
-      "category": "Data Science · Data-Analytics-Intern · Data-Science · Data-Analyst · M&E-Analyst",
-      "tags": [
-        "Data Science",
-        "Data-Analytics-Intern",
-        "Data-Science",
-        "Data-Analyst",
-        "M&E-Analyst"
-      ],
-      "description": "PATH current employees - please log in and apply Here PATH is a global nonprofit advancing health innovations for the people who need them most.",
-      "publishedAt": 1797357636000,
-      "expiresAt": 1802541635000,
-      "salary": "",
-      "employmentType": "Intern",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/path/jobs/data-analytics-ai-intern-monitoring-evaluation?utm_source=api"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/nextgen-invent-corporation/jobs/computer-vision-data-scientist",
@@ -1613,116 +1769,6 @@
       "source": "Himalayas",
       "sourceHome": "https://himalayas.app/",
       "applyUrl": "https://himalayas.app/companies/cynet-com/jobs/senior-salesforce-admin-analyst?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/centene-corporation/jobs/business-analyst-iii-claims-drg",
-      "title": "Business Analyst III Claims, DRG",
-      "company": "Centene Corporation",
-      "location": "India",
-      "category": "Data Science · Business-Analyst · Healthcare-Business-Analyst · Claims-Business-Analyst · Data-Analyst · Project-Analyst",
-      "tags": [
-        "Data Science",
-        "Business-Analyst",
-        "Healthcare-Business-Analyst",
-        "Claims-Business-Analyst",
-        "Data-Analyst",
-        "Project-Analyst"
-      ],
-      "description": "Position Purpose: Perform various analysis and interpretation to link business needs and objectives for assigned function.",
-      "publishedAt": 1796833726000,
-      "expiresAt": 1802017726000,
-      "salary": "USD 70,100–1,26,200 annual",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/centene-corporation/jobs/business-analyst-iii-claims-drg?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/veralto/jobs/senior-data-scientist",
-      "title": "Senior Data Scientist",
-      "company": "Veralto",
-      "location": "India",
-      "category": "Data Science · Data-Scientist · Machine-Learning-Scientist · Applied-Scientist",
-      "tags": [
-        "Data Science",
-        "Data-Scientist",
-        "Machine-Learning-Scientist",
-        "Applied-Scientist"
-      ],
-      "description": "A newly created role in the corporate AI team within the office of the Chief Digital and Information Officer, building, testing, and validating models and AI solutions for Veralto’s priority use cases.",
-      "publishedAt": 1796828537000,
-      "expiresAt": 1802012537000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/veralto/jobs/senior-data-scientist?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/veralto/jobs/principal-data-scientist",
-      "title": "Principal Data Scientist",
-      "company": "Veralto",
-      "location": "India",
-      "category": "Data Science · Data-Scientist · Machine-Learning-Scientist · AI-Research-Scientist · Applied-Scientist",
-      "tags": [
-        "Data Science",
-        "Data-Scientist",
-        "Machine-Learning-Scientist",
-        "AI-Research-Scientist",
-        "Applied-Scientist"
-      ],
-      "description": "A newly created principal role in the corporate AI team within the office of the Chief Digital and Information Officer, leading model design and technical standards for the highest-value AI use cases, including AI embedded in Veralto’s products and solutions.",
-      "publishedAt": 1796807950000,
-      "expiresAt": 1801991949000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/veralto/jobs/principal-data-scientist?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/veralto/jobs/senior-machine-learning-engineer",
-      "title": "Senior Machine Learning Engineer",
-      "company": "Veralto",
-      "location": "India",
-      "category": "Data Science · Machine-Learning-Engineer · MLOps-Engineer · AI-Engineer · Data-Engineer",
-      "tags": [
-        "Data Science",
-        "Machine-Learning-Engineer",
-        "MLOps-Engineer",
-        "AI-Engineer",
-        "Data-Engineer"
-      ],
-      "description": "A newly created role in the corporate AI team within the office of the Chief Digital and Information Officer, building and running the pipelines, integrations, and monitoring that keep Veralto’s AI solutions reliable in production.",
-      "publishedAt": 1796802120000,
-      "expiresAt": 1801986120000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/veralto/jobs/senior-machine-learning-engineer?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/veralto/jobs/principal-machine-learning-engineer",
-      "title": "Principal Machine Learning Engineer",
-      "company": "Veralto",
-      "location": "India",
-      "category": "Data Science · Machine-Learning-Engineer · MLOps-Engineer · AI-Platform-Engineer · Data-Engineer",
-      "tags": [
-        "Data Science",
-        "Machine-Learning-Engineer",
-        "MLOps-Engineer",
-        "AI-Platform-Engineer",
-        "Data-Engineer"
-      ],
-      "description": "Principal Machine Learning Engineer A newly created principal role in the corporate AI team within the office of the Chief Digital and Information Officer, designing the production path that takes AI from prototype to reliable, secure, and scalable business use.",
-      "publishedAt": 1796798746000,
-      "expiresAt": 1801976109000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/veralto/jobs/principal-machine-learning-engineer?utm_source=api"
     }
   ]
 }
