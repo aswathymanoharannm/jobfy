@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-17T12:37:37.691Z",
+  "fetchedAt": "2026-12-17T21:53:34.114Z",
   "sources": [
     "Himalayas",
     "Jobicy",
@@ -8,6 +8,96 @@
   ],
   "failedSources": [],
   "jobs": [
+    {
+      "id": "himalayas:https://himalayas.app/companies/highlevel/jobs/sr-sde-forward-deployment-engineer",
+      "title": "Sr. SDE (Forward Deployment Engineer)",
+      "company": "HighLevel",
+      "location": "India",
+      "category": "Developer · Data Science · Forward-Deployment-Engineer · Solutions-Engineer · Applied-AI-Engineer · Software-Engineer",
+      "tags": [
+        "Developer",
+        "Data Science",
+        "Forward-Deployment-Engineer",
+        "Solutions-Engineer",
+        "Applied-AI-Engineer",
+        "Software-Engineer"
+      ],
+      "description": "About HighLevel HighLevel is the AI-powered business operating system that has served about 1 million businesses worldwide.",
+      "publishedAt": 1797538595000,
+      "expiresAt": 1802722595000,
+      "salary": "",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/highlevel/jobs/sr-sde-forward-deployment-engineer?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/walmart-com/jobs/ind-distinguished-data-scientist",
+      "title": "(IND) DISTINGUISHED, DATA SCIENTIST",
+      "company": "Walmart - Internal",
+      "location": "India",
+      "category": "Data Science · Data-Scientist · Machine-Learning-Scientist · Applied-Scientist · AI-Research-Scientist · AI-Scientist",
+      "tags": [
+        "Data Science",
+        "Data-Scientist",
+        "Machine-Learning-Scientist",
+        "Applied-Scientist",
+        "AI-Research-Scientist",
+        "AI-Scientist"
+      ],
+      "description": "Position Summary...  About Team: At Walmart Global Tech, the Walmart Ads Data Science team drives innovation in digital advertising by powering a fast-growing, multi-billion-dollar ads business across Sponsored Products, Display, and agentic buying experiences.",
+      "publishedAt": 1797534276000,
+      "expiresAt": 1802718276000,
+      "salary": "",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/walmart-com/jobs/ind-distinguished-data-scientist?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/smart-working/jobs/computer-vision-engineer-remote-contract-as358",
+      "title": "Computer Vision Engineer (Remote, Contract) {AS358]",
+      "company": "Smart Working",
+      "location": "India",
+      "category": "Data Science · Computer-Vision-Engineer · Machine-Learning-Engineer · Deep-Learning-Engineer · Computer-Vision-Researcher",
+      "tags": [
+        "Data Science",
+        "Computer-Vision-Engineer",
+        "Machine-Learning-Engineer",
+        "Deep-Learning-Engineer",
+        "Computer-Vision-Researcher"
+      ],
+      "description": "About Smart Working At Smart Working, we believe your job should not only look right on paper but also feel right every day.",
+      "publishedAt": 1797532444000,
+      "expiresAt": 1802716444000,
+      "salary": "",
+      "employmentType": "Temporary",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/smart-working/jobs/computer-vision-engineer-remote-contract-as358?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/mashreq/jobs/assistant-vice-president-technology-digital-data-platforms",
+      "title": "Assistant Vice President - Technology - Digital Data Platforms",
+      "company": "Mashreq",
+      "location": "India",
+      "category": "Data-Platform-Director · Data-Platform-Lead · Business-Intelligence-Director · Director-of-Data-Architecture · Data-Engineering-Director",
+      "tags": [
+        "Data-Platform-Director",
+        "Data-Platform-Lead",
+        "Business-Intelligence-Director",
+        "Director-of-Data-Architecture",
+        "Data-Engineering-Director"
+      ],
+      "description": "Job Purpose Data & Analytics Driven Organization: One Data and Finance Reporting Function drive the vision to transform the Bank into a Data Driven Organization (DDO).",
+      "publishedAt": 1797529883000,
+      "expiresAt": 1802713882000,
+      "salary": "",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/mashreq/jobs/assistant-vice-president-technology-digital-data-platforms?utm_source=api"
+    },
     {
       "id": "himalayas:https://himalayas.app/companies/cummins/jobs/data-scientist-senior",
       "title": "Data Scientist - Senior",
@@ -248,28 +338,6 @@
       "applyUrl": "https://himalayas.app/companies/webindia-inc/jobs/google-ads-specialist?utm_source=api"
     },
     {
-      "id": "himalayas:https://himalayas.app/companies/bc-platforms/jobs/project-manager-real-world-data-rwd",
-      "title": "Project Manager, Real-World Data (RWD)",
-      "company": "BC Platforms",
-      "location": "American Samoa, Australia, Bangladesh, Bhutan, British Indian Ocean Territory, Brunei Darussalam, Cambodia, China, Christmas Island, Cocos (Keeling) Islands, Fiji, French Polynesia, Guam, Hong Kong, India, Indonesia, Japan, Kiribati, Lao People's Democratic Republic, Macao, Malaysia, Maldives, Marshall Islands, Micronesia, Federated States of, Mongolia, Myanmar, Nauru, Nepal, New Caledonia, New Zealand, Niue, Norfolk Island, Northern Mariana Islands, Pakistan, Palau, Papua New Guinea, Philippines, Pitcairn, Russian Federation, Samoa, Singapore, Solomon Islands, South Korea, Sri Lanka, Taiwan, Thailand, Timor-Leste, Tokelau, Tonga, Tuvalu, United States Minor Outlying Islands, Vanuatu, Vietnam, Wallis and Futuna",
-      "category": "Operations · Project-Manager · Real-World-Data-Project-Manager · Healthcare-Project-Manager · Clinical-Data-Management-Project-Manager",
-      "tags": [
-        "Operations",
-        "Project-Manager",
-        "Real-World-Data-Project-Manager",
-        "Healthcare-Project-Manager",
-        "Clinical-Data-Management-Project-Manager"
-      ],
-      "description": "Be part of a team powering global healthcare data and analytics!",
-      "publishedAt": 1797460720000,
-      "expiresAt": 1802644720000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/bc-platforms/jobs/project-manager-real-world-data-rwd?utm_source=api"
-    },
-    {
       "id": "himalayas:https://himalayas.app/companies/ascendion/jobs/python-ai-engineer",
       "title": "Python AI Engineer",
       "company": "Ascendion",
@@ -410,31 +478,6 @@
       "applyUrl": "https://himalayas.app/companies/cloud-counselage-pvt-ltd/jobs/sr-machine-learning-engineer?utm_source=api"
     },
     {
-      "id": "himalayas:https://himalayas.app/companies/wadhwani-ai/jobs/machine-learning-scientist-asr",
-      "title": "Machine Learning Scientist (ASR)",
-      "company": "Wadhwani AI",
-      "location": "India",
-      "category": "Data Science · Machine-Learning-Scientist · Research-Scientist · Applied-AI-Researcher · Speech-Scientist · Data-Scientist · Machine-Learning-Research-Scientist · Applied-Machine-Learning-Scientist",
-      "tags": [
-        "Data Science",
-        "Machine-Learning-Scientist",
-        "Research-Scientist",
-        "Applied-AI-Researcher",
-        "Speech-Scientist",
-        "Data-Scientist",
-        "Machine-Learning-Research-Scientist",
-        "Applied-Machine-Learning-Scientist"
-      ],
-      "description": "SUMMARY We are looking for a Machine Learning Scientist who is passionate about applying AI and ML to solve high-impact societal challenges.",
-      "publishedAt": 1797442035000,
-      "expiresAt": 1802626035000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/wadhwani-ai/jobs/machine-learning-scientist-asr?utm_source=api"
-    },
-    {
       "id": "himalayas:https://himalayas.app/companies/micro1/jobs/computational-neuroscientist-ai-training",
       "title": "Computational Neuroscientist (AI Training)",
       "company": "micro1",
@@ -462,30 +505,6 @@
       "source": "Himalayas",
       "sourceHome": "https://himalayas.app/",
       "applyUrl": "https://himalayas.app/companies/micro1/jobs/computational-neuroscientist-ai-training?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/mashreq/jobs/assistant-manager-analytics-rbg-analytics",
-      "title": "Assistant Manager - Analytics\\..RBG - Analytics",
-      "company": "Mashreq",
-      "location": "India",
-      "category": "Data Science · Analytics-Manager · Machine-Learning-Engineer · AI-Engineer · Data-Scientist · Digital-Analytics-Specialist · Assistant-Manager",
-      "tags": [
-        "Data Science",
-        "Analytics-Manager",
-        "Machine-Learning-Engineer",
-        "AI-Engineer",
-        "Data-Scientist",
-        "Digital-Analytics-Specialist",
-        "Assistant-Manager"
-      ],
-      "description": "Role Purpose The Assistant Manager – AI & Machine Learning will support the development of advanced analytics and AI-driven solutions to enhance digital banking performance, customer engagement, and marketing effectiveness.",
-      "publishedAt": 1797434849000,
-      "expiresAt": 1802618849000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/mashreq/jobs/assistant-manager-analytics-rbg-analytics?utm_source=api"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/hypersonix/jobs/web-scraping-specialist-8637397829",
@@ -846,6 +865,29 @@
       "source": "Himalayas",
       "sourceHome": "https://himalayas.app/",
       "applyUrl": "https://himalayas.app/companies/indigo-vc/jobs/acquisition-executive-roblox-games?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/first-advantage/jobs/sales-operations-analyst",
+      "title": "Sales Operations Analyst",
+      "company": "First Advantage",
+      "location": "India",
+      "category": "Sales · Sales-Operations-Analyst · Revenue-Operations-Analyst · Sales-Analytics · Revenue-Performance-Analyst · Business-Operations-Analyst",
+      "tags": [
+        "Sales",
+        "Sales-Operations-Analyst",
+        "Revenue-Operations-Analyst",
+        "Sales-Analytics",
+        "Revenue-Performance-Analyst",
+        "Business-Operations-Analyst"
+      ],
+      "description": "Job Description At First Advantage (Nasdaq: FA), people are at the heart of everything we do.",
+      "publishedAt": 1797341241000,
+      "expiresAt": 1802525241000,
+      "salary": "",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/first-advantage/jobs/sales-operations-analyst?utm_source=api"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/hcltech/jobs/sme-citrix-virtual-desktops-essentials-in",
@@ -1883,101 +1925,6 @@
       "source": "Himalayas",
       "sourceHome": "https://himalayas.app/",
       "applyUrl": "https://himalayas.app/companies/mdoc/jobs/ml-engineer-edge-on-device-slm?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/motorola-solutions/jobs/oracle-incentive-compensation-product-owner-1910065451",
-      "title": "Oracle Incentive Compensation Product Owner",
-      "company": "Motorola Solutions",
-      "location": "India",
-      "category": "Product · Data Science · Product-Owner · Business-Analyst · Product-Manager · IT-Product-Owner · Compensation-Systems-Product-Owner",
-      "tags": [
-        "Product",
-        "Data Science",
-        "Product-Owner",
-        "Business-Analyst",
-        "Product-Manager",
-        "IT-Product-Owner",
-        "Compensation-Systems-Product-Owner"
-      ],
-      "description": "Company Overview At Motorola Solutions, we believe that everything starts with our people.",
-      "publishedAt": 1796937774000,
-      "expiresAt": 1802121773000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/motorola-solutions/jobs/oracle-incentive-compensation-product-owner-1910065451?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/worldwide-clinical-trials/jobs/senior-medical-writer-and-evidence-analyst-9972767786",
-      "title": "Senior Medical Writer and Evidence Analyst",
-      "company": "Worldwide Clinical Trials",
-      "location": "India",
-      "category": "Content Creator · Medical-Writer · Regulatory-Writing · Clinical-Research-Writer",
-      "tags": [
-        "Content Creator",
-        "Medical-Writer",
-        "Regulatory-Writing",
-        "Clinical-Research-Writer"
-      ],
-      "description": "Join a global Contract Resource Organization (CRO) where innovation meets purpose.",
-      "publishedAt": 1796929503000,
-      "expiresAt": 1802113503000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/worldwide-clinical-trials/jobs/senior-medical-writer-and-evidence-analyst-9972767786?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/quantum-strides-llc/jobs/ai-engineer-with-watsonx-experience",
-      "title": "AI Engineer with WatsonX experience",
-      "company": "Quantum Strides LLC",
-      "location": "India",
-      "category": "Data Science · AI-Engineer · Machine-Learning-Engineer · Data-Scientist · NLP-Engineer · Generative-AI-Engineer · Artificial-Intelligence-Engineer · AI-ML-Engineer · AI-Engineering-Specialist · Python-AI-Engineer · AI-Solutions-Engineer",
-      "tags": [
-        "Data Science",
-        "AI-Engineer",
-        "Machine-Learning-Engineer",
-        "Data-Scientist",
-        "NLP-Engineer",
-        "Generative-AI-Engineer",
-        "Artificial-Intelligence-Engineer",
-        "AI-ML-Engineer",
-        "AI-Engineering-Specialist",
-        "Python-AI-Engineer",
-        "AI-Solutions-Engineer"
-      ],
-      "description": "Job Title: AI Engineer Location: India (Remote) About Quantum Strides LLC Quantum Strides LLC is a premier System Integrator and IBM Business Partner specializing in the implementation of IBM TRIRIGA and IBM Maximo.",
-      "publishedAt": 1796920902000,
-      "expiresAt": 1802104902000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/quantum-strides-llc/jobs/ai-engineer-with-watsonx-experience?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/okto-payments/jobs/payops-specialist-in126-pay",
-      "title": "PayOps Specialist (IN126-PAY)",
-      "company": "OKTO PAYMENTS",
-      "location": "India",
-      "category": "Payment-Operations-Specialist · Payments-Support-Specialist · Payment-Operations-Analyst · Billing-and-Payment-Reconciliation-Specialist · Merchant-Support-Specialist",
-      "tags": [
-        "Payment-Operations-Specialist",
-        "Payments-Support-Specialist",
-        "Payment-Operations-Analyst",
-        "Billing-and-Payment-Reconciliation-Specialist",
-        "Merchant-Support-Specialist"
-      ],
-      "description": "OKTO PAYMENTS’s continuous growth demands high-caliber candidates who embody professionalism, passion, and creativity.",
-      "publishedAt": 1796912289000,
-      "expiresAt": 1802096288000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/okto-payments/jobs/payops-specialist-in126-pay?utm_source=api"
     }
   ]
 }
