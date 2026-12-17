@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-16T23:51:34.243Z",
+  "fetchedAt": "2026-12-17T05:05:50.206Z",
   "sources": [
     "Himalayas",
     "Jobicy",
@@ -8,6 +8,49 @@
   ],
   "failedSources": [],
   "jobs": [
+    {
+      "id": "himalayas:https://himalayas.app/companies/syneos-health-india-private-limited/jobs/assoc-dir-clinical-data-science",
+      "title": "Assoc Dir Clinical Data Science",
+      "company": "Syneos Health India Private Limited",
+      "location": "India",
+      "category": "Clinical-Data-Science-Director · Clinical-Data-Scientist",
+      "tags": [
+        "Clinical-Data-Science-Director",
+        "Clinical-Data-Scientist"
+      ],
+      "description": "Assoc Dir Clinical Data Science Syneos Health® is a leading fully-integrated life sciences services organization built to accelerate customer success.",
+      "publishedAt": 1797471617000,
+      "expiresAt": 1802655616000,
+      "salary": "",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/syneos-health-india-private-limited/jobs/assoc-dir-clinical-data-science?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/motorola-solutions/jobs/genai-machine-learning-intern",
+      "title": "GenAI & Machine Learning Intern",
+      "company": "Motorola Solutions",
+      "location": "India",
+      "category": "Data Science · Developer · Machine-Learning · Generative-AI · AI-Engineering · Data-Scientist · Software-Engineer",
+      "tags": [
+        "Data Science",
+        "Developer",
+        "Machine-Learning",
+        "Generative-AI",
+        "AI-Engineering",
+        "Data-Scientist",
+        "Software-Engineer"
+      ],
+      "description": "Company Overview At Motorola Solutions, we believe that everything starts with our people.",
+      "publishedAt": 1797471470000,
+      "expiresAt": 1802655469000,
+      "salary": "",
+      "employmentType": "Intern",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/motorola-solutions/jobs/genai-machine-learning-intern?utm_source=api"
+    },
     {
       "id": "himalayas:https://himalayas.app/companies/bc-platforms/jobs/project-manager-real-world-data-rwd",
       "title": "Project Manager, Real-World Data (RWD)",
@@ -29,6 +72,29 @@
       "source": "Himalayas",
       "sourceHome": "https://himalayas.app/",
       "applyUrl": "https://himalayas.app/companies/bc-platforms/jobs/project-manager-real-world-data-rwd?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/ascendion/jobs/python-ai-engineer",
+      "title": "Python AI Engineer",
+      "company": "Ascendion",
+      "location": "India",
+      "category": "Data Science · AI-Engineer · Python-Engineer · Machine-Learning-Engineer · Artificial-Intelligence-Engineer · Generative-AI-Engineer",
+      "tags": [
+        "Data Science",
+        "AI-Engineer",
+        "Python-Engineer",
+        "Machine-Learning-Engineer",
+        "Artificial-Intelligence-Engineer",
+        "Generative-AI-Engineer"
+      ],
+      "description": "About Ascendion Ascendion is a leader in AI-Native platform driven software engineering company that underwrites outcomes, helping businesses innovate faster, smarter, and with greater impact.",
+      "publishedAt": 1797459991000,
+      "expiresAt": 1802643990000,
+      "salary": "",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/ascendion/jobs/python-ai-engineer?utm_source=api"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/forbes/jobs/lead-data-engineer-6557350662",
@@ -1796,90 +1862,6 @@
       "source": "Himalayas",
       "sourceHome": "https://himalayas.app/",
       "applyUrl": "https://himalayas.app/companies/marrina-decisions/jobs/remote-india-marketing-ops-manager-2830925028?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/nextgen-invent-corporation/jobs/gen-ai-data-scientist",
-      "title": "Gen AI - Data Scientist",
-      "company": "Nextgen Invent Corporation",
-      "location": "India",
-      "category": "Data Science · Data-Scientist · AI-Scientist · Machine-Learning-Engineer · Generative-AI-Engineer · AI-Data-Scientist · GenAI-Data-Scientist · Data-Science",
-      "tags": [
-        "Data Science",
-        "Data-Scientist",
-        "AI-Scientist",
-        "Machine-Learning-Engineer",
-        "Generative-AI-Engineer",
-        "AI-Data-Scientist",
-        "GenAI-Data-Scientist",
-        "Data-Science"
-      ],
-      "description": "Experience: 2+ Years Job Location: WFH / Remote (India) No.",
-      "publishedAt": 1796877038000,
-      "expiresAt": 1802061038000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/nextgen-invent-corporation/jobs/gen-ai-data-scientist?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/quantum-strides-llc/jobs/ai-engineer",
-      "title": "AI Engineer",
-      "company": "Quantum Strides LLC",
-      "location": "India",
-      "category": "Data Science · AI-Engineer · Machine-Learning-Engineer · Data-Scientist · NLP-Engineer · Generative-AI-Engineer · Artificial-Intelligence-Engineer · AI-ML-Engineer · AI-Engineering-Specialist · Python-AI-Engineer · AI-Agent-Engineer",
-      "tags": [
-        "Data Science",
-        "AI-Engineer",
-        "Machine-Learning-Engineer",
-        "Data-Scientist",
-        "NLP-Engineer",
-        "Generative-AI-Engineer",
-        "Artificial-Intelligence-Engineer",
-        "AI-ML-Engineer",
-        "AI-Engineering-Specialist",
-        "Python-AI-Engineer",
-        "AI-Agent-Engineer"
-      ],
-      "description": "Job Title: AI Engineer Location: India (Remote) About Quantum Strides LLC Quantum Strides LLC is a premier System Integrator and IBM Business Partner specializing in the implementation of IBM TRIRIGA and IBM Maximo.",
-      "publishedAt": 1796873408000,
-      "expiresAt": 1802057408000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/quantum-strides-llc/jobs/ai-engineer?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/quantum-strides-llc/jobs/ai-engineer-with-aws-experience",
-      "title": "AI Engineer with AWS Experience",
-      "company": "Quantum Strides LLC",
-      "location": "India",
-      "category": "Data Science · AI-Engineer · Machine-Learning-Engineer · Data-Scientist · AWS-ML-Engineer · AWS-AI-Infrastructure-Engineer · AWS-AI-Solutions-Engineer · AWS-Machine-Learning-Engineer · AWS-AI-Developer · AWS-AI-Specialist · AWS-AI-Architect · Cloud-AI-Engineer · AWS-AI-Solutions-Architect · AI-ML-Cloud-Engineer",
-      "tags": [
-        "Data Science",
-        "AI-Engineer",
-        "Machine-Learning-Engineer",
-        "Data-Scientist",
-        "AWS-ML-Engineer",
-        "AWS-AI-Infrastructure-Engineer",
-        "AWS-AI-Solutions-Engineer",
-        "AWS-Machine-Learning-Engineer",
-        "AWS-AI-Developer",
-        "AWS-AI-Specialist",
-        "AWS-AI-Architect",
-        "Cloud-AI-Engineer",
-        "AWS-AI-Solutions-Architect",
-        "AI-ML-Cloud-Engineer"
-      ],
-      "description": "Job Title: AI Engineer with AWS experience Location: India (Remote) About Quantum Strides LLC Quantum Strides LLC is a premier System Integrator and IBM Business Partner specializing in the implementation of IBM TRIRIGA and IBM Maximo.",
-      "publishedAt": 1796866152000,
-      "expiresAt": 1802050152000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/quantum-strides-llc/jobs/ai-engineer-with-aws-experience?utm_source=api"
     }
   ]
 }
