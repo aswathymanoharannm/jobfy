@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-17T05:05:50.206Z",
+  "fetchedAt": "2026-12-17T12:37:37.691Z",
   "sources": [
     "Himalayas",
     "Jobicy",
@@ -8,6 +8,171 @@
   ],
   "failedSources": [],
   "jobs": [
+    {
+      "id": "himalayas:https://himalayas.app/companies/cummins/jobs/data-scientist-senior",
+      "title": "Data Scientist - Senior",
+      "company": "Cummins",
+      "location": "India",
+      "category": "Data Science · Data-Scientist · Machine-Learning-Scientist · Predictive-Analytics-Scientist",
+      "tags": [
+        "Data Science",
+        "Data-Scientist",
+        "Machine-Learning-Scientist",
+        "Predictive-Analytics-Scientist"
+      ],
+      "description": "Job Summary: Solves complex analytical problems using quantitative approaches through a combination of analytical, mathematical and technical skills.",
+      "publishedAt": 1797499751000,
+      "expiresAt": 1802683751000,
+      "salary": "",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/cummins/jobs/data-scientist-senior?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/centurylink/jobs/sr-software-dev-consultant-i-india-home-in-560094",
+      "title": "SR SOFTWARE DEV CONSULTANT I-INDIA (HOME, IN, 560094)",
+      "company": "CenturyLink",
+      "location": "India",
+      "category": "Data Science · Software-Development-Consultant · Power-BI-Developer · Business-Intelligence-Developer · Data-Analytics-Consultant",
+      "tags": [
+        "Data Science",
+        "Software-Development-Consultant",
+        "Power-BI-Developer",
+        "Business-Intelligence-Developer",
+        "Data-Analytics-Consultant"
+      ],
+      "description": "The Role Power BI lead Power BI & data storytelling: Design clear, impactful dashboards that translate data into actionable business insights.",
+      "publishedAt": 1797492858000,
+      "expiresAt": 1802676858000,
+      "salary": "",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/centurylink/jobs/sr-software-dev-consultant-i-india-home-in-560094?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/micro1/jobs/gis-geospatial-specialist",
+      "title": "GIS & Geospatial Specialist",
+      "company": "micro1",
+      "location": "Worldwide",
+      "category": "Hardware Engineer · GIS-Specialist · Geographic-Information-Systems-(GIS)-Specialist · GIS-Mapping-Specialist · Geographic-Information-Systems-Specialist · GIS-Technical-Specialist · Geoinformatics-Specialist · GIS-Systems-Specialist · ArcGIS-Specialist · Geographic-Data-Specialist · CAD-GIS-Specialist · GIS-Analyst",
+      "tags": [
+        "Hardware Engineer",
+        "GIS-Specialist",
+        "Geographic-Information-Systems-(GIS)-Specialist",
+        "GIS-Mapping-Specialist",
+        "Geographic-Information-Systems-Specialist",
+        "GIS-Technical-Specialist",
+        "Geoinformatics-Specialist",
+        "GIS-Systems-Specialist",
+        "ArcGIS-Specialist",
+        "Geographic-Data-Specialist",
+        "CAD-GIS-Specialist",
+        "GIS-Analyst"
+      ],
+      "description": "Role Title: GIS & Geospatial Specialist Role Type: Contractor Location: Remote micro1 is engaging GIS & Geospatial Specialists to contribute to a dynamic customer project focused on geospatial data, mapping, and spatial analysis.",
+      "publishedAt": 1797488440000,
+      "expiresAt": 1802672440000,
+      "salary": "USD 50–123 hourly",
+      "employmentType": "Contractor",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/micro1/jobs/gis-geospatial-specialist?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/scopic/jobs/remote-machine-learning-engineer",
+      "title": "Remote Machine Learning Engineer",
+      "company": "Scopic",
+      "location": "Worldwide",
+      "category": "Data Science · Developer · Machine-Learning-Engineer · AI-Engineer · LLM-Engineer · MLOps-Engineer · Software-Engineer",
+      "tags": [
+        "Data Science",
+        "Developer",
+        "Machine-Learning-Engineer",
+        "AI-Engineer",
+        "LLM-Engineer",
+        "MLOps-Engineer",
+        "Software-Engineer"
+      ],
+      "description": "Category: IT Services Location: Are you a Machine Learning Engineer who builds production AI systems in Python and TypeScript, from LLM-powered agents to custom deep learning models, and ships them on the cloud?",
+      "publishedAt": 1797485106000,
+      "expiresAt": 1802669105000,
+      "salary": "",
+      "employmentType": "Contractor",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/scopic/jobs/remote-machine-learning-engineer?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/ensemble-health-partners/jobs/lead-scientist-artificial-intelligence-research",
+      "title": "Lead Scientist, Artificial Intelligence Research",
+      "company": "Ensemble Health Partners",
+      "location": "India",
+      "category": "Data Science · Applied-AI-Engineer · AI-Research-Engineer · Machine-Learning-Engineer · Applied-Scientist · AI-Engineer",
+      "tags": [
+        "Data Science",
+        "Applied-AI-Engineer",
+        "AI-Research-Engineer",
+        "Machine-Learning-Engineer",
+        "Applied-Scientist",
+        "AI-Engineer"
+      ],
+      "description": "Thank you for considering a career at Ensemble Health Partners India!",
+      "publishedAt": 1797482557000,
+      "expiresAt": 1802666556000,
+      "salary": "",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/ensemble-health-partners/jobs/lead-scientist-artificial-intelligence-research?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/fusion-consulting/jobs/sac-ux-developer-datasphere-developer-3637798941",
+      "title": "SAC UX Developer / Datasphere Developer",
+      "company": "Fusion Consulting",
+      "location": "India",
+      "category": "SAP-Analytics-Cloud-Developer · SAP-DataSphere-Developer · SAP-Analytics-Developer · Analytics-Developer",
+      "tags": [
+        "SAP-Analytics-Cloud-Developer",
+        "SAP-DataSphere-Developer",
+        "SAP-Analytics-Developer",
+        "Analytics-Developer"
+      ],
+      "description": "We are looking for an experienced SAP Analytics Cloud (SAC) UX Developer / SAP Datasphere Developer to design, develop, and optimize user-friendly analytics and planning solutions within a complex SAP environment.",
+      "publishedAt": 1797482062000,
+      "expiresAt": 1802666061000,
+      "salary": "",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/fusion-consulting/jobs/sac-ux-developer-datasphere-developer-3637798941?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/clera/jobs/senior-member-of-technical-staff-inference",
+      "title": "Senior Member of Technical Staff, Inference",
+      "company": "Clera",
+      "location": "Worldwide",
+      "category": "Data Science · Developer · AI-Inference-Engineer · LLM-Inference-Specialist · Inference-Platform-Engineer · Machine-Learning-Engineer · AI-Research-Engineer · Research-Engineer",
+      "tags": [
+        "Data Science",
+        "Developer",
+        "AI-Inference-Engineer",
+        "LLM-Inference-Specialist",
+        "Inference-Platform-Engineer",
+        "Machine-Learning-Engineer",
+        "AI-Research-Engineer",
+        "Research-Engineer"
+      ],
+      "description": "About the Role Build the technical foundation for inference at an early-stage data and infrastructure company.",
+      "publishedAt": 1797475082000,
+      "expiresAt": 1802659081000,
+      "salary": "",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/clera/jobs/senior-member-of-technical-staff-inference?utm_source=api"
+    },
     {
       "id": "himalayas:https://himalayas.app/companies/syneos-health-india-private-limited/jobs/assoc-dir-clinical-data-science",
       "title": "Assoc Dir Clinical Data Science",
@@ -50,6 +215,37 @@
       "source": "Himalayas",
       "sourceHome": "https://himalayas.app/",
       "applyUrl": "https://himalayas.app/companies/motorola-solutions/jobs/genai-machine-learning-intern?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/webindia-inc/jobs/google-ads-specialist",
+      "title": "Google Ads Specialist",
+      "company": "WebIndia Inc.",
+      "location": "Worldwide",
+      "category": "Marketing · Growth · Google-Ads-Strategist · PPC-Specialist · Digital-Advertising-Specialist · Paid-Media-Specialist · SEO-SEM-Analyst · Digital-Marketing-Specialist · Google-Ads-Specialist · Google-Ads-Expert · Paid-Ads-Specialist · Digital-Ads-Specialist · Paid-Advertising-Specialist · Paid-Search-Specialist",
+      "tags": [
+        "Marketing",
+        "Growth",
+        "Google-Ads-Strategist",
+        "PPC-Specialist",
+        "Digital-Advertising-Specialist",
+        "Paid-Media-Specialist",
+        "SEO-SEM-Analyst",
+        "Digital-Marketing-Specialist",
+        "Google-Ads-Specialist",
+        "Google-Ads-Expert",
+        "Paid-Ads-Specialist",
+        "Digital-Ads-Specialist",
+        "Paid-Advertising-Specialist",
+        "Paid-Search-Specialist"
+      ],
+      "description": "Role Overview We are looking for a Google Ads Specialist with 1 to 3 years of hands-on experience managing Google Ads accounts.",
+      "publishedAt": 1797467901000,
+      "expiresAt": 1799911740000,
+      "salary": "",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/webindia-inc/jobs/google-ads-specialist?utm_source=api"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/bc-platforms/jobs/project-manager-real-world-data-rwd",
@@ -1029,21 +1225,6 @@
       "applyUrl": "https://jobicy.com/jobs/161693-finops-data-engineer"
     },
     {
-      "id": "jobicy:161669",
-      "title": "Engineering Manager - MLOps & Analytics",
-      "company": "Canonical",
-      "location": "Anywhere",
-      "category": "Software Engineering",
-      "tags": [],
-      "description": "The role of an Engineering Manager at Canonical As an Engineering Manager at Canonical, you must be technically strong, but your main responsibility is to run an effective team and develop the colleagues you manage. You will develop and review code as a leader, while at the same time staying aware of that the best&hellip;",
-      "publishedAt": 1797132736000,
-      "salary": "",
-      "employmentType": "Full-Time",
-      "source": "Jobicy",
-      "sourceHome": "https://jobicy.com/",
-      "applyUrl": "https://jobicy.com/jobs/161669-engineering-manager-mlops-analytics-2"
-    },
-    {
       "id": "himalayas:https://himalayas.app/companies/mondelez-international/jobs/data-scientist-3865983620",
       "title": "Data Scientist",
       "company": "Mondelēz International",
@@ -1797,71 +1978,6 @@
       "source": "Himalayas",
       "sourceHome": "https://himalayas.app/",
       "applyUrl": "https://himalayas.app/companies/okto-payments/jobs/payops-specialist-in126-pay?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/majesco/jobs/principal-business-analyst",
-      "title": "Principal Business Analyst",
-      "company": "Majesco",
-      "location": "India",
-      "category": "Data Science · Product · Business-Analyst · Insurance-Business-Analyst · Requirements-Analyst · Product-Owner",
-      "tags": [
-        "Data Science",
-        "Product",
-        "Business-Analyst",
-        "Insurance-Business-Analyst",
-        "Requirements-Analyst",
-        "Product-Owner"
-      ],
-      "description": "Our Purpose: At Majesco, we believe in connecting people and business to Insurance in ways that are Innovative, Hyper-Relevant, Compelling and Personal.",
-      "publishedAt": 1796904160000,
-      "expiresAt": 1802088159000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/majesco/jobs/principal-business-analyst?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/marrina-decisions/jobs/remote-india-ai-engineer-saas-platform",
-      "title": "REMOTE (INDIA):   AI Engineer- SaaS Platform",
-      "company": "Marrina Decisions",
-      "location": "India",
-      "category": "Data Science · AI-Engineer · Machine-Learning-Engineer · Python-Backend-Engineer",
-      "tags": [
-        "Data Science",
-        "AI-Engineer",
-        "Machine-Learning-Engineer",
-        "Python-Backend-Engineer"
-      ],
-      "description": "Role Overview We are looking for an AI Engineer to maintain and enhance the AI-driven backbone of the Sootra platform.",
-      "publishedAt": 1796888864000,
-      "expiresAt": 1802072863000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/marrina-decisions/jobs/remote-india-ai-engineer-saas-platform?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/marrina-decisions/jobs/remote-india-marketing-ops-manager-2830925028",
-      "title": "REMOTE (INDIA)- Marketing Ops Manager",
-      "company": "Marrina Decisions",
-      "location": "India",
-      "category": "Marketing · Marketing-Operations-Manager · Marketing-Manager · Marketing-Operations-Analyst",
-      "tags": [
-        "Marketing",
-        "Marketing-Operations-Manager",
-        "Marketing-Manager",
-        "Marketing-Operations-Analyst"
-      ],
-      "description": "Marketing Ops Manager We are searching for experienced and dynamic candidates for the position of Senior Marketing Operations Manager who will oversee process management, technology infrastructure, data & analytics, and brand compliance awareness of Marrina Decisions.",
-      "publishedAt": 1796881612000,
-      "expiresAt": 1802065612000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/marrina-decisions/jobs/remote-india-marketing-ops-manager-2830925028?utm_source=api"
     }
   ]
 }
