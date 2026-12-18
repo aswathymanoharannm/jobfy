@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-17T21:53:34.114Z",
+  "fetchedAt": "2026-12-18T04:32:43.770Z",
   "sources": [
     "Himalayas",
     "Jobicy",
@@ -8,6 +8,93 @@
   ],
   "failedSources": [],
   "jobs": [
+    {
+      "id": "himalayas:https://himalayas.app/companies/volga-partners/jobs/ai-evaluator-senior-music-producers-audio-engineers-7-yrs-asia",
+      "title": "AI Evaluator - Senior Music Producers & Audio Engineers (7+ Yrs) | Asia",
+      "company": "Volga Partners",
+      "location": "Afghanistan, Armenia, Azerbaijan, Bahrain, Bangladesh, Bhutan, Brunei Darussalam, Cambodia, China, Georgia, Hong Kong, India, Indonesia, Iran, Iraq, Israel, Japan, Jordan, Kazakhstan, Kuwait, Kyrgyzstan, Lao People's Democratic Republic, Lebanon, Macao, Malaysia, Maldives, Mongolia, Myanmar, Nepal, Oman, Pakistan, Palestine, State of, Philippines, Qatar, Russian Federation, Saudi Arabia, Singapore, South Korea, Sri Lanka, Syrian Arab Republic, Taiwan, Tajikistan, Thailand, Timor-Leste, Turkey, Turkmenistan, United Arab Emirates, Uzbekistan, Vietnam, Yemen",
+      "category": "Data Science · AI-Evaluator · Music-Producer · Audio-Engineer · Sound-Designer",
+      "tags": [
+        "Data Science",
+        "AI-Evaluator",
+        "Music-Producer",
+        "Audio-Engineer",
+        "Sound-Designer"
+      ],
+      "description": "About Volga Partners Volga Partners is a global technology services company supporting artificial intelligence (AI) and machine learning initiatives.",
+      "publishedAt": 1797559533000,
+      "expiresAt": 1802743533000,
+      "salary": "USD 28–30 hourly",
+      "employmentType": "Contractor",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/volga-partners/jobs/ai-evaluator-senior-music-producers-audio-engineers-7-yrs-asia?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/matrix-global/jobs/senior-data-ai-engineer",
+      "title": "Senior Data & AI Engineer",
+      "company": "Matrix Global",
+      "location": "India",
+      "category": "Data Science · Data-And-AI-Engineer · Data-Engineer · AI-Engineer · Data-Platform-Engineer",
+      "tags": [
+        "Data Science",
+        "Data-And-AI-Engineer",
+        "Data-Engineer",
+        "AI-Engineer",
+        "Data-Platform-Engineer"
+      ],
+      "description": "Description Senior Data & AI Engineer Location: India Experience: 8+ Years Role Type: Senior Individual Contributor Technology Focus: Microsoft Azure, Databricks, Data Engineering & Generative AI About the Role We are seeking a highly skilled and hands-on Senior Data & AI Engineer to design, develop, and maintain enterprise-scale data engineering and AI solutions using Microsoft Azure and Databricks.",
+      "publishedAt": 1797546470000,
+      "expiresAt": 1802730470000,
+      "salary": "",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/matrix-global/jobs/senior-data-ai-engineer?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/trinity-life-sciences/jobs/consultant-enterprise-analytics-delivery",
+      "title": "Consultant - Enterprise Analytics Delivery",
+      "company": "Trinity Life Sciences",
+      "location": "India",
+      "category": "Consultant · Data-Science-Consultant · Enterprise-Data-Consulting · Healthcare-Analytics-Consultant",
+      "tags": [
+        "Consultant",
+        "Data-Science-Consultant",
+        "Enterprise-Data-Consulting",
+        "Healthcare-Analytics-Consultant"
+      ],
+      "description": "Position Summary : Trinity is seeking a talented, committed, and entrepreneurial individual to join our RWE Analytics team as a Consultant Data Science.",
+      "publishedAt": 1797544622000,
+      "expiresAt": 1802728622000,
+      "salary": "",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/trinity-life-sciences/jobs/consultant-enterprise-analytics-delivery?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/welo-global/jobs/artemis-ai-data-rater-specialist-italian-v2",
+      "title": "Artemis - AI Data Rater Specialist Italian- V2",
+      "company": "Welo Global",
+      "location": "India, Philippines",
+      "category": "Data Science · AI-Data-Rater · Data-Annotator · Search-Quality-Analyst · Data-Quality-Analyst",
+      "tags": [
+        "Data Science",
+        "AI-Data-Rater",
+        "Data-Annotator",
+        "Search-Quality-Analyst",
+        "Data-Quality-Analyst"
+      ],
+      "description": "OVERVIEW Are you tech-savvy?  Have a passion for quality?",
+      "publishedAt": 1797544296000,
+      "expiresAt": 1802728295000,
+      "salary": "USD 4–4 hourly",
+      "employmentType": "Contractor",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/welo-global/jobs/artemis-ai-data-rater-specialist-italian-v2?utm_source=api"
+    },
     {
       "id": "himalayas:https://himalayas.app/companies/highlevel/jobs/sr-sde-forward-deployment-engineer",
       "title": "Sr. SDE (Forward Deployment Engineer)",
@@ -867,29 +954,6 @@
       "applyUrl": "https://himalayas.app/companies/indigo-vc/jobs/acquisition-executive-roblox-games?utm_source=api"
     },
     {
-      "id": "himalayas:https://himalayas.app/companies/first-advantage/jobs/sales-operations-analyst",
-      "title": "Sales Operations Analyst",
-      "company": "First Advantage",
-      "location": "India",
-      "category": "Sales · Sales-Operations-Analyst · Revenue-Operations-Analyst · Sales-Analytics · Revenue-Performance-Analyst · Business-Operations-Analyst",
-      "tags": [
-        "Sales",
-        "Sales-Operations-Analyst",
-        "Revenue-Operations-Analyst",
-        "Sales-Analytics",
-        "Revenue-Performance-Analyst",
-        "Business-Operations-Analyst"
-      ],
-      "description": "Job Description At First Advantage (Nasdaq: FA), people are at the heart of everything we do.",
-      "publishedAt": 1797341241000,
-      "expiresAt": 1802525241000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/first-advantage/jobs/sales-operations-analyst?utm_source=api"
-    },
-    {
       "id": "himalayas:https://himalayas.app/companies/hcltech/jobs/sme-citrix-virtual-desktops-essentials-in",
       "title": "SME - Citrix Virtual Desktops Essentials (IN)",
       "company": "HCLTech",
@@ -1267,6 +1331,21 @@
       "applyUrl": "https://jobicy.com/jobs/161693-finops-data-engineer"
     },
     {
+      "id": "jobicy:161669",
+      "title": "Engineering Manager - MLOps & Analytics",
+      "company": "Canonical",
+      "location": "Anywhere",
+      "category": "Software Engineering",
+      "tags": [],
+      "description": "The role of an Engineering Manager at Canonical As an Engineering Manager at Canonical, you must be technically strong, but your main responsibility is to run an effective team and develop the colleagues you manage. You will develop and review code as a leader, while at the same time staying aware of that the best&hellip;",
+      "publishedAt": 1797132736000,
+      "salary": "",
+      "employmentType": "Full-Time",
+      "source": "Jobicy",
+      "sourceHome": "https://jobicy.com/",
+      "applyUrl": "https://jobicy.com/jobs/161669-engineering-manager-mlops-analytics-2"
+    },
+    {
       "id": "himalayas:https://himalayas.app/companies/mondelez-international/jobs/data-scientist-3865983620",
       "title": "Data Scientist",
       "company": "Mondelēz International",
@@ -1311,28 +1390,6 @@
       "source": "Himalayas",
       "sourceHome": "https://himalayas.app/",
       "applyUrl": "https://himalayas.app/companies/resideo/jobs/lead-data-platforms-engineer?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/mcfadyen-digital/jobs/senior-qa-analyst-ai-assisted-qa-remote-5115120271",
-      "title": "Senior QA Analyst | AI-Assisted QA - Remote",
-      "company": "McFadyen Digital",
-      "location": "India",
-      "category": "Developer · QA-Analyst · Software-Test-Engineer · Automation-Testing · AI-Testing-Specialist",
-      "tags": [
-        "Developer",
-        "QA-Analyst",
-        "Software-Test-Engineer",
-        "Automation-Testing",
-        "AI-Testing-Specialist"
-      ],
-      "description": "We are looking for a Senior QA Analyst Level 1 to work with our amazing team.",
-      "publishedAt": 1797108694000,
-      "expiresAt": 1802292693000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/mcfadyen-digital/jobs/senior-qa-analyst-ai-assisted-qa-remote-5115120271?utm_source=api"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/synthlane-technologies-private-limited/jobs/agentic-ai-lead-architect",
@@ -1881,50 +1938,6 @@
       "source": "Himalayas",
       "sourceHome": "https://himalayas.app/",
       "applyUrl": "https://himalayas.app/companies/smart-working/jobs/senior-ml-engineer-remote-full-time-hr231?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/crossover/jobs/ai-driven-learning-analyst-ukrainian-speaking",
-      "title": "AI-Driven Learning Analyst - Ukrainian Speaking",
-      "company": "Crossover",
-      "location": "Worldwide",
-      "category": "AI-Learning-Specialist · AI-Learning-Consultant · Learning-And-Development-Specialist",
-      "tags": [
-        "AI-Learning-Specialist",
-        "AI-Learning-Consultant",
-        "Learning-And-Development-Specialist"
-      ],
-      "description": "• Compensation: $60,000 USD/year ($30 USD/hour) • Location: Worldwide • Work arrangement: Fully remote • Full-time: 40 hours/week • Flexible schedule • Long-term role If you believe education should move faster, smarter, and with real accountability, this role was built for you.",
-      "publishedAt": 1796944693000,
-      "expiresAt": 1799536693000,
-      "salary": "USD 30 hourly",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/crossover/jobs/ai-driven-learning-analyst-ukrainian-speaking?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/mdoc/jobs/ml-engineer-edge-on-device-slm",
-      "title": "ML Engineer (Edge / On-Device SLM)",
-      "company": "mDoc",
-      "location": "Worldwide",
-      "category": "Data Science · On-Device-ML-Engineer · Machine-Learning-Engineer · AI-ML-Engineer · Applied-Machine-Learning-Engineer · LLM-Engineer · AI-Engineer",
-      "tags": [
-        "Data Science",
-        "On-Device-ML-Engineer",
-        "Machine-Learning-Engineer",
-        "AI-ML-Engineer",
-        "Applied-Machine-Learning-Engineer",
-        "LLM-Engineer",
-        "AI-Engineer"
-      ],
-      "description": "About mDoc mDoc is a digital health social enterprise which leverages behavioral science, technology and quality improvement methodologies to provide whole-person-centred self-care through AI-enabled virtual health coaching to people living with or at risk for chronic health needs.",
-      "publishedAt": 1796944692000,
-      "expiresAt": 1799335102000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/mdoc/jobs/ml-engineer-edge-on-device-slm?utm_source=api"
     }
   ]
 }
