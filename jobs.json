@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-19T16:42:12.027Z",
+  "fetchedAt": "2026-12-19T20:59:12.927Z",
   "sources": [
     "Himalayas",
     "Jobicy",
@@ -8,6 +8,73 @@
   ],
   "failedSources": [],
   "jobs": [
+    {
+      "id": "himalayas:https://himalayas.app/companies/avery-dennison/jobs/pricing-manager",
+      "title": "Pricing Manager",
+      "company": "Avery Dennison",
+      "location": "India",
+      "category": "Pricing-Manager · Pricing-Analyst · Pricing-Strategy-Manager · Commercial-Finance-Manager · Revenue-Management-Analyst",
+      "tags": [
+        "Pricing-Manager",
+        "Pricing-Analyst",
+        "Pricing-Strategy-Manager",
+        "Commercial-Finance-Manager",
+        "Revenue-Management-Analyst"
+      ],
+      "description": "Position Overview The Pricing Analyst plays a critical role in driving strategic pricing execution, margin optimization, governance, and pricing automation across the Avery Dennison Apparel Solutions Group.",
+      "publishedAt": 1797698757000,
+      "expiresAt": 1802882757000,
+      "salary": "",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/avery-dennison/jobs/pricing-manager?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/perceptive/jobs/senior-data-analytics-analyst-powerbi",
+      "title": "Senior Data & Analytics Analyst (PowerBI)",
+      "company": "Perceptive",
+      "location": "India",
+      "category": "Data Science · Data-Analyst · Business-Intelligence-Analyst · Power-BI-Analyst · Analytics-Engineer · Reporting-Analyst",
+      "tags": [
+        "Data Science",
+        "Data-Analyst",
+        "Business-Intelligence-Analyst",
+        "Power-BI-Analyst",
+        "Analytics-Engineer",
+        "Reporting-Analyst"
+      ],
+      "description": "About Perceptive We’re on a mission to change the future of clinical research.",
+      "publishedAt": 1797697641000,
+      "expiresAt": 1802881641000,
+      "salary": "",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/perceptive/jobs/senior-data-analytics-analyst-powerbi?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/ge-vernova/jobs/principal-ai-ml-architect",
+      "title": "Principal AI/ML Architect",
+      "company": "GE Vernova",
+      "location": "India, Spain, United Kingdom, United States",
+      "category": "Data Science · AI-ML-Architect · Machine-Learning-Engineer · MLOps-Engineer · Generative-AI-Engineer",
+      "tags": [
+        "Data Science",
+        "AI-ML-Architect",
+        "Machine-Learning-Engineer",
+        "MLOps-Engineer",
+        "Generative-AI-Engineer"
+      ],
+      "description": "Job Description Summary The Principal Engineer - AI/ML Engineering is the technical authority for the machine learning and generative AI side of every solution the Electrification AI Center of Excellence (CoE) delivers.",
+      "publishedAt": 1797694901000,
+      "expiresAt": 1802878901000,
+      "salary": "",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/ge-vernova/jobs/principal-ai-ml-architect?utm_source=api"
+    },
     {
       "id": "himalayas:https://himalayas.app/companies/moneygram/jobs/foreign-exchange-specialist",
       "title": "Foreign Exchange Specialist",
@@ -841,28 +908,6 @@
       "applyUrl": "https://himalayas.app/companies/forbes/jobs/lead-data-engineer-6557350662?utm_source=api"
     },
     {
-      "id": "himalayas:https://himalayas.app/companies/motorola-solutions/jobs/sales-cloud-intern",
-      "title": "Sales Cloud Intern",
-      "company": "Motorola Solutions",
-      "location": "India",
-      "category": "Developer · Salesforce-Developer · Salesforce-Consultant · Salesforce-Business-Analyst · Software-Engineer",
-      "tags": [
-        "Developer",
-        "Salesforce-Developer",
-        "Salesforce-Consultant",
-        "Salesforce-Business-Analyst",
-        "Software-Engineer"
-      ],
-      "description": "Company Overview At Motorola Solutions, we believe that everything starts with our people.",
-      "publishedAt": 1797452356000,
-      "expiresAt": 1802636355000,
-      "salary": "",
-      "employmentType": "Intern",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/motorola-solutions/jobs/sales-cloud-intern?utm_source=api"
-    },
-    {
       "id": "himalayas:https://himalayas.app/companies/teoco/jobs/cost-analyst",
       "title": "Cost Analyst",
       "company": "TEOCO",
@@ -1274,6 +1319,37 @@
       "source": "Himalayas",
       "sourceHome": "https://himalayas.app/",
       "applyUrl": "https://himalayas.app/companies/nextgen-invent-corporation/jobs/computer-vision-data-scientist?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/creative-chaos/jobs/principal-ai-engineer",
+      "title": "Principal AI Engineer",
+      "company": "Creative Chaos",
+      "location": "India",
+      "category": "Data Science · Developer · AI-Architect · AI-ML-Engineer · AI-Systems-Engineer · Machine-Learning-Engineer · AI-Product-Engineer · AI-Engineering · Machine-Learning-Engineering · AI · Software-Engineer · Python-Development · AI-Engineer · AI-Scientist",
+      "tags": [
+        "Data Science",
+        "Developer",
+        "AI-Architect",
+        "AI-ML-Engineer",
+        "AI-Systems-Engineer",
+        "Machine-Learning-Engineer",
+        "AI-Product-Engineer",
+        "AI-Engineering",
+        "Machine-Learning-Engineering",
+        "AI",
+        "Software-Engineer",
+        "Python-Development",
+        "AI-Engineer",
+        "AI-Scientist"
+      ],
+      "description": "Job Brief: Creative Chaos is looking for an experienced AI Engineer to join our innovative team.",
+      "publishedAt": 1797352793000,
+      "expiresAt": 1802536793000,
+      "salary": "",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/creative-chaos/jobs/principal-ai-engineer?utm_source=api"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/indigo-vc/jobs/acquisition-executive-roblox-games",
@@ -1721,143 +1797,6 @@
       "source": "Himalayas",
       "sourceHome": "https://himalayas.app/",
       "applyUrl": "https://himalayas.app/companies/resideo/jobs/lead-data-platforms-engineer?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/mcfadyen-digital/jobs/senior-qa-analyst-ai-assisted-qa-remote-5115120271",
-      "title": "Senior QA Analyst | AI-Assisted QA - Remote",
-      "company": "McFadyen Digital",
-      "location": "India",
-      "category": "Developer · QA-Analyst · Software-Test-Engineer · Automation-Testing · AI-Testing-Specialist",
-      "tags": [
-        "Developer",
-        "QA-Analyst",
-        "Software-Test-Engineer",
-        "Automation-Testing",
-        "AI-Testing-Specialist"
-      ],
-      "description": "We are looking for a Senior QA Analyst Level 1 to work with our amazing team.",
-      "publishedAt": 1797108694000,
-      "expiresAt": 1802292693000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/mcfadyen-digital/jobs/senior-qa-analyst-ai-assisted-qa-remote-5115120271?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/synthlane-technologies-private-limited/jobs/agentic-ai-lead-architect",
-      "title": "Agentic AI Lead (Architect)",
-      "company": "Synthlane Technologies Private Limited",
-      "location": "Afghanistan, Albania, Algeria, American Samoa, Andorra, Angola, Antarctica, Armenia, Australia, Austria, Azerbaijan, Bahrain, Bangladesh, Belarus, Belgium, Benin, Bhutan, Bosnia and Herzegovina, Botswana, Bouvet Island, British Indian Ocean Territory, Brunei Darussalam, Bulgaria, Burkina Faso, Burundi, Cabo Verde, Cambodia, Cameroon, Central African Republic, Chad, China, Christmas Island, Cocos (Keeling) Islands, Comoros, Congo, Congo, The Democratic Republic of the, Cook Islands, Croatia, Curaçao, Cyprus, Czechia, Côte d'Ivoire, Denmark, Djibouti, Egypt, Equatorial Guinea, Eritrea, Estonia, Eswatini, Ethiopia, Faroe Islands, Fiji, Finland, France, French Guiana, French Polynesia, French Southern Territories, Gabon, Gambia, Georgia, Germany, Ghana, Gibraltar, Greece, Greenland, Guadeloupe, Guam, Guernsey, Guinea, Guinea-Bissau, Heard Island and McDonald Islands, Holy See (Vatican City State), Hong Kong, Hungary, Iceland, India, Indonesia, Iran, Iraq, Ireland, Isle of Man, Israel, Italy, Japan, Jersey, Jordan, Kazakhstan, Kenya, Kiribati, Kosovo, Kuwait, Kyrgyzstan, Lao People's Democratic Republic, Latvia, Lebanon, Lesotho, Liberia, Libya, Liechtenstein, Lithuania, Luxembourg, Macao, Madagascar, Malawi, Malaysia, Maldives, Mali, Malta, Marshall Islands, Martinique, Mauritania, Mauritius, Mayotte, Micronesia, Federated States of, Moldova, Monaco, Mongolia, Montenegro, Morocco, Mozambique, Myanmar, Namibia, Nauru, Nepal, Netherlands, New Caledonia, New Zealand, Niger, Nigeria, Niue, Norfolk Island, North Macedonia, Northern Mariana Islands, Norway, Oman, Pakistan, Palau, Palestine, State of, Papua New Guinea, Philippines, Pitcairn, Poland, Portugal, Qatar, Romania, Russian Federation, Rwanda, Réunion, Saint Barthélemy, Saint Helena, Ascension and Tristan da Cunha, Saint Martin (French part), Saint Pierre and Miquelon, Samoa, San Marino, Sao Tome and Principe, Saudi Arabia, Senegal, Serbia, Seychelles, Sierra Leone, Singapore, Sint Maarten (Dutch part), Slovakia, Slovenia, Solomon Islands, Somalia, South Africa, South Korea, South Sudan, Spain, Sri Lanka, Sudan, Svalbard and Jan Mayen, Sweden, Switzerland, Syrian Arab Republic, Taiwan, Tajikistan, Tanzania, Thailand, Timor-Leste, Togo, Tokelau, Tonga, Tunisia, Turkey, Turkmenistan, Tuvalu, Uganda, Ukraine, United Arab Emirates, United Kingdom, United States Minor Outlying Islands, Uzbekistan, Vanuatu, Vietnam, Wallis and Futuna, Western Sahara, Yemen, Zambia, Zimbabwe, Åland Islands",
-      "category": "Data Science · Developer · AI-Architect · Agentic-AI-Engineer · AI-Solutions-Architect · Machine-Learning-Engineer · Technical-Lead",
-      "tags": [
-        "Data Science",
-        "Developer",
-        "AI-Architect",
-        "Agentic-AI-Engineer",
-        "AI-Solutions-Architect",
-        "Machine-Learning-Engineer",
-        "Technical-Lead"
-      ],
-      "description": "Fully remote (EMEA/APAC overlap, India works well) · Full-time contract · ~10 years Agentic AI Lead (Architect) Enterprise Manufacturing Agent Platform We are hiring an Agentic AI Lead to architect and guide the move of a global manufacturing operations platform to a multi-agent system.",
-      "publishedAt": 1797106442000,
-      "expiresAt": 1802290441000,
-      "salary": "",
-      "employmentType": "Contractor",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/synthlane-technologies-private-limited/jobs/agentic-ai-lead-architect?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/mondelez-international/jobs/sr-analyst-internal-audit-controls",
-      "title": "Sr Analyst, Internal Audit & Controls",
-      "company": "Mondelēz International",
-      "location": "India",
-      "category": "Legal · Data Science · Audit-Analyst · Internal-Controls-Analyst · Risk-Analyst · Data-Analyst",
-      "tags": [
-        "Legal",
-        "Data Science",
-        "Audit-Analyst",
-        "Internal-Controls-Analyst",
-        "Risk-Analyst",
-        "Data-Analyst"
-      ],
-      "description": "Job Description Senior Analyst role within the Internal Controls & Risk Analytics digital team.",
-      "publishedAt": 1797104379000,
-      "expiresAt": 1802288378000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/mondelez-international/jobs/sr-analyst-internal-audit-controls?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/jonas-software/jobs/accounts-payable-specialist",
-      "title": "Accounts Payable Specialist",
-      "company": "Jonas Software",
-      "location": "India",
-      "category": "Finance · Accounts-Payable-Specialist · Accounts-Payable-Analyst · Accounts-Payable-Clerk · Accounting-Operations-Manager",
-      "tags": [
-        "Finance",
-        "Accounts-Payable-Specialist",
-        "Accounts-Payable-Analyst",
-        "Accounts-Payable-Clerk",
-        "Accounting-Operations-Manager"
-      ],
-      "description": "Job Description: Key Responsibilities Accounts Payable Operations • Manage the end-to-end accounts payable process, including invoice receipt, validation, coding, approval, payment processing, and reconciliation.",
-      "publishedAt": 1797094918000,
-      "expiresAt": 1802278917000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/jonas-software/jobs/accounts-payable-specialist?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/ciena/jobs/insider-risk-associate-corporate-security",
-      "title": "Insider Risk Associate (Corporate Security)",
-      "company": "Ciena",
-      "location": "India, Philippines",
-      "category": "Developer · Insider-Risk-Analyst · Security-Operations-Analyst · Cybersecurity-Analyst · Corporate-Security-Analyst · Digital-Forensics-Analyst",
-      "tags": [
-        "Developer",
-        "Insider-Risk-Analyst",
-        "Security-Operations-Analyst",
-        "Cybersecurity-Analyst",
-        "Corporate-Security-Analyst",
-        "Digital-Forensics-Analyst"
-      ],
-      "description": "As the global leader in high-speed connectivity, Ciena is committed to a people-first approach.",
-      "publishedAt": 1797094918000,
-      "expiresAt": 1802278917000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/ciena/jobs/insider-risk-associate-corporate-security?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/mercor/jobs/analytics-leader-fully-remote-upto-70-hr",
-      "title": "Analytics Leader - Fully Remote | Upto $70/hr",
-      "company": "Mercor",
-      "location": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
-      "category": "Data Science · Data-Scientist · Analytics-Lead · Machine-Learning-Engineer · Business-Intelligence-Analyst · Data-Analyst",
-      "tags": [
-        "Data Science",
-        "Data-Scientist",
-        "Analytics-Lead",
-        "Machine-Learning-Engineer",
-        "Business-Intelligence-Analyst",
-        "Data-Analyst"
-      ],
-      "description": "About the job Mercor connects elite creative and technical talent with leading AI research labs.",
-      "publishedAt": 1797094089000,
-      "expiresAt": 1802278088000,
-      "salary": "USD 60–70 hourly",
-      "employmentType": "Contractor",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/mercor/jobs/analytics-leader-fully-remote-upto-70-hr?utm_source=api"
     }
   ]
 }
