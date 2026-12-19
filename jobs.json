@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-19T04:27:04.082Z",
+  "fetchedAt": "2026-12-19T11:39:42.951Z",
   "sources": [
     "Himalayas",
     "Jobicy",
@@ -8,6 +8,30 @@
   ],
   "failedSources": [],
   "jobs": [
+    {
+      "id": "himalayas:https://himalayas.app/companies/cruciallogics/jobs/hypercare-consultant-microsoft-defender-for-endpoint",
+      "title": "HyperCare Consultant - Microsoft Defender for Endpoint",
+      "company": "CrucialLogics",
+      "location": "India",
+      "category": "Operations · Developer · IT-Support-Specialist · Technical-Support-Engineer · Desktop-Support-Technician · Systems-Administrator · Security-Support-Analyst",
+      "tags": [
+        "Operations",
+        "Developer",
+        "IT-Support-Specialist",
+        "Technical-Support-Engineer",
+        "Desktop-Support-Technician",
+        "Systems-Administrator",
+        "Security-Support-Analyst"
+      ],
+      "description": "About CrucialLogics Inc.  We secure businesses using native Microsoft technologies you already own.",
+      "publishedAt": 1797658562000,
+      "expiresAt": 1802842561000,
+      "salary": "",
+      "employmentType": "Contractor",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/cruciallogics/jobs/hypercare-consultant-microsoft-defender-for-endpoint?utm_source=api"
+    },
     {
       "id": "himalayas:https://himalayas.app/companies/aqilea/jobs/ai-driven-creative-engineer",
       "title": "AI Driven Creative Engineer",
@@ -1823,29 +1847,6 @@
       "source": "Himalayas",
       "sourceHome": "https://himalayas.app/",
       "applyUrl": "https://himalayas.app/companies/altera-digital-health/jobs/sr-operations-consultant?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/rediminds-inc/jobs/security-analyst-ind",
-      "title": "Security Analyst - IND",
-      "company": "RediMinds, Inc.",
-      "location": "India",
-      "category": "Developer · Security-Analyst · SOC-Analyst · Cybersecurity-Analyst · Cloud-Security-Analyst · IT-Security-Analyst",
-      "tags": [
-        "Developer",
-        "Security-Analyst",
-        "SOC-Analyst",
-        "Cybersecurity-Analyst",
-        "Cloud-Security-Analyst",
-        "IT-Security-Analyst"
-      ],
-      "description": "About Rediminds At RediMinds, we build AI-enabled systems that help complex industries operate better, faster, and more intelligently.",
-      "publishedAt": 1797058697000,
-      "expiresAt": 1802242697000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/rediminds-inc/jobs/security-analyst-ind?utm_source=api"
     }
   ]
 }
