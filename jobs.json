@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-19T11:39:42.951Z",
+  "fetchedAt": "2026-12-19T16:42:12.027Z",
   "sources": [
     "Himalayas",
     "Jobicy",
@@ -8,6 +8,75 @@
   ],
   "failedSources": [],
   "jobs": [
+    {
+      "id": "himalayas:https://himalayas.app/companies/moneygram/jobs/foreign-exchange-specialist",
+      "title": "Foreign Exchange Specialist",
+      "company": "MoneyGram",
+      "location": "India",
+      "category": "Exchange-Specialist · Forex-Trader · Financial-Market-Analyst · Pricing-Analyst",
+      "tags": [
+        "Exchange-Specialist",
+        "Forex-Trader",
+        "Financial-Market-Analyst",
+        "Pricing-Analyst"
+      ],
+      "description": "About the role: The FX Specialist is responsible for providing day to day active management of MG markets globally in adjusting our market position in line with competition and from internal data.",
+      "publishedAt": 1797691795000,
+      "expiresAt": 1802875794000,
+      "salary": "",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/moneygram/jobs/foreign-exchange-specialist?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/wns-global-services/jobs/assistant-manager-data-science",
+      "title": "Assistant Manager-Data Science",
+      "company": "WNS Global Services",
+      "location": "India",
+      "category": "Marketing · Data Science · Market-Research-Analyst · Market-Intelligence-Analyst · Data-Analyst · Business-Intelligence-Analyst · Assistant-Manager",
+      "tags": [
+        "Marketing",
+        "Data Science",
+        "Market-Research-Analyst",
+        "Market-Intelligence-Analyst",
+        "Data-Analyst",
+        "Business-Intelligence-Analyst",
+        "Assistant-Manager"
+      ],
+      "description": "We are seeking highly motivated Analyst/ Senior Analyst to lead the development and delivery of market data solutions and custom research projects aligned with our business objectives.",
+      "publishedAt": 1797691489000,
+      "expiresAt": 1802875488000,
+      "salary": "",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/wns-global-services/jobs/assistant-manager-data-science?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/global-abb/jobs/automation-analytics-solutions-architect",
+      "title": "Automation Analytics Solutions Architect",
+      "company": "ABB",
+      "location": "Czechia, India, Poland",
+      "category": "Developer · Data Science · Solutions-Architect · Data-Solutions-Architect · Data-Architect · Analytics-Engineer · Business-Intelligence-Developer",
+      "tags": [
+        "Developer",
+        "Data Science",
+        "Solutions-Architect",
+        "Data-Solutions-Architect",
+        "Data-Architect",
+        "Analytics-Engineer",
+        "Business-Intelligence-Developer"
+      ],
+      "description": "At ABB, we help industries run leaner and cleaner—and every person here makes that happen.",
+      "publishedAt": 1797691348000,
+      "expiresAt": 1802875347000,
+      "salary": "",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/global-abb/jobs/automation-analytics-solutions-architect?utm_source=api"
+    },
     {
       "id": "himalayas:https://himalayas.app/companies/cruciallogics/jobs/hypercare-consultant-microsoft-defender-for-endpoint",
       "title": "HyperCare Consultant - Microsoft Defender for Endpoint",
@@ -1415,6 +1484,30 @@
       "applyUrl": "https://himalayas.app/companies/atlassian/jobs/principal-analyst-sales-operations-apac?utm_source=api"
     },
     {
+      "id": "himalayas:https://himalayas.app/companies/globalization-partners/jobs/principal-data-scientist",
+      "title": "Principal Data Scientist",
+      "company": "Globalization Partners",
+      "location": "India",
+      "category": "Data Science · Data-Science · Product-Analytics · Applied-Data-Science · Machine-Learning-Engineering · AI-ML · Data-Scientist",
+      "tags": [
+        "Data Science",
+        "Data-Science",
+        "Product-Analytics",
+        "Applied-Data-Science",
+        "Machine-Learning-Engineering",
+        "AI-ML",
+        "Data-Scientist"
+      ],
+      "description": "About Us Our leading SaaS-based Global Employment Platform™ enables clients to expand into over 180 countries quickly and efficiently, without the complexities of establishing local entities.",
+      "publishedAt": 1797266646000,
+      "expiresAt": 1802450646000,
+      "salary": "",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/globalization-partners/jobs/principal-data-scientist?utm_source=api"
+    },
+    {
       "id": "himalayas:https://himalayas.app/companies/mercor/jobs/computational-biologist-fully-remote-up-to-110-hr",
       "title": "Computational Biologist - Fully Remote | Up to $110/hr",
       "company": "Mercor",
@@ -1699,21 +1792,6 @@
       "applyUrl": "https://himalayas.app/companies/mondelez-international/jobs/sr-analyst-internal-audit-controls?utm_source=api"
     },
     {
-      "id": "jobicy:168698",
-      "title": "Data Center Design Lead, APAC",
-      "company": "Nebius",
-      "location": "APAC",
-      "category": "Project & Program Management",
-      "tags": [],
-      "description": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-house AI/ML infrastructure. Built by engineers, for engineers. From&hellip;",
-      "publishedAt": 1797100488000,
-      "salary": "",
-      "employmentType": "Full-Time",
-      "source": "Jobicy",
-      "sourceHome": "https://jobicy.com/",
-      "applyUrl": "https://jobicy.com/jobs/168698-data-center-design-lead-apac"
-    },
-    {
       "id": "himalayas:https://himalayas.app/companies/jonas-software/jobs/accounts-payable-specialist",
       "title": "Accounts Payable Specialist",
       "company": "Jonas Software",
@@ -1780,73 +1858,6 @@
       "source": "Himalayas",
       "sourceHome": "https://himalayas.app/",
       "applyUrl": "https://himalayas.app/companies/mercor/jobs/analytics-leader-fully-remote-upto-70-hr?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/newrocket/jobs/servicenow-solution-architect-agentic-ai-5932148377",
-      "title": "ServiceNow Solution Architect - Agentic AI",
-      "company": "NewRocket",
-      "location": "India",
-      "category": "Developer · ServiceNow-Solution-Architect · Solutions-Architect · ServiceNow-Consultant · ServiceNow-Technical-Architect · Enterprise-Architect",
-      "tags": [
-        "Developer",
-        "ServiceNow-Solution-Architect",
-        "Solutions-Architect",
-        "ServiceNow-Consultant",
-        "ServiceNow-Technical-Architect",
-        "Enterprise-Architect"
-      ],
-      "description": "Why Us NewRocket is the AI-first Elite ServiceNow Partner that activates real value on the Now Platform.",
-      "publishedAt": 1797093373000,
-      "expiresAt": 1802277372000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/newrocket/jobs/servicenow-solution-architect-agentic-ai-5932148377?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/mondelez-international/jobs/senior-data-scientist",
-      "title": "Senior Data Scientist",
-      "company": "Mondelēz International",
-      "location": "India",
-      "category": "Data Science · Data-Scientist · Machine-Learning-Scientist · Analytics-Engineer",
-      "tags": [
-        "Data Science",
-        "Data-Scientist",
-        "Machine-Learning-Scientist",
-        "Analytics-Engineer"
-      ],
-      "description": "Job Description Are You Ready to Make It Happen at Mondelēz International?",
-      "publishedAt": 1797085233000,
-      "expiresAt": 1802269232000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/mondelez-international/jobs/senior-data-scientist?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/altera-digital-health/jobs/sr-operations-consultant",
-      "title": "Sr Operations Consultant",
-      "company": "Altera Digital Health",
-      "location": "India",
-      "category": "Data Science · Operations-Consultant · Business-Intelligence-Consultant · Data-Analytics-Consultant · Data-Engineer · Analytics-Engineer",
-      "tags": [
-        "Data Science",
-        "Operations-Consultant",
-        "Business-Intelligence-Consultant",
-        "Data-Analytics-Consultant",
-        "Data-Engineer",
-        "Analytics-Engineer"
-      ],
-      "description": "Responsibilities Develop and deliver advanced data reporting and analytics solutions to support operational decision-making.",
-      "publishedAt": 1797075814000,
-      "expiresAt": 1802259813000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/altera-digital-health/jobs/sr-operations-consultant?utm_source=api"
     }
   ]
 }
