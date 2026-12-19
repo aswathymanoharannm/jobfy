@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-18T21:42:14.507Z",
+  "fetchedAt": "2026-12-19T04:27:04.082Z",
   "sources": [
     "Himalayas",
     "Jobicy",
@@ -8,6 +8,81 @@
   ],
   "failedSources": [],
   "jobs": [
+    {
+      "id": "himalayas:https://himalayas.app/companies/aqilea/jobs/ai-driven-creative-engineer",
+      "title": "AI Driven Creative Engineer",
+      "company": "Aqilea",
+      "location": "India",
+      "category": "Data Science · AI-Engineer · Generative-AI-Engineer · Creative-Technologist · Machine-Learning-Engineer · AI-Workflow-Engineer",
+      "tags": [
+        "Data Science",
+        "AI-Engineer",
+        "Generative-AI-Engineer",
+        "Creative-Technologist",
+        "Machine-Learning-Engineer",
+        "AI-Workflow-Engineer"
+      ],
+      "description": "Role: AI Driven Creative Engineer Job Ref Id: JD-1396 Competence level: Mid-level, Senior, Expert Start date: 2027-01-04 End date: 2027-07-30 Extension option: Yes Scope: 100% Location: India Remote work: 100% Language: English Application deadline: 2026-12-31 Number of consultants: 1 Security clearance: Yes About the assignment We are looking for an AI Driven Creative Engineer.",
+      "publishedAt": 1797648653000,
+      "expiresAt": 1802832653000,
+      "salary": "",
+      "employmentType": "Temporary",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/aqilea/jobs/ai-driven-creative-engineer?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/centurylink/jobs/revenue-assurance-analyst-ii-india-home-in-560094",
+      "title": "REVENUE ASSURANCE ANALYST II-INDIA (HOME, IN, 560094)",
+      "company": "CenturyLink",
+      "location": "India",
+      "category": "Finance · Data Science · Revenue-Assurance-Specialist · Revenue-Analyst · Financial-Analyst · Internal-Auditor · Business-Analyst",
+      "tags": [
+        "Finance",
+        "Data Science",
+        "Revenue-Assurance-Specialist",
+        "Revenue-Analyst",
+        "Financial-Analyst",
+        "Internal-Auditor",
+        "Business-Analyst"
+      ],
+      "description": "Lumen is the trusted network for the AI‑powered world, connecting people, data, and applications through our expansive fiber network and connected ecosystem.",
+      "publishedAt": 1797630182000,
+      "expiresAt": 1802814182000,
+      "salary": "",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/centurylink/jobs/revenue-assurance-analyst-ii-india-home-in-560094?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/wansom-ai/jobs/ai-engineer-llm-applications",
+      "title": "AI Engineer (LLM Applications)",
+      "company": "Wansom AI",
+      "location": "Worldwide",
+      "category": "Data Science · AI-LLM-Engineer · LLM-Applications-Engineer · AI-LLM-Software-Engineer · LLM-Engineer · AI-LLM-Research-Engineer · LLM-Applications-Engineering · AI-Applications-Engineer · AI-Application-Engineer · AI-Engineer · Applied-AI-Engineer",
+      "tags": [
+        "Data Science",
+        "AI-LLM-Engineer",
+        "LLM-Applications-Engineer",
+        "AI-LLM-Software-Engineer",
+        "LLM-Engineer",
+        "AI-LLM-Research-Engineer",
+        "LLM-Applications-Engineering",
+        "AI-Applications-Engineer",
+        "AI-Application-Engineer",
+        "AI-Engineer",
+        "Applied-AI-Engineer"
+      ],
+      "description": "Build and evaluate the retrieval, drafting, and summarization systems behind Wansom AI’s legal research and Briefly’s automated court and regulatory coverage.",
+      "publishedAt": 1797630061000,
+      "expiresAt": 1800222061000,
+      "salary": "",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/wansom-ai/jobs/ai-engineer-llm-applications?utm_source=api"
+    },
     {
       "id": "himalayas:https://himalayas.app/companies/nttdata/jobs/genai-architect-remote-ka-in",
       "title": "GenAI Architect (Remote, KA, IN)",
@@ -452,27 +527,6 @@
       "source": "Himalayas",
       "sourceHome": "https://himalayas.app/",
       "applyUrl": "https://himalayas.app/companies/mashreq/jobs/assistant-vice-president-technology-digital-data-platforms?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/cummins/jobs/data-scientist-senior",
-      "title": "Data Scientist - Senior",
-      "company": "Cummins",
-      "location": "India",
-      "category": "Data Science · Data-Scientist · Machine-Learning-Scientist · Predictive-Analytics-Scientist",
-      "tags": [
-        "Data Science",
-        "Data-Scientist",
-        "Machine-Learning-Scientist",
-        "Predictive-Analytics-Scientist"
-      ],
-      "description": "Job Summary: Solves complex analytical problems using quantitative approaches through a combination of analytical, mathematical and technical skills.",
-      "publishedAt": 1797499751000,
-      "expiresAt": 1802683751000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/cummins/jobs/data-scientist-senior?utm_source=api"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/centurylink/jobs/sr-software-dev-consultant-i-india-home-in-560094",
@@ -1792,91 +1846,6 @@
       "source": "Himalayas",
       "sourceHome": "https://himalayas.app/",
       "applyUrl": "https://himalayas.app/companies/rediminds-inc/jobs/security-analyst-ind?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/nextgen-healthcare/jobs/sr-engineer-ii-enterprise-ai-platform",
-      "title": "Sr Engineer II, Enterprise AI Platform",
-      "company": "NextGen Healthcare",
-      "location": "India",
-      "category": "Developer · Data Science · AI-Platform-Engineer · Automation-Engineer · RPA-Engineer · Machine-Learning-Engineer · Software-Engineer",
-      "tags": [
-        "Developer",
-        "Data Science",
-        "AI-Platform-Engineer",
-        "Automation-Engineer",
-        "RPA-Engineer",
-        "Machine-Learning-Engineer",
-        "Software-Engineer"
-      ],
-      "description": "Job Description: The Sr.  Engineer II, Enterprise Intelligent Automation delivers and supports complex, end-to-end intelligent automation (IA), Agentic AI, and Robotic Process Automation (RPA) solutions across the enterprise.",
-      "publishedAt": 1797049185000,
-      "expiresAt": 1802233184000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/nextgen-healthcare/jobs/sr-engineer-ii-enterprise-ai-platform?utm_source=api"
-    },
-    {
-      "id": "jobicy:155031",
-      "title": "Compliance Analyst / Senior Compliance Analyst (Special Investigations)",
-      "company": "OKX",
-      "location": "APAC,  EMEA",
-      "category": "Legal & Compliance",
-      "tags": [],
-      "description": "Who We Are At OKX, we believe that the future will be reshaped by crypto, and ultimately contribute to every individual's freedom. OKX is a leading crypto exchange, and the developer of OKX Wallet, giving millions access to crypto trading and decentralized crypto applications (dApps). OKX is also a trusted brand by hundreds of large&hellip;",
-      "publishedAt": 1797047142000,
-      "salary": "",
-      "employmentType": "Full-Time",
-      "source": "Jobicy",
-      "sourceHome": "https://jobicy.com/",
-      "applyUrl": "https://jobicy.com/jobs/155031-compliance-analyst-senior-compliance-analyst-special-investigations"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/ensemble-health-partners/jobs/senior-ai-engineer",
-      "title": "Senior AI Engineer",
-      "company": "Ensemble Health Partners",
-      "location": "India",
-      "category": "Data Science · AI-Engineer · Machine-Learning-Engineer · Applied-AI-Engineer · LLM-Engineer · AI-Systems-Engineer",
-      "tags": [
-        "Data Science",
-        "AI-Engineer",
-        "Machine-Learning-Engineer",
-        "Applied-AI-Engineer",
-        "LLM-Engineer",
-        "AI-Systems-Engineer"
-      ],
-      "description": "Thank you for considering a career at Ensemble Health Partners India!",
-      "publishedAt": 1797039602000,
-      "expiresAt": 1802223602000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/ensemble-health-partners/jobs/senior-ai-engineer?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/appen/jobs/applied-ai-research-engineer-3805186317",
-      "title": "Applied AI Research Engineer",
-      "company": "Appen Butler Hill Inc",
-      "location": "India",
-      "category": "Data Science · Developer · AI-Research-Engineer · Machine-Learning-Engineer · AI-Engineer · Research-Engineer",
-      "tags": [
-        "Data Science",
-        "Developer",
-        "AI-Research-Engineer",
-        "Machine-Learning-Engineer",
-        "AI-Engineer",
-        "Research-Engineer"
-      ],
-      "description": "About the Role As an Applied Research Engineer, you’ll build practical AI research assets that support Frontier lab initiatives and customer engagements.",
-      "publishedAt": 1797028252000,
-      "expiresAt": 1802212251000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/appen/jobs/applied-ai-research-engineer-3805186317?utm_source=api"
     }
   ]
 }
