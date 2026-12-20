@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-20T16:59:40.197Z",
+  "fetchedAt": "2026-12-20T21:15:13.845Z",
   "sources": [
     "Himalayas",
     "Jobicy",
@@ -8,6 +8,27 @@
   ],
   "failedSources": [],
   "jobs": [
+    {
+      "id": "himalayas:https://himalayas.app/companies/kognitiv-inc/jobs/workday-support-specialist-workday-functional-analyst-tier-2-and-tier-3-work",
+      "title": "Workday Support Specialist / Workday Functional Analyst (Tier 2 and Tier 3 work ",
+      "company": "Kognitiv Inc.",
+      "location": "India",
+      "category": "Workday-Support-Specialist · Workday-Functional-Analyst · Functional-Support-Analyst · Enterprise-Systems-Analyst",
+      "tags": [
+        "Workday-Support-Specialist",
+        "Workday-Functional-Analyst",
+        "Functional-Support-Analyst",
+        "Enterprise-Systems-Analyst"
+      ],
+      "description": "At Kognitiv Inc. , we’re redefining what it means to be a Workday partner.",
+      "publishedAt": 1797778071000,
+      "expiresAt": 1802962070000,
+      "salary": "",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/kognitiv-inc/jobs/workday-support-specialist-workday-functional-analyst-tier-2-and-tier-3-work?utm_source=api"
+    },
     {
       "id": "himalayas:https://himalayas.app/companies/maker-lab/jobs/insights-analytics-manager",
       "title": "Insights & Analytics Manager.",
@@ -160,29 +181,6 @@
       "source": "Himalayas",
       "sourceHome": "https://himalayas.app/",
       "applyUrl": "https://himalayas.app/companies/eric-robotics/jobs/freelancer-talent-panel?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/wadhwani-ai/jobs/associate-machine-learning-scientist",
-      "title": "Associate Machine Learning Scientist",
-      "company": "Wadhwani AI",
-      "location": "India",
-      "category": "Data Science · Machine-Learning-Scientist · Data-Scientist · AI-Research-Scientist · Speech-Scientist · Applied-AI-Specialist",
-      "tags": [
-        "Data Science",
-        "Machine-Learning-Scientist",
-        "Data-Scientist",
-        "AI-Research-Scientist",
-        "Speech-Scientist",
-        "Applied-AI-Specialist"
-      ],
-      "description": "SUMMARY An Associate Machine Learning (ML) Scientist at Wadhwani AI will build scientifically rigorous and robustly evaluated AI solutions that will be deployed in order to bring AI to the benefit of underserved billions across the developing world.",
-      "publishedAt": 1797731477000,
-      "expiresAt": 1802915477000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/wadhwani-ai/jobs/associate-machine-learning-scientist?utm_source=api"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/sai-group-ltd/jobs/ai-engineer-computer-vision",
@@ -1856,31 +1854,6 @@
       "source": "Himalayas",
       "sourceHome": "https://himalayas.app/",
       "applyUrl": "https://himalayas.app/companies/globalization-partners/jobs/principal-data-scientist?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/mercor/jobs/computational-biologist-fully-remote-up-to-110-hr",
-      "title": "Computational Biologist - Fully Remote | Up to $110/hr",
-      "company": "Mercor",
-      "location": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
-      "category": "Research & Development · Computational-Biologist · Bioinformatics-Scientist · Bioinformatics-Analyst · Bioinformatics-Engineer · Genomics-Analyst · Computational-Biology-Developer · Computational-Biology",
-      "tags": [
-        "Research & Development",
-        "Computational-Biologist",
-        "Bioinformatics-Scientist",
-        "Bioinformatics-Analyst",
-        "Bioinformatics-Engineer",
-        "Genomics-Analyst",
-        "Computational-Biology-Developer",
-        "Computational-Biology"
-      ],
-      "description": "About the job Mercor connects elite creative and technical talent with leading AI research labs.",
-      "publishedAt": 1797183910000,
-      "expiresAt": 1802367910000,
-      "salary": "USD 90–110 hourly",
-      "employmentType": "Contractor",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/mercor/jobs/computational-biologist-fully-remote-up-to-110-hr?utm_source=api"
     }
   ]
 }
