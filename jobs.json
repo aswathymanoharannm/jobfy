@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-20T04:09:34.615Z",
+  "fetchedAt": "2026-12-20T11:48:02.796Z",
   "sources": [
     "Himalayas",
     "Jobicy",
@@ -8,6 +8,28 @@
   ],
   "failedSources": [],
   "jobs": [
+    {
+      "id": "himalayas:https://himalayas.app/companies/cytel/jobs/principal-data-scientist",
+      "title": "Principal Data Scientist",
+      "company": "Cytel",
+      "location": "India",
+      "category": "Data Science · Data-Scientist · Machine-Learning-Engineer · Clinical-Data-Scientist · Data-Scientist-(Director-Level)",
+      "tags": [
+        "Data Science",
+        "Data-Scientist",
+        "Machine-Learning-Engineer",
+        "Clinical-Data-Scientist",
+        "Data-Scientist-(Director-Level)"
+      ],
+      "description": "Who Are You?  An experienced Data scientist, ML engineer or computational scientist specializing in signal processing, ML, and clinical data science to support clinical studies and health research.",
+      "publishedAt": 1797750427000,
+      "expiresAt": 1802934427000,
+      "salary": "",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/cytel/jobs/principal-data-scientist?utm_source=api"
+    },
     {
       "id": "himalayas:https://himalayas.app/companies/path/jobs/data-analytics-ai-intern-monitoring-evaluation",
       "title": "Data Analytics & AI Intern (Monitoring & Evaluation)",
@@ -121,6 +143,50 @@
       "source": "Himalayas",
       "sourceHome": "https://himalayas.app/",
       "applyUrl": "https://himalayas.app/companies/wadhwani-ai/jobs/machine-learning-scientist-asr?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/sai-group-ltd/jobs/ai-engineer-computer-vision",
+      "title": "AI Engineer (Computer Vision)",
+      "company": "SAI Group Ltd",
+      "location": "India",
+      "category": "Data Science · AI-Engineer · Computer-Vision-Engineer · Machine-Learning-Engineer · Deep-Learning-Engineer",
+      "tags": [
+        "Data Science",
+        "AI-Engineer",
+        "Computer-Vision-Engineer",
+        "Machine-Learning-Engineer",
+        "Deep-Learning-Engineer"
+      ],
+      "description": "Position Overview: We are seeking a talented and motivated AI Engineer with a strong focus on Computer Vision to join our team.",
+      "publishedAt": 1797727409000,
+      "expiresAt": 1802911408000,
+      "salary": "",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/sai-group-ltd/jobs/ai-engineer-computer-vision?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/sai-group-ltd/jobs/data-annotator-quality",
+      "title": "Data Annotator & Quality",
+      "company": "SAI Group Ltd",
+      "location": "India",
+      "category": "Data Science · Data-Annotator · Data-Labeler · Data-Quality-Specialist · Machine-Learning-Data-Specialist",
+      "tags": [
+        "Data Science",
+        "Data-Annotator",
+        "Data-Labeler",
+        "Data-Quality-Specialist",
+        "Machine-Learning-Data-Specialist"
+      ],
+      "description": "We are seeking a detail-oriented and reliable Data Annotator to label, classify, and validate data used to train and improve Artificial Intelligence (AI) and Machine Learning (ML) models.",
+      "publishedAt": 1797727297000,
+      "expiresAt": 1802911297000,
+      "salary": "",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/sai-group-ltd/jobs/data-annotator-quality?utm_source=api"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/rezifi/jobs/gen-ai-engineer",
@@ -1744,120 +1810,6 @@
       "source": "Himalayas",
       "sourceHome": "https://himalayas.app/",
       "applyUrl": "https://himalayas.app/companies/mercor/jobs/computational-biologist-fully-remote-up-to-110-hr?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/srijan-technologies/jobs/ai-engineer",
-      "title": "AI Engineer",
-      "company": "Srijan Technologies",
-      "location": "India",
-      "category": "Data Science · AI-Engineer · Agentic-AI-Engineer · Generative-AI-Engineer · Machine-Learning-Engineer",
-      "tags": [
-        "Data Science",
-        "AI-Engineer",
-        "Agentic-AI-Engineer",
-        "Generative-AI-Engineer",
-        "Machine-Learning-Engineer"
-      ],
-      "description": "About US:- We turn customer challenges into growth opportunities.",
-      "publishedAt": 1797162254000,
-      "expiresAt": 1802346253000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/srijan-technologies/jobs/ai-engineer?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/syscort-mena-fzco/jobs/consultant-finance-ai-automation-analytics",
-      "title": "Consultant - Finance AI, Automation & Analytics",
-      "company": "SYSCORT MENA FZCO",
-      "location": "Bahrain, India, United Arab Emirates",
-      "category": "Data Science · Finance-Transformation-Consultant · Business-Intelligence-Consultant · Data-Analytics-Consultant · Automation-Consultant · AI-Consultant",
-      "tags": [
-        "Data Science",
-        "Finance-Transformation-Consultant",
-        "Business-Intelligence-Consultant",
-        "Data-Analytics-Consultant",
-        "Automation-Consultant",
-        "AI-Consultant"
-      ],
-      "description": "About Syscort Syscort is a consulting firm specialising in financial transformation, AI and automation, data and analytics, and technology consulting, helping finance teams across the GCC and India work faster and smarter.",
-      "publishedAt": 1797161981000,
-      "expiresAt": 1802345980000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/syscort-mena-fzco/jobs/consultant-finance-ai-automation-analytics?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/revvity/jobs/vmware-system-engineer",
-      "title": "VMware System Engineer",
-      "company": "Revvity",
-      "location": "India",
-      "category": "Operations · Systems-Engineer · VMware-Administrator · Infrastructure-Analyst · Systems-Administrator · Cloud-Infrastructure-Engineer",
-      "tags": [
-        "Operations",
-        "Systems-Engineer",
-        "VMware-Administrator",
-        "Infrastructure-Analyst",
-        "Systems-Administrator",
-        "Cloud-Infrastructure-Engineer"
-      ],
-      "description": "Job Title VMware System Engineer Location(s) India - Remote About Us Revvity is a developer and provider of end-to-end solutions designed to help scientists, researchers, and clinicians solve the world’s greatest health challenges.",
-      "publishedAt": 1797150737000,
-      "expiresAt": 1802334737000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/revvity/jobs/vmware-system-engineer?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/evs-inc/jobs/ai-solutions-engineer",
-      "title": "AI Solutions Engineer",
-      "company": "EVS, Inc.",
-      "location": "India",
-      "category": "Data Science · Developer · AI-Solutions-Engineer · Machine-Learning-Engineer · AI-Engineer · LLM-Engineer · Software-Engineer",
-      "tags": [
-        "Data Science",
-        "Developer",
-        "AI-Solutions-Engineer",
-        "Machine-Learning-Engineer",
-        "AI-Engineer",
-        "LLM-Engineer",
-        "Software-Engineer"
-      ],
-      "description": "COMPANY Ready to join EVS?  We're not just engineers and surveyors; we're the dream team of innovation!",
-      "publishedAt": 1797149482000,
-      "expiresAt": 1802333482000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/evs-inc/jobs/ai-solutions-engineer?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/endava/jobs/sap-process-analyst-make-pom",
-      "title": "SAP Process Analyst -MAKE/POM",
-      "company": "Endava",
-      "location": "India",
-      "category": "Sap-Functional-Consultant · Sap-Business-Analyst · ERP-Business-Process-Analyst · Manufacturing-Systems-Analyst · SAP-S-4HANA-Consultant",
-      "tags": [
-        "Sap-Functional-Consultant",
-        "Sap-Business-Analyst",
-        "ERP-Business-Process-Analyst",
-        "Manufacturing-Systems-Analyst",
-        "SAP-S-4HANA-Consultant"
-      ],
-      "description": "Role Purpose The Process Analyst – MAKE / POM supports the deployment of Manufacturing Execution–related capabilities within the Transcend SAP S/4HANA program.",
-      "publishedAt": 1797149412000,
-      "expiresAt": 1802333411000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/endava/jobs/sap-process-analyst-make-pom?utm_source=api"
     }
   ]
 }
