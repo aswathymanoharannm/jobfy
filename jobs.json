@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-20T11:48:02.796Z",
+  "fetchedAt": "2026-12-20T16:59:40.197Z",
   "sources": [
     "Himalayas",
     "Jobicy",
@@ -8,6 +8,71 @@
   ],
   "failedSources": [],
   "jobs": [
+    {
+      "id": "himalayas:https://himalayas.app/companies/maker-lab/jobs/insights-analytics-manager",
+      "title": "Insights & Analytics Manager.",
+      "company": "Maker Lab",
+      "location": "India",
+      "category": "Data Science · Analytics-Manager · Social-Media-Analytics-Manager · Marketing-Insights-Manager",
+      "tags": [
+        "Data Science",
+        "Analytics-Manager",
+        "Social-Media-Analytics-Manager",
+        "Marketing-Insights-Manager"
+      ],
+      "description": "Grounded in a talent-centric mindset, Maker Lab is a marketing agency designed to build decentralised technology-led agency teams, rooted in collaboration with clients from the ground up.",
+      "publishedAt": 1797774158000,
+      "expiresAt": 1802958158000,
+      "salary": "",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/maker-lab/jobs/insights-analytics-manager?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/teladoc-health/jobs/senior-ai-financial-management-optimization-analyst",
+      "title": "Senior AI Financial Management & Optimization Analyst",
+      "company": "Teladoc Health",
+      "location": "India",
+      "category": "Data Science · Business-Intelligence-Analyst · Financial-Operations-Analyst · Business-Operations-Analyst · Reporting-Analyst",
+      "tags": [
+        "Data Science",
+        "Business-Intelligence-Analyst",
+        "Financial-Operations-Analyst",
+        "Business-Operations-Analyst",
+        "Reporting-Analyst"
+      ],
+      "description": "Join the team leading the next evolution of virtual care.",
+      "publishedAt": 1797764343000,
+      "expiresAt": 1802948343000,
+      "salary": "",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/teladoc-health/jobs/senior-ai-financial-management-optimization-analyst?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/tether-operations-limited/jobs/ai-researcher-100-remote-worldwide",
+      "title": "AI Researcher (100% remote - Worldwide)",
+      "company": "Tether Operations Limited",
+      "location": "Albania, Andorra, Armenia, Australia, Bangladesh, Belgium, Brazil, Bulgaria, Cyprus, Czechia, Denmark, Egypt, Estonia, Finland, Georgia, Greece, Hungary, India, Indonesia, Italy, Japan, Luxembourg, Malaysia, Montenegro, Netherlands, New Zealand, Norway, Pakistan, Philippines, Poland, Portugal, Romania, Saudi Arabia, Spain, Sri Lanka, Sweden, Switzerland, Turkey, United Arab Emirates, United Kingdom",
+      "category": "Data Science · AI-Researcher · Machine-Learning-Engineer · Deep-Learning-Researcher · Research-Scientist",
+      "tags": [
+        "Data Science",
+        "AI-Researcher",
+        "Machine-Learning-Engineer",
+        "Deep-Learning-Researcher",
+        "Research-Scientist"
+      ],
+      "description": "Join Tether and Shape the Future of Digital Finance At Tether, we’re not just building products, we’re pioneering a global financial revolution.",
+      "publishedAt": 1797758107000,
+      "expiresAt": 1802942106000,
+      "salary": "",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/tether-operations-limited/jobs/ai-researcher-100-remote-worldwide?utm_source=api"
+    },
     {
       "id": "himalayas:https://himalayas.app/companies/cytel/jobs/principal-data-scientist",
       "title": "Principal Data Scientist",
@@ -118,31 +183,6 @@
       "source": "Himalayas",
       "sourceHome": "https://himalayas.app/",
       "applyUrl": "https://himalayas.app/companies/wadhwani-ai/jobs/associate-machine-learning-scientist?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/wadhwani-ai/jobs/machine-learning-scientist-asr",
-      "title": "Machine Learning Scientist (ASR)",
-      "company": "Wadhwani AI",
-      "location": "India",
-      "category": "Data Science · Machine-Learning-Scientist · Research-Scientist · Applied-AI-Researcher · Speech-Scientist · Data-Scientist · Machine-Learning-Research-Scientist · Applied-Machine-Learning-Scientist",
-      "tags": [
-        "Data Science",
-        "Machine-Learning-Scientist",
-        "Research-Scientist",
-        "Applied-AI-Researcher",
-        "Speech-Scientist",
-        "Data-Scientist",
-        "Machine-Learning-Research-Scientist",
-        "Applied-Machine-Learning-Scientist"
-      ],
-      "description": "SUMMARY We are looking for a Machine Learning Scientist who is passionate about applying AI and ML to solve high-impact societal challenges.",
-      "publishedAt": 1797730059000,
-      "expiresAt": 1802914059000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/wadhwani-ai/jobs/machine-learning-scientist-asr?utm_source=api"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/sai-group-ltd/jobs/ai-engineer-computer-vision",
@@ -1575,6 +1615,37 @@
       "source": "Himalayas",
       "sourceHome": "https://himalayas.app/",
       "applyUrl": "https://himalayas.app/companies/nextgen-invent-corporation/jobs/computer-vision-data-scientist?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/creative-chaos/jobs/principal-ai-engineer",
+      "title": "Principal AI Engineer",
+      "company": "Creative Chaos",
+      "location": "India",
+      "category": "Data Science · Developer · AI-Architect · AI-ML-Engineer · AI-Systems-Engineer · Machine-Learning-Engineer · AI-Product-Engineer · AI-Engineering · Machine-Learning-Engineering · AI · Software-Engineer · Python-Development · AI-Engineer · AI-Scientist",
+      "tags": [
+        "Data Science",
+        "Developer",
+        "AI-Architect",
+        "AI-ML-Engineer",
+        "AI-Systems-Engineer",
+        "Machine-Learning-Engineer",
+        "AI-Product-Engineer",
+        "AI-Engineering",
+        "Machine-Learning-Engineering",
+        "AI",
+        "Software-Engineer",
+        "Python-Development",
+        "AI-Engineer",
+        "AI-Scientist"
+      ],
+      "description": "Job Brief: Creative Chaos is looking for an experienced AI Engineer to join our innovative team.",
+      "publishedAt": 1797352793000,
+      "expiresAt": 1802536793000,
+      "salary": "",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/creative-chaos/jobs/principal-ai-engineer?utm_source=api"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/indigo-vc/jobs/acquisition-executive-roblox-games",
