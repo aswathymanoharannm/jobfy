@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-21T04:40:59.456Z",
+  "fetchedAt": "2026-12-21T14:35:08.316Z",
   "sources": [
     "Himalayas",
     "Jobicy",
@@ -8,6 +8,144 @@
   ],
   "failedSources": [],
   "jobs": [
+    {
+      "id": "himalayas:https://himalayas.app/companies/hypeon-ai/jobs/ai-engineer-intern-india",
+      "title": "AI Engineer Intern (India)",
+      "company": "HypeOn AI",
+      "location": "India",
+      "category": "Data Science · AI-Engineering · Machine-Learning-Engineer · Artificial-Intelligence-Intern · AI-Development · AI-and-Prompt-Engineering-Intern · AI-Infrastructure · AI-Data-Science · AI-Engineer · Applied-AI-Engineer",
+      "tags": [
+        "Data Science",
+        "AI-Engineering",
+        "Machine-Learning-Engineer",
+        "Artificial-Intelligence-Intern",
+        "AI-Development",
+        "AI-and-Prompt-Engineering-Intern",
+        "AI-Infrastructure",
+        "AI-Data-Science",
+        "AI-Engineer",
+        "Applied-AI-Engineer"
+      ],
+      "description": "HypeOn AI is AI marketing intelligence for D2C brands.",
+      "publishedAt": 1797840333000,
+      "expiresAt": 1800376213000,
+      "salary": "INR 15,000–25,000 monthly",
+      "employmentType": "Intern",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/hypeon-ai/jobs/ai-engineer-intern-india?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/lingaro/jobs/senior-business-analyst",
+      "title": "Senior Business Analyst",
+      "company": "Lingaro",
+      "location": "India",
+      "category": "Data Science · Business-Analyst · Data-Science-Business-Analyst · AI-Business-Analyst",
+      "tags": [
+        "Data Science",
+        "Business-Analyst",
+        "Data-Science-Business-Analyst",
+        "AI-Business-Analyst"
+      ],
+      "description": "Senior Business Analyst Location: India, Remote Growth through diversity, equity, and inclusion.",
+      "publishedAt": 1797832044000,
+      "expiresAt": 1803016043000,
+      "salary": "",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/lingaro/jobs/senior-business-analyst?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/wadhwani-ai/jobs/associate-machine-learning-scientist",
+      "title": "Associate Machine Learning Scientist",
+      "company": "Wadhwani AI",
+      "location": "India",
+      "category": "Data Science · Machine-Learning-Scientist · Data-Scientist · AI-Research-Scientist · Speech-Scientist · Applied-AI-Specialist",
+      "tags": [
+        "Data Science",
+        "Machine-Learning-Scientist",
+        "Data-Scientist",
+        "AI-Research-Scientist",
+        "Speech-Scientist",
+        "Applied-AI-Specialist"
+      ],
+      "description": "SUMMARY An Associate Machine Learning (ML) Scientist at Wadhwani AI will build scientifically rigorous and robustly evaluated AI solutions that will be deployed in order to bring AI to the benefit of underserved billions across the developing world.",
+      "publishedAt": 1797831428000,
+      "expiresAt": 1803015428000,
+      "salary": "",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/wadhwani-ai/jobs/associate-machine-learning-scientist?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/wadhwani-ai/jobs/machine-learning-scientist-asr",
+      "title": "Machine Learning Scientist (ASR)",
+      "company": "Wadhwani AI",
+      "location": "India",
+      "category": "Data Science · Machine-Learning-Scientist · Research-Scientist · Applied-AI-Researcher · Speech-Scientist · Data-Scientist · Machine-Learning-Research-Scientist · Applied-Machine-Learning-Scientist",
+      "tags": [
+        "Data Science",
+        "Machine-Learning-Scientist",
+        "Research-Scientist",
+        "Applied-AI-Researcher",
+        "Speech-Scientist",
+        "Data-Scientist",
+        "Machine-Learning-Research-Scientist",
+        "Applied-Machine-Learning-Scientist"
+      ],
+      "description": "SUMMARY We are looking for a Machine Learning Scientist who is passionate about applying AI and ML to solve high-impact societal challenges.",
+      "publishedAt": 1797831428000,
+      "expiresAt": 1803015428000,
+      "salary": "",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/wadhwani-ai/jobs/machine-learning-scientist-asr?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/miratech/jobs/senior-data-engineer",
+      "title": "Senior Data Engineer",
+      "company": "Miratech",
+      "location": "India",
+      "category": "Data Science · Data-Engineer · Data-Platform-Engineer · Analytics-Engineer",
+      "tags": [
+        "Data Science",
+        "Data-Engineer",
+        "Data-Platform-Engineer",
+        "Analytics-Engineer"
+      ],
+      "description": "We are seeking a highly skilled and hands-on Senior Data Engineer with strong software engineering fundamentals and experience designing, developing, and maintaining complex data pipelines.",
+      "publishedAt": 1797804005000,
+      "expiresAt": 1802988005000,
+      "salary": "",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/miratech/jobs/senior-data-engineer?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/kognitiv-inc/jobs/workday-support-specialist-workday-functional-analyst-tier-2-and-tier-3-work",
+      "title": "Workday Support Specialist / Workday Functional Analyst (Tier 2 and Tier 3 work ",
+      "company": "Kognitiv Inc.",
+      "location": "India",
+      "category": "Workday-Support-Specialist · Workday-Functional-Analyst · Functional-Support-Analyst · Enterprise-Systems-Analyst",
+      "tags": [
+        "Workday-Support-Specialist",
+        "Workday-Functional-Analyst",
+        "Functional-Support-Analyst",
+        "Enterprise-Systems-Analyst"
+      ],
+      "description": "At Kognitiv Inc. , we’re redefining what it means to be a Workday partner.",
+      "publishedAt": 1797778071000,
+      "expiresAt": 1802962070000,
+      "salary": "",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/kognitiv-inc/jobs/workday-support-specialist-workday-functional-analyst-tier-2-and-tier-3-work?utm_source=api"
+    },
     {
       "id": "himalayas:https://himalayas.app/companies/maker-lab/jobs/insights-analytics-manager",
       "title": "Insights & Analytics Manager.",
@@ -160,29 +298,6 @@
       "source": "Himalayas",
       "sourceHome": "https://himalayas.app/",
       "applyUrl": "https://himalayas.app/companies/eric-robotics/jobs/freelancer-talent-panel?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/wadhwani-ai/jobs/associate-machine-learning-scientist",
-      "title": "Associate Machine Learning Scientist",
-      "company": "Wadhwani AI",
-      "location": "India",
-      "category": "Data Science · Machine-Learning-Scientist · Data-Scientist · AI-Research-Scientist · Speech-Scientist · Applied-AI-Specialist",
-      "tags": [
-        "Data Science",
-        "Machine-Learning-Scientist",
-        "Data-Scientist",
-        "AI-Research-Scientist",
-        "Speech-Scientist",
-        "Applied-AI-Specialist"
-      ],
-      "description": "SUMMARY An Associate Machine Learning (ML) Scientist at Wadhwani AI will build scientifically rigorous and robustly evaluated AI solutions that will be deployed in order to bring AI to the benefit of underserved billions across the developing world.",
-      "publishedAt": 1797731477000,
-      "expiresAt": 1802915477000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/wadhwani-ai/jobs/associate-machine-learning-scientist?utm_source=api"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/sai-group-ltd/jobs/ai-engineer-computer-vision",
@@ -674,27 +789,6 @@
       "applyUrl": "https://himalayas.app/companies/forbes/jobs/data-engineer_level-3?utm_source=api"
     },
     {
-      "id": "himalayas:https://himalayas.app/companies/forbes/jobs/data-engineering-manager-3313947501",
-      "title": "Data Engineering Manager",
-      "company": "Forbes",
-      "location": "India",
-      "category": "Data-Engineering-Manager · Data-Engineering-Lead · Data-Platform-Manager · Senior-Analytics-Engineering-Manager",
-      "tags": [
-        "Data-Engineering-Manager",
-        "Data-Engineering-Lead",
-        "Data-Platform-Manager",
-        "Senior-Analytics-Engineering-Manager"
-      ],
-      "description": "Forbes Advisor is an initiative for consumers under the Forbes Marketplace umbrella that provides journalist- and expert-written insights, news and reviews on all things personal finance, health, business, and everyday life decisions.",
-      "publishedAt": 1797598198000,
-      "expiresAt": 1802782197000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/forbes/jobs/data-engineering-manager-3313947501?utm_source=api"
-    },
-    {
       "id": "himalayas:https://himalayas.app/companies/forbes/jobs/data-engineer_level-2",
       "title": "Data Engineer_LEVEL 2",
       "company": "Forbes",
@@ -1007,35 +1101,6 @@
       "applyUrl": "https://himalayas.app/companies/centurylink/jobs/sr-software-dev-consultant-i-india-home-in-560094?utm_source=api"
     },
     {
-      "id": "himalayas:https://himalayas.app/companies/micro1/jobs/gis-geospatial-specialist",
-      "title": "GIS & Geospatial Specialist",
-      "company": "micro1",
-      "location": "Worldwide",
-      "category": "Hardware Engineer · GIS-Specialist · Geographic-Information-Systems-(GIS)-Specialist · GIS-Mapping-Specialist · Geographic-Information-Systems-Specialist · GIS-Technical-Specialist · Geoinformatics-Specialist · GIS-Systems-Specialist · ArcGIS-Specialist · Geographic-Data-Specialist · CAD-GIS-Specialist · GIS-Analyst",
-      "tags": [
-        "Hardware Engineer",
-        "GIS-Specialist",
-        "Geographic-Information-Systems-(GIS)-Specialist",
-        "GIS-Mapping-Specialist",
-        "Geographic-Information-Systems-Specialist",
-        "GIS-Technical-Specialist",
-        "Geoinformatics-Specialist",
-        "GIS-Systems-Specialist",
-        "ArcGIS-Specialist",
-        "Geographic-Data-Specialist",
-        "CAD-GIS-Specialist",
-        "GIS-Analyst"
-      ],
-      "description": "Role Title: GIS & Geospatial Specialist Role Type: Contractor Location: Remote micro1 is engaging GIS & Geospatial Specialists to contribute to a dynamic customer project focused on geospatial data, mapping, and spatial analysis.",
-      "publishedAt": 1797488440000,
-      "expiresAt": 1802672440000,
-      "salary": "USD 50–123 hourly",
-      "employmentType": "Contractor",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/micro1/jobs/gis-geospatial-specialist?utm_source=api"
-    },
-    {
       "id": "himalayas:https://himalayas.app/companies/scopic/jobs/remote-machine-learning-engineer",
       "title": "Remote Machine Learning Engineer",
       "company": "Scopic",
@@ -1081,27 +1146,6 @@
       "source": "Himalayas",
       "sourceHome": "https://himalayas.app/",
       "applyUrl": "https://himalayas.app/companies/ensemble-health-partners/jobs/lead-scientist-artificial-intelligence-research?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/fusion-consulting/jobs/sac-ux-developer-datasphere-developer-3637798941",
-      "title": "SAC UX Developer / Datasphere Developer",
-      "company": "Fusion Consulting",
-      "location": "India",
-      "category": "SAP-Analytics-Cloud-Developer · SAP-DataSphere-Developer · SAP-Analytics-Developer · Analytics-Developer",
-      "tags": [
-        "SAP-Analytics-Cloud-Developer",
-        "SAP-DataSphere-Developer",
-        "SAP-Analytics-Developer",
-        "Analytics-Developer"
-      ],
-      "description": "We are looking for an experienced SAP Analytics Cloud (SAC) UX Developer / SAP Datasphere Developer to design, develop, and optimize user-friendly analytics and planning solutions within a complex SAP environment.",
-      "publishedAt": 1797482062000,
-      "expiresAt": 1802666061000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/fusion-consulting/jobs/sac-ux-developer-datasphere-developer-3637798941?utm_source=api"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/clera/jobs/senior-member-of-technical-staff-inference",
