@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-22T00:11:48.309Z",
+  "fetchedAt": "2026-12-22T13:41:24.816Z",
   "sources": [
     "Himalayas",
     "Jobicy",
@@ -8,6 +8,75 @@
   ],
   "failedSources": [],
   "jobs": [
+    {
+      "id": "himalayas:https://himalayas.app/companies/gitlab-com/jobs/senior-software-engineer-ai-engineering-agent-foundations",
+      "title": "Senior Software Engineer - AI Engineering: Agent Foundations",
+      "company": "GitLab",
+      "location": "India",
+      "category": "Data Science · Developer · AI-Engineer · Software-Engineer · Machine-Learning-Engineer · Backend-Engineer",
+      "tags": [
+        "Data Science",
+        "Developer",
+        "AI-Engineer",
+        "Software-Engineer",
+        "Machine-Learning-Engineer",
+        "Backend-Engineer"
+      ],
+      "description": "GitLab is the intelligent orchestration platform for DevSecOps.",
+      "publishedAt": 1797939068000,
+      "expiresAt": 1803123068000,
+      "salary": "",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/gitlab-com/jobs/senior-software-engineer-ai-engineering-agent-foundations?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/sutherland/jobs/ai-developer",
+      "title": "AI Developer",
+      "company": "Sutherland",
+      "location": "India",
+      "category": "Data Science · AI-Developer · Machine-Learning-Engineer · Artificial-Intelligence-Engineer · LLM-Engineer · Generative-AI-Engineer",
+      "tags": [
+        "Data Science",
+        "AI-Developer",
+        "Machine-Learning-Engineer",
+        "Artificial-Intelligence-Engineer",
+        "LLM-Engineer",
+        "Generative-AI-Engineer"
+      ],
+      "description": "We are seeking an Agentic AI Developer to build intelligent, autonomous AI systems that can reason, retrieve knowledge, and act across multiple tools and data sources.",
+      "publishedAt": 1797927961000,
+      "expiresAt": 1803111960000,
+      "salary": "",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/sutherland/jobs/ai-developer?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/gitlab-com/jobs/staff-software-engineer-ai-engineering-agent-foundations",
+      "title": "Staff Software Engineer, AI Engineering: Agent Foundations",
+      "company": "GitLab",
+      "location": "India",
+      "category": "Developer · Data Science · Software-Engineer · AI-Engineer · Machine-Learning-Engineer · Platform-Engineer",
+      "tags": [
+        "Developer",
+        "Data Science",
+        "Software-Engineer",
+        "AI-Engineer",
+        "Machine-Learning-Engineer",
+        "Platform-Engineer"
+      ],
+      "description": "GitLab is the intelligent orchestration platform for DevSecOps.",
+      "publishedAt": 1797913969000,
+      "expiresAt": 1803097969000,
+      "salary": "",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/gitlab-com/jobs/staff-software-engineer-ai-engineering-agent-foundations?utm_source=api"
+    },
     {
       "id": "himalayas:https://himalayas.app/companies/miratech/jobs/google-dialogflow-engineer",
       "title": "Google Dialogflow Engineer",
@@ -1720,76 +1789,6 @@
       "source": "Himalayas",
       "sourceHome": "https://himalayas.app/",
       "applyUrl": "https://himalayas.app/companies/indigo-vc/jobs/acquisition-executive-roblox-games?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/first-advantage/jobs/sales-operations-analyst",
-      "title": "Sales Operations Analyst",
-      "company": "First Advantage",
-      "location": "India",
-      "category": "Sales · Sales-Operations-Analyst · Revenue-Operations-Analyst · Sales-Analytics · Revenue-Performance-Analyst · Business-Operations-Analyst",
-      "tags": [
-        "Sales",
-        "Sales-Operations-Analyst",
-        "Revenue-Operations-Analyst",
-        "Sales-Analytics",
-        "Revenue-Performance-Analyst",
-        "Business-Operations-Analyst"
-      ],
-      "description": "Job Description At First Advantage (Nasdaq: FA), people are at the heart of everything we do.",
-      "publishedAt": 1797341241000,
-      "expiresAt": 1802525241000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/first-advantage/jobs/sales-operations-analyst?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/hcltech/jobs/sme-citrix-virtual-desktops-essentials-in",
-      "title": "SME - Citrix Virtual Desktops Essentials (IN)",
-      "company": "HCLTech",
-      "location": "India",
-      "category": "Customer Service · Technical-Support-Specialist · Desktop-Support-Engineer · Citrix-Administrator · IT-Support-Engineer · Service-Desk-Analyst",
-      "tags": [
-        "Customer Service",
-        "Technical-Support-Specialist",
-        "Desktop-Support-Engineer",
-        "Citrix-Administrator",
-        "IT-Support-Engineer",
-        "Service-Desk-Analyst"
-      ],
-      "description": "Job Summary The Subject Matter Expert (Support & Ops) plays a critical role in ensuring the timely resolution of escalated incidents while maintaining high standards of quality and customer satisfaction.",
-      "publishedAt": 1797324186000,
-      "expiresAt": 1802508185000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/hcltech/jobs/sme-citrix-virtual-desktops-essentials-in?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/outsourced-pro-global/jobs/full-stack-ai-engineer-react-nestjs-india",
-      "title": "Full-Stack AI Engineer (React + NestJS) - INDIA",
-      "company": "Outsourced Pro Global",
-      "location": "India",
-      "category": "Developer · Data Science · Full-Stack-Engineer · AI-Engineer · Software-Engineer · Web-Developer · Backend-Engineer",
-      "tags": [
-        "Developer",
-        "Data Science",
-        "Full-Stack-Engineer",
-        "AI-Engineer",
-        "Software-Engineer",
-        "Web-Developer",
-        "Backend-Engineer"
-      ],
-      "description": "Benefits: • Service Fee: 150,000 INR per month - 200,000 INR per month (depending on experience) • Location: Remote – India • Job Type: Full Time | Day Shift (Sydney, Australia Time Zone) • 28 days of paid time off per year • Clear path for career growth and development Essential Requirements: • 3–5 years of full-stack development experience building web applications with TypeScript, React or Next.",
-      "publishedAt": 1797305466000,
-      "expiresAt": 1802489465000,
-      "salary": "INR 1,50,000–2,00,000 monthly",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/outsourced-pro-global/jobs/full-stack-ai-engineer-react-nestjs-india?utm_source=api"
     }
   ]
 }
