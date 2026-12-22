@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-21T14:35:08.316Z",
+  "fetchedAt": "2026-12-22T00:11:48.309Z",
   "sources": [
     "Himalayas",
     "Jobicy",
@@ -8,6 +8,30 @@
   ],
   "failedSources": [],
   "jobs": [
+    {
+      "id": "himalayas:https://himalayas.app/companies/miratech/jobs/google-dialogflow-engineer",
+      "title": "Google Dialogflow Engineer",
+      "company": "Miratech",
+      "location": "India",
+      "category": "Data Science · Developer · Dialogflow-Engineer · Chatbot-Engineer · AI-Engineer · Backend-Engineer · Conversational-AI-Engineer",
+      "tags": [
+        "Data Science",
+        "Developer",
+        "Dialogflow-Engineer",
+        "Chatbot-Engineer",
+        "AI-Engineer",
+        "Backend-Engineer",
+        "Conversational-AI-Engineer"
+      ],
+      "description": "Miratech is looking for a Google Dialogflow Conversational AI Engineer to join our Bot Development team and contribute to building scalable, intelligent chatbot and voice bot solutions.",
+      "publishedAt": 1797864250000,
+      "expiresAt": 1803048250000,
+      "salary": "",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/miratech/jobs/google-dialogflow-engineer?utm_source=api"
+    },
     {
       "id": "himalayas:https://himalayas.app/companies/hypeon-ai/jobs/ai-engineer-intern-india",
       "title": "AI Engineer Intern (India)",
@@ -765,28 +789,6 @@
       "source": "Himalayas",
       "sourceHome": "https://himalayas.app/",
       "applyUrl": "https://himalayas.app/companies/200510503z-thermo-fisher-scientific-pte-ltd/jobs/sr-programmer-analyst?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/forbes/jobs/data-engineer_level-3",
-      "title": "Data Engineer_LEVEL 3",
-      "company": "Forbes",
-      "location": "India",
-      "category": "Data Science · Data-Engineer · Cloud-Data-Engineer · Analytics-Engineer · Data-Pipeline-Engineer",
-      "tags": [
-        "Data Science",
-        "Data-Engineer",
-        "Cloud-Data-Engineer",
-        "Analytics-Engineer",
-        "Data-Pipeline-Engineer"
-      ],
-      "description": "Forbes Advisor is an initiative under the Forbes Marketplace umbrella that provides journalist- and expert-written insights, news and reviews on personal finance, health, business and everyday life decisions, helping consumers make confident, informed choices.",
-      "publishedAt": 1797598294000,
-      "expiresAt": 1802782294000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/forbes/jobs/data-engineer_level-3?utm_source=api"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/forbes/jobs/data-engineer_level-2",
@@ -1788,118 +1790,6 @@
       "source": "Himalayas",
       "sourceHome": "https://himalayas.app/",
       "applyUrl": "https://himalayas.app/companies/outsourced-pro-global/jobs/full-stack-ai-engineer-react-nestjs-india?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/synthlane-technologies-private-limited/jobs/ai-engineer",
-      "title": "AI Engineer",
-      "company": "Synthlane Technologies Private Limited",
-      "location": "India",
-      "category": "Data Science · AI-Engineer · LLM-Engineer · AI-Platform-Engineer · AI-Agent-Systems-Engineer · Machine-Learning-Engineer",
-      "tags": [
-        "Data Science",
-        "AI-Engineer",
-        "LLM-Engineer",
-        "AI-Platform-Engineer",
-        "AI-Agent-Systems-Engineer",
-        "Machine-Learning-Engineer"
-      ],
-      "description": "Gurugram or Remote · Contract-to-hire · 3–5 years AI Engineer Agent Execution Platform · Digital Manufacturing Agents We are hiring an AI Engineer to build production agents that plan, act inside real systems and check their own results, for a global pharmaceutical manufacturing client.",
-      "publishedAt": 1797279679000,
-      "expiresAt": 1802463679000,
-      "salary": "",
-      "employmentType": "Temporary",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/synthlane-technologies-private-limited/jobs/ai-engineer?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/porch-group/jobs/compensation-analyst-5652402822",
-      "title": "Compensation Analyst",
-      "company": "Porch Group",
-      "location": "India",
-      "category": "Compensation-Analyst · Total-Rewards-Analyst · Compensation-Specialist · HR-Compensation-Analyst",
-      "tags": [
-        "Compensation-Analyst",
-        "Total-Rewards-Analyst",
-        "Compensation-Specialist",
-        "HR-Compensation-Analyst"
-      ],
-      "description": "Porch Group is a leading vertical software and insurance platform and is positioned to be the best partner to help homebuyers move, maintain, and fully protect their homes.",
-      "publishedAt": 1797279094000,
-      "expiresAt": 1802463093000,
-      "salary": "INR 10,68,800–14,96,300 annual",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/porch-group/jobs/compensation-analyst-5652402822?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/productive-playhouse/jobs/gujarati-language-project-contributor",
-      "title": "Gujarati Language Project Contributor",
-      "company": "Productive Playhouse",
-      "location": "India",
-      "category": "Content Creator · Language-Project-Contributor · Gujarati-Translator · Transcriptionist · Language-Data-Annotator · Linguistic-QA-Analyst",
-      "tags": [
-        "Content Creator",
-        "Language-Project-Contributor",
-        "Gujarati-Translator",
-        "Transcriptionist",
-        "Language-Data-Annotator",
-        "Linguistic-QA-Analyst"
-      ],
-      "description": "🗣️ Get Paid to Put Your Gujarati Skills to Work You have a sharp eye for clean grammar and punctuation, plus the cultural instinct to know when phrasing sounds genuinely natural—and when it doesn’t.",
-      "publishedAt": 1797268138000,
-      "expiresAt": 1802452138000,
-      "salary": "",
-      "employmentType": "Contractor",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/productive-playhouse/jobs/gujarati-language-project-contributor?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/atlassian/jobs/principal-analyst-sales-operations-apac",
-      "title": "Principal Analyst, Sales Operations - APAC",
-      "company": "Atlassian",
-      "location": "India",
-      "category": "Sales · Sales-Operations-Analyst · Revenue-Operations-Analyst · Sales-Operations-Manager",
-      "tags": [
-        "Sales",
-        "Sales-Operations-Analyst",
-        "Revenue-Operations-Analyst",
-        "Sales-Operations-Manager"
-      ],
-      "description": "Overview Working at Atlassian Atlassians can choose where they work – whether in an office, from home, or a combination of the two.",
-      "publishedAt": 1797266955000,
-      "expiresAt": 1802450955000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/atlassian/jobs/principal-analyst-sales-operations-apac?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/globalization-partners/jobs/principal-data-scientist",
-      "title": "Principal Data Scientist",
-      "company": "Globalization Partners",
-      "location": "India",
-      "category": "Data Science · Data-Science · Product-Analytics · Applied-Data-Science · Machine-Learning-Engineering · AI-ML · Data-Scientist",
-      "tags": [
-        "Data Science",
-        "Data-Science",
-        "Product-Analytics",
-        "Applied-Data-Science",
-        "Machine-Learning-Engineering",
-        "AI-ML",
-        "Data-Scientist"
-      ],
-      "description": "About Us Our leading SaaS-based Global Employment Platform™ enables clients to expand into over 180 countries quickly and efficiently, without the complexities of establishing local entities.",
-      "publishedAt": 1797266646000,
-      "expiresAt": 1802450646000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/globalization-partners/jobs/principal-data-scientist?utm_source=api"
     }
   ]
 }
