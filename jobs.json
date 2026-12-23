@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-23T05:18:06.174Z",
+  "fetchedAt": "2026-12-23T13:20:03.196Z",
   "sources": [
     "Himalayas",
     "Jobicy",
@@ -8,6 +8,75 @@
   ],
   "failedSources": [],
   "jobs": [
+    {
+      "id": "himalayas:https://himalayas.app/companies/highlevel/jobs/revenue-operations-analyst-ii",
+      "title": "Revenue Operations Analyst II",
+      "company": "HighLevel",
+      "location": "India",
+      "category": "Sales · Data Science · Revenue-Operations-Analyst · Sales-Operations-Analyst · Marketing-Operations-Analyst · Business-Intelligence-Analyst · Data-Analyst",
+      "tags": [
+        "Sales",
+        "Data Science",
+        "Revenue-Operations-Analyst",
+        "Sales-Operations-Analyst",
+        "Marketing-Operations-Analyst",
+        "Business-Intelligence-Analyst",
+        "Data-Analyst"
+      ],
+      "description": "About HighLevel HighLevel is the AI-powered business operating system that has served about 1 million businesses worldwide.",
+      "publishedAt": 1798025246000,
+      "expiresAt": 1803209245000,
+      "salary": "",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/highlevel/jobs/revenue-operations-analyst-ii?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/gp-strategies-corporation/jobs/it-security-engineer",
+      "title": "IT Security Engineer",
+      "company": "GP Strategies Corporation",
+      "location": "India",
+      "category": "Developer · IT-Security-Engineer · Cybersecurity-Engineer · Security-Operations-Engineer · GRC-Analyst",
+      "tags": [
+        "Developer",
+        "IT-Security-Engineer",
+        "Cybersecurity-Engineer",
+        "Security-Operations-Engineer",
+        "GRC-Analyst"
+      ],
+      "description": "Job Title: IT Security Engineer Work Type: Fully Remote Role Purpose Provide hands-on technical security and practical Governance, Risk and Compliance support across security operations, data governance and assurance.",
+      "publishedAt": 1798011607000,
+      "expiresAt": 1803195607000,
+      "salary": "",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/gp-strategies-corporation/jobs/it-security-engineer?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/fortive/jobs/senior-ai-ml-engineer",
+      "title": "Senior AI / ML Engineer",
+      "company": "Fortive",
+      "location": "India",
+      "category": "Data Science · AI-ML-Engineer · Machine-Learning-Engineer · Artificial-Intelligence-Engineer · MLOps-Engineer · Data-Scientist",
+      "tags": [
+        "Data Science",
+        "AI-ML-Engineer",
+        "Machine-Learning-Engineer",
+        "Artificial-Intelligence-Engineer",
+        "MLOps-Engineer",
+        "Data-Scientist"
+      ],
+      "description": "Job Description The Senior AI/ML Engineer designs, builds, and evaluates AI and machine learning solutions that deliver real-world value to customers and the business.",
+      "publishedAt": 1798001713000,
+      "expiresAt": 1803185713000,
+      "salary": "",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/fortive/jobs/senior-ai-ml-engineer?utm_source=api"
+    },
     {
       "id": "himalayas:https://himalayas.app/companies/wikimedia-foundation/jobs/data-scientist-ii-community-growth",
       "title": "Data Scientist II, Community Growth",
@@ -51,6 +120,28 @@
       "applyUrl": "https://himalayas.app/companies/moneygram/jobs/customer-care-tech-analyst-2699925343?utm_source=api"
     },
     {
+      "id": "himalayas:https://himalayas.app/companies/alvotech/jobs/scientist",
+      "title": "Scientist",
+      "company": "Alvotech",
+      "location": "India",
+      "category": "Data Science · Scientist · Research-Scientist · Pharmaceutical-Scientist · Senior-Bioanalytical-Scientist",
+      "tags": [
+        "Data Science",
+        "Scientist",
+        "Research-Scientist",
+        "Pharmaceutical-Scientist",
+        "Senior-Bioanalytical-Scientist"
+      ],
+      "description": "Key responsibilities and minimum requirements according to job level: • Independent in assignments.",
+      "publishedAt": 1797969764000,
+      "expiresAt": 1803153764000,
+      "salary": "",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/alvotech/jobs/scientist?utm_source=api"
+    },
+    {
       "id": "himalayas:https://himalayas.app/companies/bottomline-technologies/jobs/forward-deployed-ai-engineer",
       "title": "Forward-Deployed AI Engineer",
       "company": "Bottomline Technologies",
@@ -77,6 +168,27 @@
       "source": "Himalayas",
       "sourceHome": "https://himalayas.app/",
       "applyUrl": "https://himalayas.app/companies/bottomline-technologies/jobs/forward-deployed-ai-engineer?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/avantor/jobs/senior-internal-auditor",
+      "title": "Senior Internal Auditor",
+      "company": "Avantor",
+      "location": "India",
+      "category": "Finance · Internal-Auditor · Audit-Specialist · SOX-Compliance-Analyst",
+      "tags": [
+        "Finance",
+        "Internal-Auditor",
+        "Audit-Specialist",
+        "SOX-Compliance-Analyst"
+      ],
+      "description": "The Opportunity: Under general supervision, responsible for assisting in the execution of financial and operational audits.",
+      "publishedAt": 1797965916000,
+      "expiresAt": 1803149916000,
+      "salary": "",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/avantor/jobs/senior-internal-auditor?utm_source=api"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/miratech/jobs/senior-data-engineer-5026685538",
@@ -237,33 +349,6 @@
       "source": "Himalayas",
       "sourceHome": "https://himalayas.app/",
       "applyUrl": "https://himalayas.app/companies/miratech/jobs/google-dialogflow-engineer?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/hypeon-ai/jobs/ai-engineer-intern-india",
-      "title": "AI Engineer Intern (India)",
-      "company": "HypeOn AI",
-      "location": "India",
-      "category": "Data Science · AI-Engineering · Machine-Learning-Engineer · Artificial-Intelligence-Intern · AI-Development · AI-and-Prompt-Engineering-Intern · AI-Infrastructure · AI-Data-Science · AI-Engineer · Applied-AI-Engineer",
-      "tags": [
-        "Data Science",
-        "AI-Engineering",
-        "Machine-Learning-Engineer",
-        "Artificial-Intelligence-Intern",
-        "AI-Development",
-        "AI-and-Prompt-Engineering-Intern",
-        "AI-Infrastructure",
-        "AI-Data-Science",
-        "AI-Engineer",
-        "Applied-AI-Engineer"
-      ],
-      "description": "HypeOn AI is AI marketing intelligence for D2C brands.",
-      "publishedAt": 1797840333000,
-      "expiresAt": 1800376213000,
-      "salary": "INR 15,000–25,000 monthly",
-      "employmentType": "Intern",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/hypeon-ai/jobs/ai-engineer-intern-india?utm_source=api"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/lingaro/jobs/senior-business-analyst",
@@ -1420,117 +1505,6 @@
       "source": "Himalayas",
       "sourceHome": "https://himalayas.app/",
       "applyUrl": "https://himalayas.app/companies/micro1/jobs/computational-neuroscientist-ai-training?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/hypersonix/jobs/web-scraping-specialist-8637397829",
-      "title": "Web Scraping Specialist",
-      "company": "Hypersonix",
-      "location": "India",
-      "category": "Data Science · Developer · Web-Scraping-Specialist · Data-Engineer · Software-Engineer · Data-Analyst · Data-Scientist",
-      "tags": [
-        "Data Science",
-        "Developer",
-        "Web-Scraping-Specialist",
-        "Data-Engineer",
-        "Software-Engineer",
-        "Data-Analyst",
-        "Data-Scientist"
-      ],
-      "description": "Position Overview: We are seeking a highly skilled Web Scraping Architect to join our team.",
-      "publishedAt": 1797426959000,
-      "expiresAt": 1802610958000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/hypersonix/jobs/web-scraping-specialist-8637397829?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/clanx/jobs/senior-ai-engineer-llm-inference-fine-tuning",
-      "title": "Senior AI Engineer (LLM Inference & Fine-Tuning)",
-      "company": "ClanX",
-      "location": "India",
-      "category": "Data Science · AI-Engineer · Machine-Learning-Engineer · Applied-AI-Engineer · LLM-Engineer",
-      "tags": [
-        "Data Science",
-        "AI-Engineer",
-        "Machine-Learning-Engineer",
-        "Applied-AI-Engineer",
-        "LLM-Engineer"
-      ],
-      "description": "Applied AI Engineer with 3+ years of experience in core machine learning, model training, fine-tuning, and production deployment, building scalable AI systems and LLM-powered applications.",
-      "publishedAt": 1797425571000,
-      "expiresAt": 1802609570000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/clanx/jobs/senior-ai-engineer-llm-inference-fine-tuning?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/thakral-one/jobs/test-data-management-analyst",
-      "title": "Test Data Management Analyst",
-      "company": "Thakral One",
-      "location": "India",
-      "category": "Data Science · Developer · Test-Data-Management-Analyst · Data-Engineer · Data-Quality-Analyst · Data-Analyst · ETL-Developer",
-      "tags": [
-        "Data Science",
-        "Developer",
-        "Test-Data-Management-Analyst",
-        "Data-Engineer",
-        "Data-Quality-Analyst",
-        "Data-Analyst",
-        "ETL-Developer"
-      ],
-      "description": "As a Test Data Management Analyst, you will design, engineer, and operate secure, compliant, and scalable Test Data Management (TDM) capabilities across enterprise applications and data platforms.",
-      "publishedAt": 1797418525000,
-      "expiresAt": 1802602524000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/thakral-one/jobs/test-data-management-analyst?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/gartner/jobs/sr-director-analyst-hr-technology-talent-learning",
-      "title": "Sr Director Analyst, HR Technology – Talent & Learning",
-      "company": "Gartner",
-      "location": "India",
-      "category": "HR-Technology-Analyst · HR-Research-Analyst · HR-Technology-Research-Director · Talent-Management-Research-Analyst",
-      "tags": [
-        "HR-Technology-Analyst",
-        "HR-Research-Analyst",
-        "HR-Technology-Research-Director",
-        "Talent-Management-Research-Analyst"
-      ],
-      "description": "Sr Director Analyst, HR Technology – Talent & Learning *This is an individual contributor role, based remotely in India (strong preference for Gurgaon).",
-      "publishedAt": 1797417225000,
-      "expiresAt": 1802601224000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/gartner/jobs/sr-director-analyst-hr-technology-talent-learning?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/avalara/jobs/sr-property-tax-compliance-analyst-4380805007",
-      "title": "Sr Property Tax Compliance Analyst",
-      "company": "Avalara",
-      "location": "India",
-      "category": "Property-Tax-Analyst · Tax-Compliance-Analyst · Tax-Operations-Analyst",
-      "tags": [
-        "Property-Tax-Analyst",
-        "Tax-Compliance-Analyst",
-        "Tax-Operations-Analyst"
-      ],
-      "description": "What You'll Do Role Summary (Why This Role Exists Now) The Sr.",
-      "publishedAt": 1797404891000,
-      "expiresAt": 1802588891000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/avalara/jobs/sr-property-tax-compliance-analyst-4380805007?utm_source=api"
     }
   ]
 }
