@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-23T13:20:03.196Z",
+  "fetchedAt": "2026-12-23T22:40:29.089Z",
   "sources": [
     "Himalayas",
     "Jobicy",
@@ -8,6 +8,67 @@
   ],
   "failedSources": [],
   "jobs": [
+    {
+      "id": "himalayas:https://himalayas.app/companies/ergomedplc/jobs/sage-x3-developer-reporting",
+      "title": "Sage X3 developer/Reporting",
+      "company": "Ergomed",
+      "location": "India",
+      "category": "Developer · Data Science · ERP-Developer · ERP-Consultant · Business-Intelligence-Analyst · Financial-Reporting-Analyst · Systems-Analyst",
+      "tags": [
+        "Developer",
+        "Data Science",
+        "ERP-Developer",
+        "ERP-Consultant",
+        "Business-Intelligence-Analyst",
+        "Financial-Reporting-Analyst",
+        "Systems-Analyst"
+      ],
+      "description": "• Design, configure and deliver financial, management and operational reporting within Sage X3.",
+      "publishedAt": 1798052823000,
+      "expiresAt": 1803236822000,
+      "salary": "",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/ergomedplc/jobs/sage-x3-developer-reporting?utm_source=api"
+    },
+    {
+      "id": "jobicy:170902",
+      "title": "206840 - Data Architect-Snr",
+      "company": "Orion Innovation",
+      "location": "Anywhere",
+      "category": "Data Science & Analytics",
+      "tags": [],
+      "description": "Orion Innovation is a premier, award-winning, global business and technology services firm. Orion delivers game-changing business transformation and product development rooted in digital strategy, experience design, and engineering, with a unique combination of agility, scale, and maturity. We work with a wide range of clients across many industries including financial services, professional services, telecommunications and&hellip;",
+      "publishedAt": 1798047074000,
+      "salary": "",
+      "employmentType": "Contract",
+      "source": "Jobicy",
+      "sourceHome": "https://jobicy.com/",
+      "applyUrl": "https://jobicy.com/jobs/170902-206840-data-architect-snr"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/forbes/jobs/mlops-engineer-l3",
+      "title": "MLOps Engineer – L3",
+      "company": "Forbes",
+      "location": "India",
+      "category": "Data Science · MLOps-Engineer · Machine-Learning-Engineer · Data-Engineer · ML-Platform-Engineer",
+      "tags": [
+        "Data Science",
+        "MLOps-Engineer",
+        "Machine-Learning-Engineer",
+        "Data-Engineer",
+        "ML-Platform-Engineer"
+      ],
+      "description": "Forbes Advisor is an initiative for consumers under the Forbes Marketplace umbrella that provides journalist- and expert-written insights, news and reviews on all things personal finance, health, business, and everyday life decisions.",
+      "publishedAt": 1798043734000,
+      "expiresAt": 1803227733000,
+      "salary": "",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/forbes/jobs/mlops-engineer-l3?utm_source=api"
+    },
     {
       "id": "himalayas:https://himalayas.app/companies/highlevel/jobs/revenue-operations-analyst-ii",
       "title": "Revenue Operations Analyst II",
@@ -31,28 +92,6 @@
       "source": "Himalayas",
       "sourceHome": "https://himalayas.app/",
       "applyUrl": "https://himalayas.app/companies/highlevel/jobs/revenue-operations-analyst-ii?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/gp-strategies-corporation/jobs/it-security-engineer",
-      "title": "IT Security Engineer",
-      "company": "GP Strategies Corporation",
-      "location": "India",
-      "category": "Developer · IT-Security-Engineer · Cybersecurity-Engineer · Security-Operations-Engineer · GRC-Analyst",
-      "tags": [
-        "Developer",
-        "IT-Security-Engineer",
-        "Cybersecurity-Engineer",
-        "Security-Operations-Engineer",
-        "GRC-Analyst"
-      ],
-      "description": "Job Title: IT Security Engineer Work Type: Fully Remote Role Purpose Provide hands-on technical security and practical Governance, Risk and Compliance support across security operations, data governance and assurance.",
-      "publishedAt": 1798011607000,
-      "expiresAt": 1803195607000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/gp-strategies-corporation/jobs/it-security-engineer?utm_source=api"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/fortive/jobs/senior-ai-ml-engineer",
@@ -733,30 +772,6 @@
       "applyUrl": "https://himalayas.app/companies/moneygram/jobs/foreign-exchange-specialist?utm_source=api"
     },
     {
-      "id": "himalayas:https://himalayas.app/companies/wns-global-services/jobs/assistant-manager-data-science",
-      "title": "Assistant Manager-Data Science",
-      "company": "WNS Global Services",
-      "location": "India",
-      "category": "Marketing · Data Science · Market-Research-Analyst · Market-Intelligence-Analyst · Data-Analyst · Business-Intelligence-Analyst · Assistant-Manager",
-      "tags": [
-        "Marketing",
-        "Data Science",
-        "Market-Research-Analyst",
-        "Market-Intelligence-Analyst",
-        "Data-Analyst",
-        "Business-Intelligence-Analyst",
-        "Assistant-Manager"
-      ],
-      "description": "We are seeking highly motivated Analyst/ Senior Analyst to lead the development and delivery of market data solutions and custom research projects aligned with our business objectives.",
-      "publishedAt": 1797691489000,
-      "expiresAt": 1802875488000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/wns-global-services/jobs/assistant-manager-data-science?utm_source=api"
-    },
-    {
       "id": "himalayas:https://himalayas.app/companies/global-abb/jobs/automation-analytics-solutions-architect",
       "title": "Automation Analytics Solutions Architect",
       "company": "ABB",
@@ -1148,28 +1163,6 @@
       "applyUrl": "https://himalayas.app/companies/trinity-life-sciences/jobs/consultant-enterprise-analytics-delivery?utm_source=api"
     },
     {
-      "id": "himalayas:https://himalayas.app/companies/welo-global/jobs/artemis-ai-data-rater-specialist-italian-v2",
-      "title": "Artemis - AI Data Rater Specialist Italian- V2",
-      "company": "Welo Global",
-      "location": "India, Philippines",
-      "category": "Data Science · AI-Data-Rater · Data-Annotator · Search-Quality-Analyst · Data-Quality-Analyst",
-      "tags": [
-        "Data Science",
-        "AI-Data-Rater",
-        "Data-Annotator",
-        "Search-Quality-Analyst",
-        "Data-Quality-Analyst"
-      ],
-      "description": "OVERVIEW Are you tech-savvy?  Have a passion for quality?",
-      "publishedAt": 1797544296000,
-      "expiresAt": 1802728295000,
-      "salary": "USD 4–4 hourly",
-      "employmentType": "Contractor",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/welo-global/jobs/artemis-ai-data-rater-specialist-italian-v2?utm_source=api"
-    },
-    {
       "id": "himalayas:https://himalayas.app/companies/highlevel/jobs/sr-sde-forward-deployment-engineer",
       "title": "Sr. SDE (Forward Deployment Engineer)",
       "company": "HighLevel",
@@ -1358,153 +1351,6 @@
       "source": "Himalayas",
       "sourceHome": "https://himalayas.app/",
       "applyUrl": "https://himalayas.app/companies/webindia-inc/jobs/google-ads-specialist?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/ascendion/jobs/python-ai-engineer",
-      "title": "Python AI Engineer",
-      "company": "Ascendion",
-      "location": "India",
-      "category": "Data Science · AI-Engineer · Python-Engineer · Machine-Learning-Engineer · Artificial-Intelligence-Engineer · Generative-AI-Engineer",
-      "tags": [
-        "Data Science",
-        "AI-Engineer",
-        "Python-Engineer",
-        "Machine-Learning-Engineer",
-        "Artificial-Intelligence-Engineer",
-        "Generative-AI-Engineer"
-      ],
-      "description": "About Ascendion Ascendion is a leader in AI-Native platform driven software engineering company that underwrites outcomes, helping businesses innovate faster, smarter, and with greater impact.",
-      "publishedAt": 1797459991000,
-      "expiresAt": 1802643990000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/ascendion/jobs/python-ai-engineer?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/forbes/jobs/lead-data-engineer-6557350662",
-      "title": "Lead Data Engineer",
-      "company": "Forbes",
-      "location": "India",
-      "category": "Data Science · Data-Engineer · Data-Engineering-Manager · Analytics-Engineer",
-      "tags": [
-        "Data Science",
-        "Data-Engineer",
-        "Data-Engineering-Manager",
-        "Analytics-Engineer"
-      ],
-      "description": "Forbes Advisor is a high-growth digital media and technology company dedicated to helping consumers make confident, informed decisions about their money, health, careers and everyday life.",
-      "publishedAt": 1797457470000,
-      "expiresAt": 1802641468000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/forbes/jobs/lead-data-engineer-6557350662?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/teoco/jobs/cost-analyst",
-      "title": "Cost Analyst",
-      "company": "TEOCO",
-      "location": "India",
-      "category": "Finance · Cost-Analyst · Financial-Analyst · Utilities-Consultant · Accounts-Payable-Analyst",
-      "tags": [
-        "Finance",
-        "Cost-Analyst",
-        "Financial-Analyst",
-        "Utilities-Consultant",
-        "Accounts-Payable-Analyst"
-      ],
-      "description": "Job Description TEOCO’s Audit team is seeking a smart, self-motivated, and collaborative candidate.",
-      "publishedAt": 1797450547000,
-      "expiresAt": 1802634546000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/teoco/jobs/cost-analyst?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/cloud-counselage-pvt-ltd/jobs/data-science-intern",
-      "title": "Data Science Intern",
-      "company": "Cloud Counselage Pvt Ltd",
-      "location": "India",
-      "category": "Data Science · Data-Intern · Data-Analytics-Intern · Summer-Internship-In-Data-Science · Data-Analysis-Intern · Data-Analytics-Internship · Data-Science · AI-Data-Science · Business-Intelligence · Data-Analyst · Data-Scientist",
-      "tags": [
-        "Data Science",
-        "Data-Intern",
-        "Data-Analytics-Intern",
-        "Summer-Internship-In-Data-Science",
-        "Data-Analysis-Intern",
-        "Data-Analytics-Internship",
-        "Data-Science",
-        "AI-Data-Science",
-        "Business-Intelligence",
-        "Data-Analyst",
-        "Data-Scientist"
-      ],
-      "description": "TO GET TIMELY UPDATES ON JOB OPENINGS, FEEL FREE TO JOIN OUR COMMUNITY @ (4L+ MEMBERS FROM 35+ COUNTRIES) Job Overview: Looking for a Data intern with excellent analytical skills to support our Business Intelligence team to enable us to achieve our goal of being a data-driven organisation.",
-      "publishedAt": 1797449559000,
-      "expiresAt": 1799945028000,
-      "salary": "",
-      "employmentType": "Intern",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/cloud-counselage-pvt-ltd/jobs/data-science-intern?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/cloud-counselage-pvt-ltd/jobs/sr-machine-learning-engineer",
-      "title": "Sr. Machine Learning Engineer",
-      "company": "Cloud Counselage Pvt Ltd",
-      "location": "India",
-      "category": "Data Science · Machine-Learning-Engineer · AI-Engineer · Data-Scientist · Applied-Machine-Learning-Engineer · ML-Engineering · AI-ML-Engineer",
-      "tags": [
-        "Data Science",
-        "Machine-Learning-Engineer",
-        "AI-Engineer",
-        "Data-Scientist",
-        "Applied-Machine-Learning-Engineer",
-        "ML-Engineering",
-        "AI-ML-Engineer"
-      ],
-      "description": "TO GET TIMELY UPDATES ON JOB OPENINGS, FEEL FREE TO JOIN OUR COMMUNITY @ (4L+ MEMBERS FROM 35+ COUNTRIES) Job Overview: Looking for a highly skilled Senior Machine Learning Engineer to join our team.",
-      "publishedAt": 1797449532000,
-      "expiresAt": 1799940637000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/cloud-counselage-pvt-ltd/jobs/sr-machine-learning-engineer?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/micro1/jobs/computational-neuroscientist-ai-training",
-      "title": "Computational Neuroscientist (AI Training)",
-      "company": "micro1",
-      "location": "Worldwide",
-      "category": "Data Science · AI-Training · AI-Scientist · Machine-Learning-Scientist · Neuroscience-Research-Scientist · AI-Research-Scientist · Applied-AI-Research-Scientist · Science-AI-Training-Specialist · AI-ML-Research-Scientist · AI-Research-Scientist-In-Medicine · AI-Research-Trainer · Applied-AI-Scientist",
-      "tags": [
-        "Data Science",
-        "AI-Training",
-        "AI-Scientist",
-        "Machine-Learning-Scientist",
-        "Neuroscience-Research-Scientist",
-        "AI-Research-Scientist",
-        "Applied-AI-Research-Scientist",
-        "Science-AI-Training-Specialist",
-        "AI-ML-Research-Scientist",
-        "AI-Research-Scientist-In-Medicine",
-        "AI-Research-Trainer",
-        "Applied-AI-Scientist"
-      ],
-      "description": "Opportunity Snapshot Pay: $60–$120 per hour Commitment: 10+ hours per week, flexible schedule Location: Remote You'll need: Recent hands-on research or work in computational neuroscience, with real coding experience (Python or MATLAB).",
-      "publishedAt": 1797441493000,
-      "expiresAt": 1801515683000,
-      "salary": "USD 60–120 hourly",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/micro1/jobs/computational-neuroscientist-ai-training?utm_source=api"
     }
   ]
 }
