@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-22T22:50:08.920Z",
+  "fetchedAt": "2026-12-23T05:18:06.174Z",
   "sources": [
     "Himalayas",
     "Jobicy",
@@ -9,26 +9,46 @@
   "failedSources": [],
   "jobs": [
     {
-      "id": "himalayas:https://himalayas.app/companies/alvotech/jobs/scientist",
-      "title": "Scientist",
-      "company": "Alvotech",
-      "location": "India",
-      "category": "Data Science · Scientist · Research-Scientist · Pharmaceutical-Scientist · Senior-Bioanalytical-Scientist",
+      "id": "himalayas:https://himalayas.app/companies/wikimedia-foundation/jobs/data-scientist-ii-community-growth",
+      "title": "Data Scientist II, Community Growth",
+      "company": "Wikimedia Foundation",
+      "location": "Brazil, Canada, Colombia, France, Germany, Ghana, India, Indonesia, Italy, Kenya, Mexico, Morocco, Netherlands, Poland, Singapore, South Africa, Spain, Switzerland, United Kingdom, United States",
+      "category": "Data Science · Data-Scientist · Data-Analyst · Analytics-Engineer",
       "tags": [
         "Data Science",
-        "Scientist",
-        "Research-Scientist",
-        "Pharmaceutical-Scientist",
-        "Senior-Bioanalytical-Scientist"
+        "Data-Scientist",
+        "Data-Analyst",
+        "Analytics-Engineer"
       ],
-      "description": "Key responsibilities and minimum requirements according to job level: • Independent in assignments.",
-      "publishedAt": 1797969764000,
-      "expiresAt": 1803153764000,
-      "salary": "",
+      "description": "Duration: Contract: 6-month contract, with potential for extension or conversion Summary The Community Growth team at the Wikimedia Foundation works to improve knowledge equity by supporting our global communities of volunteers through grantmaking, capacity development, and strategic partnership building.",
+      "publishedAt": 1797992575000,
+      "expiresAt": 1803176574000,
+      "salary": "USD 36–58 hourly",
+      "employmentType": "Temporary",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/wikimedia-foundation/jobs/data-scientist-ii-community-growth?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/moneygram/jobs/customer-care-tech-analyst-2699925343",
+      "title": "Customer Care Tech Analyst",
+      "company": "MoneyGram",
+      "location": "India",
+      "category": "Customer-Care-Analyst · Customer-Operations-Analyst · Contact-Center-Operations-Analyst · Workforce-Management-Analyst",
+      "tags": [
+        "Customer-Care-Analyst",
+        "Customer-Operations-Analyst",
+        "Contact-Center-Operations-Analyst",
+        "Workforce-Management-Analyst"
+      ],
+      "description": "About the role: The Customer Care Tech Analyst supports customer operations by resolving technical and operational issues, analyzing customer service performance, maintaining systems and tools, and partnering with business teams to improve the customer experience.",
+      "publishedAt": 1797987721000,
+      "expiresAt": 1803171720000,
+      "salary": "INR 12,48,500–19,41,500 annual",
       "employmentType": "Full Time",
       "source": "Himalayas",
       "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/alvotech/jobs/scientist?utm_source=api"
+      "applyUrl": "https://himalayas.app/companies/moneygram/jobs/customer-care-tech-analyst-2699925343?utm_source=api"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/bottomline-technologies/jobs/forward-deployed-ai-engineer",
@@ -80,6 +100,28 @@
       "source": "Himalayas",
       "sourceHome": "https://himalayas.app/",
       "applyUrl": "https://himalayas.app/companies/miratech/jobs/senior-data-engineer-5026685538?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/numerix/jobs/market-data-product-specialist",
+      "title": "Market Data Product Specialist",
+      "company": "Numerix",
+      "location": "India",
+      "category": "Customer Service · Market-Data-Product-Specialist · Market-Data-Analyst · Product-Specialist · Financial-Data-Analyst",
+      "tags": [
+        "Customer Service",
+        "Market-Data-Product-Specialist",
+        "Market-Data-Analyst",
+        "Product-Specialist",
+        "Financial-Data-Analyst"
+      ],
+      "description": "Since our founding in 1996, Numerix has been at the vanguard of financial technology, providing quantitative analytics and software that redefine pricing and risk management across the financial markets.",
+      "publishedAt": 1797955955000,
+      "expiresAt": 1803139955000,
+      "salary": "",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/numerix/jobs/market-data-product-specialist?utm_source=api"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/datavail/jobs/senior-consultant",
@@ -373,27 +415,6 @@
       "source": "Himalayas",
       "sourceHome": "https://himalayas.app/",
       "applyUrl": "https://himalayas.app/companies/path/jobs/data-analytics-ai-intern-monitoring-evaluation?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/vodafone/jobs/data-analyst-power-bi-vois",
-      "title": "Data Analyst - Power BI - VOIS",
-      "company": "Vodafone",
-      "location": "India",
-      "category": "Data Science · Data-Analyst · Business-Intelligence-Analyst · Reporting-Analyst",
-      "tags": [
-        "Data Science",
-        "Data-Analyst",
-        "Business-Intelligence-Analyst",
-        "Reporting-Analyst"
-      ],
-      "description": "Who we are VOIS (Vodafone Intelligent Solutions) is a strategic arm of Vodafone Group Plc, creating value for customers by delivering intelligent solutions through Talent, Technology & Transformation.",
-      "publishedAt": 1797732750000,
-      "expiresAt": 1802916746000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/vodafone/jobs/data-analyst-power-bi-vois?utm_source=api"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/eric-robotics/jobs/freelancer-talent-panel",
@@ -999,28 +1020,6 @@
       "applyUrl": "https://himalayas.app/companies/ascendion/jobs/senior-ibm-cognos-consultant-data-lead?utm_source=api"
     },
     {
-      "id": "himalayas:https://himalayas.app/companies/volga-partners/jobs/ai-evaluator-senior-music-producers-audio-engineers-7-yrs-asia",
-      "title": "AI Evaluator - Senior Music Producers & Audio Engineers (7+ Yrs) | Asia",
-      "company": "Volga Partners",
-      "location": "Afghanistan, Armenia, Azerbaijan, Bahrain, Bangladesh, Bhutan, Brunei Darussalam, Cambodia, China, Georgia, Hong Kong, India, Indonesia, Iran, Iraq, Israel, Japan, Jordan, Kazakhstan, Kuwait, Kyrgyzstan, Lao People's Democratic Republic, Lebanon, Macao, Malaysia, Maldives, Mongolia, Myanmar, Nepal, Oman, Pakistan, Palestine, State of, Philippines, Qatar, Russian Federation, Saudi Arabia, Singapore, South Korea, Sri Lanka, Syrian Arab Republic, Taiwan, Tajikistan, Thailand, Timor-Leste, Turkey, Turkmenistan, United Arab Emirates, Uzbekistan, Vietnam, Yemen",
-      "category": "Data Science · AI-Evaluator · Music-Producer · Audio-Engineer · Sound-Designer",
-      "tags": [
-        "Data Science",
-        "AI-Evaluator",
-        "Music-Producer",
-        "Audio-Engineer",
-        "Sound-Designer"
-      ],
-      "description": "About Volga Partners Volga Partners is a global technology services company supporting artificial intelligence (AI) and machine learning initiatives.",
-      "publishedAt": 1797559533000,
-      "expiresAt": 1802743533000,
-      "salary": "USD 28–30 hourly",
-      "employmentType": "Contractor",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/volga-partners/jobs/ai-evaluator-senior-music-producers-audio-engineers-7-yrs-asia?utm_source=api"
-    },
-    {
       "id": "himalayas:https://himalayas.app/companies/matrix-global/jobs/senior-data-ai-engineer",
       "title": "Senior Data & AI Engineer",
       "company": "Matrix Global",
@@ -1243,31 +1242,6 @@
       "source": "Himalayas",
       "sourceHome": "https://himalayas.app/",
       "applyUrl": "https://himalayas.app/companies/ensemble-health-partners/jobs/lead-scientist-artificial-intelligence-research?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/clera/jobs/senior-member-of-technical-staff-inference",
-      "title": "Senior Member of Technical Staff, Inference",
-      "company": "Clera",
-      "location": "Worldwide",
-      "category": "Data Science · Developer · AI-Inference-Engineer · LLM-Inference-Specialist · Inference-Platform-Engineer · Machine-Learning-Engineer · AI-Research-Engineer · Research-Engineer",
-      "tags": [
-        "Data Science",
-        "Developer",
-        "AI-Inference-Engineer",
-        "LLM-Inference-Specialist",
-        "Inference-Platform-Engineer",
-        "Machine-Learning-Engineer",
-        "AI-Research-Engineer",
-        "Research-Engineer"
-      ],
-      "description": "About the Role Build the technical foundation for inference at an early-stage data and infrastructure company.",
-      "publishedAt": 1797475082000,
-      "expiresAt": 1802659081000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/clera/jobs/senior-member-of-technical-staff-inference?utm_source=api"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/webindia-inc/jobs/google-ads-specialist",
@@ -1557,143 +1531,6 @@
       "source": "Himalayas",
       "sourceHome": "https://himalayas.app/",
       "applyUrl": "https://himalayas.app/companies/avalara/jobs/sr-property-tax-compliance-analyst-4380805007?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/oportun/jobs/staff-machine-learning-scientist-r14406",
-      "title": "Staff Machine Learning Scientist (R14406)",
-      "company": "Oportun",
-      "location": "India",
-      "category": "Data Science · Machine-Learning-Scientist · Applied-Machine-Learning-Scientist · Data-Scientist · Research-Scientist · Machine-Learning-Research-Engineer",
-      "tags": [
-        "Data Science",
-        "Machine-Learning-Scientist",
-        "Applied-Machine-Learning-Scientist",
-        "Data-Scientist",
-        "Research-Scientist",
-        "Machine-Learning-Research-Engineer"
-      ],
-      "description": "Who We Are Oportun (Nasdaq: OPRT) is a mission-driven financial services company that puts its members' financial goals within reach.",
-      "publishedAt": 1797397807000,
-      "expiresAt": 1802581806000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/oportun/jobs/staff-machine-learning-scientist-r14406?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/cfra/jobs/senior-analyst-etf-and-fund-holdings",
-      "title": "Senior Analyst - ETF and Fund Holdings",
-      "company": "CFRA",
-      "location": "India",
-      "category": "Data Science · Financial-Data-Analyst · Fund-Data-Analyst · ETF-Data-Analyst · Data-Quality-Analyst",
-      "tags": [
-        "Data Science",
-        "Financial-Data-Analyst",
-        "Fund-Data-Analyst",
-        "ETF-Data-Analyst",
-        "Data-Quality-Analyst"
-      ],
-      "description": "The Data Collection & Management Team The Data Collection & Management team at CFRA collects and manages the financial data our in-house teams turn into products for institutional investors, brokers and wealth managers.",
-      "publishedAt": 1797395971000,
-      "expiresAt": 1802579971000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/cfra/jobs/senior-analyst-etf-and-fund-holdings?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/velocix-solutions-usa-inc/jobs/ai-research-specialist",
-      "title": "AI Research Specialist",
-      "company": "Velocix Solutions USA Inc.",
-      "location": "India",
-      "category": "Data Science · Developer · AI-Research-Specialist · AI-Research-Engineer · AI-Engineer · Machine-Learning-Engineer · DevOps-Engineer",
-      "tags": [
-        "Data Science",
-        "Developer",
-        "AI-Research-Specialist",
-        "AI-Research-Engineer",
-        "AI-Engineer",
-        "Machine-Learning-Engineer",
-        "DevOps-Engineer"
-      ],
-      "description": "Key Responsibilities 1.  AI Research & Innovation - Conduct research on Agentic AI architectures and multi-agent orchestration for developer workflow automation.",
-      "publishedAt": 1797394976000,
-      "expiresAt": 1802578975000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/velocix-solutions-usa-inc/jobs/ai-research-specialist?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/oportun/jobs/sr-machine-learning-scientist-r14403",
-      "title": "Sr. Machine Learning Scientist (R14403)",
-      "company": "Oportun",
-      "location": "India",
-      "category": "Data Science · Machine-Learning-Scientist · Quantitative-Scientist · Applied-Scientist · Statistical-Scientist",
-      "tags": [
-        "Data Science",
-        "Machine-Learning-Scientist",
-        "Quantitative-Scientist",
-        "Applied-Scientist",
-        "Statistical-Scientist"
-      ],
-      "description": "Who We Are Oportun (Nasdaq: OPRT) is a mission-driven financial services company that puts its members' financial goals within reach.",
-      "publishedAt": 1797388618000,
-      "expiresAt": 1802572617000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/oportun/jobs/sr-machine-learning-scientist-r14403?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/mercor/jobs/cosmology-specialist-fully-remote-upto-100-hr-6032285769",
-      "title": "Cosmology Specialist - Fully Remote | Upto $100/hr",
-      "company": "Mercor",
-      "location": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
-      "category": "Data Science · Cosmology-Expert · Astrophysics-Specialist · Scientific-Software-Developer · Computational-Scientist · Research-Scientist",
-      "tags": [
-        "Data Science",
-        "Cosmology-Expert",
-        "Astrophysics-Specialist",
-        "Scientific-Software-Developer",
-        "Computational-Scientist",
-        "Research-Scientist"
-      ],
-      "description": "About the job Mercor connects elite creative and technical talent with leading AI research labs.",
-      "publishedAt": 1797380899000,
-      "expiresAt": 1802564893000,
-      "salary": "USD 70–100 hourly",
-      "employmentType": "Contractor",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/mercor/jobs/cosmology-specialist-fully-remote-upto-100-hr-6032285769?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/thakral-one/jobs/ai-coding-and-data-quality-engineering-analyst",
-      "title": "AI Coding and Data Quality Engineering Analyst",
-      "company": "Thakral One",
-      "location": "India",
-      "category": "Data Science · Data-Quality-Engineer · Quality-Analysis-Engineer · Automation-Testing · Data-QA-Engineer · Analytics-Engineer",
-      "tags": [
-        "Data Science",
-        "Data-Quality-Engineer",
-        "Quality-Analysis-Engineer",
-        "Automation-Testing",
-        "Data-QA-Engineer",
-        "Analytics-Engineer"
-      ],
-      "description": "As an AI Coding and Data Quality Engineering Analyst, you will design, develop, and maintain AI-enabled quality engineering solutions that accelerate software testing and data quality assurance.",
-      "publishedAt": 1797375163000,
-      "expiresAt": 1802559163000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/thakral-one/jobs/ai-coding-and-data-quality-engineering-analyst?utm_source=api"
     }
   ]
 }
