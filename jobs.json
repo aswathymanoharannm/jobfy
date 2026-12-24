@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-24T13:28:48.595Z",
+  "fetchedAt": "2026-12-24T22:35:31.362Z",
   "sources": [
     "Himalayas",
     "Jobicy",
@@ -8,6 +8,126 @@
   ],
   "failedSources": [],
   "jobs": [
+    {
+      "id": "himalayas:https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-portuguese",
+      "title": "AI Safety Evaluator – Portuguese",
+      "company": "Deccan AI",
+      "location": "Worldwide",
+      "category": "Data Science · AI-Safety-Evaluator · Portuguese-Language-AI-QA-Specialist · AI-Safety-Analyst · Portuguese-AI-Product-Tester · AI-Safety-Evaluation · AI-Safety-Specialist · AI-Safety",
+      "tags": [
+        "Data Science",
+        "AI-Safety-Evaluator",
+        "Portuguese-Language-AI-QA-Specialist",
+        "AI-Safety-Analyst",
+        "Portuguese-AI-Product-Tester",
+        "AI-Safety-Evaluation",
+        "AI-Safety-Specialist",
+        "AI-Safety"
+      ],
+      "description": "Required Location: Dallas, Texas, USA / Guadalajara, Mexico Work Mode: Fully Remote Engagement: Contract – 3 to 6 Months Candidate Requirement We are specifically looking for native or near-native Portuguese speakers currently residing in Dallas, Texas, USA or Guadalajara, Mexico.",
+      "publishedAt": 1798148286000,
+      "expiresAt": 1800697049000,
+      "salary": "",
+      "employmentType": "Part Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-portuguese?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-spanish",
+      "title": "AI Safety Evaluator – Spanish (Remote)",
+      "company": "Deccan AI",
+      "location": "Worldwide",
+      "category": "Data Science · AI-Safety-Evaluator · AI-Safety-Analyst · AI-Safety-Evaluation · AI-Safety-Specialist · AI-Safety-Assessment · AI-Safety · AI-Evaluator · AI-Evaluation",
+      "tags": [
+        "Data Science",
+        "AI-Safety-Evaluator",
+        "AI-Safety-Analyst",
+        "AI-Safety-Evaluation",
+        "AI-Safety-Specialist",
+        "AI-Safety-Assessment",
+        "AI-Safety",
+        "AI-Evaluator",
+        "AI-Evaluation"
+      ],
+      "description": "Required Location: Dallas, Texas, USA / Guadalajara, Mexico Work Mode: Fully Remote Engagement: Contract – 3 to 6 Months Candidate Requirement We are specifically looking for native or near-native Spanish speakers currently residing in Dallas, Texas, USA or Guadalajara, Mexico.",
+      "publishedAt": 1798148286000,
+      "expiresAt": 1800696972000,
+      "salary": "",
+      "employmentType": "Part Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-spanish?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/birg/jobs/ai-builder-in-residence-rthmc-contractor",
+      "title": "AI Builder in Residence | rthmc | Contractor",
+      "company": "Birg",
+      "location": "Bangladesh, India, Indonesia, Pakistan, Philippines, Vietnam",
+      "category": "Data Science · Developer · AI-Engineer · Machine-Learning-Engineer · Software-Engineer · AI-Automation-Engineer · Full-Stack-Developer",
+      "tags": [
+        "Data Science",
+        "Developer",
+        "AI-Engineer",
+        "Machine-Learning-Engineer",
+        "Software-Engineer",
+        "AI-Automation-Engineer",
+        "Full-Stack-Developer"
+      ],
+      "description": "You know that thing you built at 2 AM because you were curious?",
+      "publishedAt": 1798145099000,
+      "expiresAt": 1803329098000,
+      "salary": "",
+      "employmentType": "Contractor",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/birg/jobs/ai-builder-in-residence-rthmc-contractor?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/mercor/jobs/audio-engineer-fully-remote-ai-trainer",
+      "title": "Audio Engineer - Fully Remote - AI Trainer",
+      "company": "Mercor",
+      "location": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
+      "category": "Data Science · Audio-Engineer · Music-Producer · Mixing-Engineer · AI-Training",
+      "tags": [
+        "Data Science",
+        "Audio-Engineer",
+        "Music-Producer",
+        "Mixing-Engineer",
+        "AI-Training"
+      ],
+      "description": "About the job Mercor connects elite creative and technical talent with leading AI research labs.",
+      "publishedAt": 1798129767000,
+      "expiresAt": 1803313766000,
+      "salary": "USD 13–54 hourly",
+      "employmentType": "Contractor",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/mercor/jobs/audio-engineer-fully-remote-ai-trainer?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/momentus-technologies-group/jobs/ai-applications-engineer",
+      "title": "AI Applications Engineer",
+      "company": "Momentus Technologies Group",
+      "location": "India",
+      "category": "Data Science · Developer · AI-Applications-Engineer · AI-Engineer · Software-Engineer · Machine-Learning-Engineer",
+      "tags": [
+        "Data Science",
+        "Developer",
+        "AI-Applications-Engineer",
+        "AI-Engineer",
+        "Software-Engineer",
+        "Machine-Learning-Engineer"
+      ],
+      "description": "Momentus Technologies provides venue and event management software.",
+      "publishedAt": 1798121678000,
+      "expiresAt": 1803305678000,
+      "salary": "",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/momentus-technologies-group/jobs/ai-applications-engineer?utm_source=api"
+    },
     {
       "id": "himalayas:https://himalayas.app/companies/webengage/jobs/growth-associate-mar-tech",
       "title": "Growth Associate, Mar-tech",
@@ -1357,139 +1477,6 @@
       "source": "Himalayas",
       "sourceHome": "https://himalayas.app/",
       "applyUrl": "https://himalayas.app/companies/ascendion/jobs/senior-ibm-cognos-consultant-data-lead?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/matrix-global/jobs/senior-data-ai-engineer",
-      "title": "Senior Data & AI Engineer",
-      "company": "Matrix Global",
-      "location": "India",
-      "category": "Data Science · Data-And-AI-Engineer · Data-Engineer · AI-Engineer · Data-Platform-Engineer",
-      "tags": [
-        "Data Science",
-        "Data-And-AI-Engineer",
-        "Data-Engineer",
-        "AI-Engineer",
-        "Data-Platform-Engineer"
-      ],
-      "description": "Description Senior Data & AI Engineer Location: India Experience: 8+ Years Role Type: Senior Individual Contributor Technology Focus: Microsoft Azure, Databricks, Data Engineering & Generative AI About the Role We are seeking a highly skilled and hands-on Senior Data & AI Engineer to design, develop, and maintain enterprise-scale data engineering and AI solutions using Microsoft Azure and Databricks.",
-      "publishedAt": 1797546470000,
-      "expiresAt": 1802730470000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/matrix-global/jobs/senior-data-ai-engineer?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/trinity-life-sciences/jobs/consultant-enterprise-analytics-delivery",
-      "title": "Consultant - Enterprise Analytics Delivery",
-      "company": "Trinity Life Sciences",
-      "location": "India",
-      "category": "Consultant · Data-Science-Consultant · Enterprise-Data-Consulting · Healthcare-Analytics-Consultant",
-      "tags": [
-        "Consultant",
-        "Data-Science-Consultant",
-        "Enterprise-Data-Consulting",
-        "Healthcare-Analytics-Consultant"
-      ],
-      "description": "Position Summary : Trinity is seeking a talented, committed, and entrepreneurial individual to join our RWE Analytics team as a Consultant Data Science.",
-      "publishedAt": 1797544622000,
-      "expiresAt": 1802728622000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/trinity-life-sciences/jobs/consultant-enterprise-analytics-delivery?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/highlevel/jobs/sr-sde-forward-deployment-engineer",
-      "title": "Sr. SDE (Forward Deployment Engineer)",
-      "company": "HighLevel",
-      "location": "India",
-      "category": "Developer · Data Science · Forward-Deployment-Engineer · Solutions-Engineer · Applied-AI-Engineer · Software-Engineer",
-      "tags": [
-        "Developer",
-        "Data Science",
-        "Forward-Deployment-Engineer",
-        "Solutions-Engineer",
-        "Applied-AI-Engineer",
-        "Software-Engineer"
-      ],
-      "description": "About HighLevel HighLevel is the AI-powered business operating system that has served about 1 million businesses worldwide.",
-      "publishedAt": 1797538595000,
-      "expiresAt": 1802722595000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/highlevel/jobs/sr-sde-forward-deployment-engineer?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/walmart-com/jobs/ind-distinguished-data-scientist",
-      "title": "(IND) DISTINGUISHED, DATA SCIENTIST",
-      "company": "Walmart - Internal",
-      "location": "India",
-      "category": "Data Science · Data-Scientist · Machine-Learning-Scientist · Applied-Scientist · AI-Research-Scientist · AI-Scientist",
-      "tags": [
-        "Data Science",
-        "Data-Scientist",
-        "Machine-Learning-Scientist",
-        "Applied-Scientist",
-        "AI-Research-Scientist",
-        "AI-Scientist"
-      ],
-      "description": "Position Summary...  About Team: At Walmart Global Tech, the Walmart Ads Data Science team drives innovation in digital advertising by powering a fast-growing, multi-billion-dollar ads business across Sponsored Products, Display, and agentic buying experiences.",
-      "publishedAt": 1797534276000,
-      "expiresAt": 1802718276000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/walmart-com/jobs/ind-distinguished-data-scientist?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/smart-working/jobs/computer-vision-engineer-remote-contract-as358",
-      "title": "Computer Vision Engineer (Remote, Contract) {AS358]",
-      "company": "Smart Working",
-      "location": "India",
-      "category": "Data Science · Computer-Vision-Engineer · Machine-Learning-Engineer · Deep-Learning-Engineer · Computer-Vision-Researcher",
-      "tags": [
-        "Data Science",
-        "Computer-Vision-Engineer",
-        "Machine-Learning-Engineer",
-        "Deep-Learning-Engineer",
-        "Computer-Vision-Researcher"
-      ],
-      "description": "About Smart Working At Smart Working, we believe your job should not only look right on paper but also feel right every day.",
-      "publishedAt": 1797532444000,
-      "expiresAt": 1802716444000,
-      "salary": "",
-      "employmentType": "Temporary",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/smart-working/jobs/computer-vision-engineer-remote-contract-as358?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/mashreq/jobs/assistant-vice-president-technology-digital-data-platforms",
-      "title": "Assistant Vice President - Technology - Digital Data Platforms",
-      "company": "Mashreq",
-      "location": "India",
-      "category": "Data-Platform-Director · Data-Platform-Lead · Business-Intelligence-Director · Director-of-Data-Architecture · Data-Engineering-Director",
-      "tags": [
-        "Data-Platform-Director",
-        "Data-Platform-Lead",
-        "Business-Intelligence-Director",
-        "Director-of-Data-Architecture",
-        "Data-Engineering-Director"
-      ],
-      "description": "Job Purpose Data & Analytics Driven Organization: One Data and Finance Reporting Function drive the vision to transform the Bank into a Data Driven Organization (DDO).",
-      "publishedAt": 1797529883000,
-      "expiresAt": 1802713882000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/mashreq/jobs/assistant-vice-president-technology-digital-data-platforms?utm_source=api"
     }
   ]
 }
