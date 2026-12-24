@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-23T22:40:29.089Z",
+  "fetchedAt": "2026-12-24T05:23:22.931Z",
   "sources": [
     "Himalayas",
     "Jobicy",
@@ -115,6 +115,32 @@
       "source": "Himalayas",
       "sourceHome": "https://himalayas.app/",
       "applyUrl": "https://himalayas.app/companies/fortive/jobs/senior-ai-ml-engineer?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/refold-ai/jobs/senior-ai-engineer-5081359612",
+      "title": "Senior AI Engineer",
+      "company": "Refold AI",
+      "location": "India",
+      "category": "Data Science · AI-Engineer · AI-Engineering · Senior-Lead-AI-Engineer · Artificial-Intelligence-Engineer · AI-ML-Engineer · Software-AI-Engineer · Applied-AI-Engineer · AI-Developer",
+      "tags": [
+        "Data Science",
+        "AI-Engineer",
+        "AI-Engineering",
+        "Senior-Lead-AI-Engineer",
+        "Artificial-Intelligence-Engineer",
+        "AI-ML-Engineer",
+        "Software-AI-Engineer",
+        "Applied-AI-Engineer",
+        "AI-Developer"
+      ],
+      "description": "About Refold AI Refold AI is the AI integration platform built for agents, made for modern SaaS companies that need to ship enterprise integrations at scale.",
+      "publishedAt": 1797996586000,
+      "expiresAt": 1803180586000,
+      "salary": "",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/refold-ai/jobs/senior-ai-engineer-5081359612?utm_source=api"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/wikimedia-foundation/jobs/data-scientist-ii-community-growth",
@@ -411,6 +437,34 @@
       "applyUrl": "https://himalayas.app/companies/lingaro/jobs/senior-business-analyst?utm_source=api"
     },
     {
+      "id": "himalayas:https://himalayas.app/companies/imagineart/jobs/agent-infrastructure-engineer-core-harness-superagent",
+      "title": "Agent Infrastructure Engineer — Core Harness (Superagent)",
+      "company": "ImagineArt",
+      "location": "India",
+      "category": "Data Science · Developer · Agent-Harness-Engineering · AI-Agent-Platform-Engineer · AI-Agent-Engineer · Agent-Engineer · AgentOps-Engineer · Agent-Orchestration-Engineer · AI-Agents-Engineer · AI-Agent-Systems-Engineer · Infrastructure-Engineer",
+      "tags": [
+        "Data Science",
+        "Developer",
+        "Agent-Harness-Engineering",
+        "AI-Agent-Platform-Engineer",
+        "AI-Agent-Engineer",
+        "Agent-Engineer",
+        "AgentOps-Engineer",
+        "Agent-Orchestration-Engineer",
+        "AI-Agents-Engineer",
+        "AI-Agent-Systems-Engineer",
+        "Infrastructure-Engineer"
+      ],
+      "description": "About ImagineArt We're redefining how the world creates and designs.",
+      "publishedAt": 1797820961000,
+      "expiresAt": 1803004961000,
+      "salary": "",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/imagineart/jobs/agent-infrastructure-engineer-core-harness-superagent?utm_source=api"
+    },
+    {
       "id": "himalayas:https://himalayas.app/companies/kognitiv-inc/jobs/workday-support-specialist-workday-functional-analyst-tier-2-and-tier-3-work",
       "title": "Workday Support Specialist / Workday Functional Analyst (Tier 2 and Tier 3 work ",
       "company": "Kognitiv Inc.",
@@ -541,29 +595,6 @@
       "applyUrl": "https://himalayas.app/companies/path/jobs/data-analytics-ai-intern-monitoring-evaluation?utm_source=api"
     },
     {
-      "id": "himalayas:https://himalayas.app/companies/eric-robotics/jobs/freelancer-talent-panel",
-      "title": "Freelancer Talent Panel",
-      "company": "ERIC Robotics",
-      "location": "India",
-      "category": "Developer · Data Science · Software-Engineer · Freelance-Software-Engineer · Full-Stack-Developer · Machine-Learning-Engineer",
-      "tags": [
-        "Developer",
-        "Data Science",
-        "Software-Engineer",
-        "Freelance-Software-Engineer",
-        "Full-Stack-Developer",
-        "Machine-Learning-Engineer"
-      ],
-      "description": "Category: Technology Location: Pune City Maharashtra India Software Engineering – Freelancer Talent Panel Department: Software Engagement Type: Freelance / Project-Based About the Opportunity ERIC Robotics is building a Freelancer Talent Panel of skilled software engineering professionals to support ongoing and upcoming technical projects.",
-      "publishedAt": 1797732750000,
-      "expiresAt": 1802916746000,
-      "salary": "",
-      "employmentType": "Contractor",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/eric-robotics/jobs/freelancer-talent-panel?utm_source=api"
-    },
-    {
       "id": "himalayas:https://himalayas.app/companies/sai-group-ltd/jobs/ai-engineer-computer-vision",
       "title": "AI Engineer (Computer Vision)",
       "company": "SAI Group Ltd",
@@ -684,6 +715,51 @@
       "applyUrl": "https://himalayas.app/companies/rezifi/jobs/fresher-ai-developer?utm_source=api"
     },
     {
+      "id": "himalayas:https://himalayas.app/companies/wonderbotz/jobs/senior-ai-engineer-generative-ai-agentic-systems",
+      "title": "Senior AI Engineer (Generative AI & Agentic Systems)",
+      "company": "WonderBotz",
+      "location": "India",
+      "category": "Data Science · AI-Engineer · Generative-AI-Engineer · LLM-Engineer · Agentic-AI-Developer",
+      "tags": [
+        "Data Science",
+        "AI-Engineer",
+        "Generative-AI-Engineer",
+        "LLM-Engineer",
+        "Agentic-AI-Developer"
+      ],
+      "description": "Developer Role and Responsibilities : In this role, you will design, build, and deploy production-grade Generative AI and Agentic AI solutions that automate complex business processes and augment enterprise workflows.",
+      "publishedAt": 1797716773000,
+      "expiresAt": 1802900773000,
+      "salary": "",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/wonderbotz/jobs/senior-ai-engineer-generative-ai-agentic-systems?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/srijan-technologies/jobs/technical-lead-data-engineer-data-ai",
+      "title": "Technical Lead - Data Engineer (Data&AI)",
+      "company": "Srijan Technologies",
+      "location": "India",
+      "category": "Data Science · Data-Engineer · Data-Engineering · Data-Architecture · Data-Platform-Engineering · ETL-ELT-Development",
+      "tags": [
+        "Data Science",
+        "Data-Engineer",
+        "Data-Engineering",
+        "Data-Architecture",
+        "Data-Platform-Engineering",
+        "ETL-ELT-Development"
+      ],
+      "description": "Lead Data Engineer Overview We are looking for a Lead Data Engineer who combines hands-on multi-platform expertise with strong leadership in data architecture, pipelines, and CI/CD.",
+      "publishedAt": 1797716309000,
+      "expiresAt": 1802900308000,
+      "salary": "",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/srijan-technologies/jobs/technical-lead-data-engineer-data-ai?utm_source=api"
+    },
+    {
       "id": "himalayas:https://himalayas.app/companies/avery-dennison/jobs/pricing-manager",
       "title": "Pricing Manager",
       "company": "Avery Dennison",
@@ -704,29 +780,6 @@
       "source": "Himalayas",
       "sourceHome": "https://himalayas.app/",
       "applyUrl": "https://himalayas.app/companies/avery-dennison/jobs/pricing-manager?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/perceptive/jobs/senior-data-analytics-analyst-powerbi",
-      "title": "Senior Data & Analytics Analyst (PowerBI)",
-      "company": "Perceptive",
-      "location": "India",
-      "category": "Data Science · Data-Analyst · Business-Intelligence-Analyst · Power-BI-Analyst · Analytics-Engineer · Reporting-Analyst",
-      "tags": [
-        "Data Science",
-        "Data-Analyst",
-        "Business-Intelligence-Analyst",
-        "Power-BI-Analyst",
-        "Analytics-Engineer",
-        "Reporting-Analyst"
-      ],
-      "description": "About Perceptive We’re on a mission to change the future of clinical research.",
-      "publishedAt": 1797697641000,
-      "expiresAt": 1802881641000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/perceptive/jobs/senior-data-analytics-analyst-powerbi?utm_source=api"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/ge-vernova/jobs/principal-ai-ml-architect",
@@ -1297,60 +1350,6 @@
       "source": "Himalayas",
       "sourceHome": "https://himalayas.app/",
       "applyUrl": "https://himalayas.app/companies/scopic/jobs/remote-machine-learning-engineer?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/ensemble-health-partners/jobs/lead-scientist-artificial-intelligence-research",
-      "title": "Lead Scientist, Artificial Intelligence Research",
-      "company": "Ensemble Health Partners",
-      "location": "India",
-      "category": "Data Science · Applied-AI-Engineer · AI-Research-Engineer · Machine-Learning-Engineer · Applied-Scientist · AI-Engineer",
-      "tags": [
-        "Data Science",
-        "Applied-AI-Engineer",
-        "AI-Research-Engineer",
-        "Machine-Learning-Engineer",
-        "Applied-Scientist",
-        "AI-Engineer"
-      ],
-      "description": "Thank you for considering a career at Ensemble Health Partners India!",
-      "publishedAt": 1797482557000,
-      "expiresAt": 1802666556000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/ensemble-health-partners/jobs/lead-scientist-artificial-intelligence-research?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/webindia-inc/jobs/google-ads-specialist",
-      "title": "Google Ads Specialist",
-      "company": "WebIndia Inc.",
-      "location": "Worldwide",
-      "category": "Marketing · Growth · Google-Ads-Strategist · PPC-Specialist · Digital-Advertising-Specialist · Paid-Media-Specialist · SEO-SEM-Analyst · Digital-Marketing-Specialist · Google-Ads-Specialist · Google-Ads-Expert · Paid-Ads-Specialist · Digital-Ads-Specialist · Paid-Advertising-Specialist · Paid-Search-Specialist",
-      "tags": [
-        "Marketing",
-        "Growth",
-        "Google-Ads-Strategist",
-        "PPC-Specialist",
-        "Digital-Advertising-Specialist",
-        "Paid-Media-Specialist",
-        "SEO-SEM-Analyst",
-        "Digital-Marketing-Specialist",
-        "Google-Ads-Specialist",
-        "Google-Ads-Expert",
-        "Paid-Ads-Specialist",
-        "Digital-Ads-Specialist",
-        "Paid-Advertising-Specialist",
-        "Paid-Search-Specialist"
-      ],
-      "description": "Role Overview We are looking for a Google Ads Specialist with 1 to 3 years of hands-on experience managing Google Ads accounts.",
-      "publishedAt": 1797467901000,
-      "expiresAt": 1799911740000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/webindia-inc/jobs/google-ads-specialist?utm_source=api"
     }
   ]
 }
