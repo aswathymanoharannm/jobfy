@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-24T05:23:22.931Z",
+  "fetchedAt": "2026-12-24T13:28:48.595Z",
   "sources": [
     "Himalayas",
     "Jobicy",
@@ -8,6 +8,192 @@
   ],
   "failedSources": [],
   "jobs": [
+    {
+      "id": "himalayas:https://himalayas.app/companies/webengage/jobs/growth-associate-mar-tech",
+      "title": "Growth Associate, Mar-tech",
+      "company": "WebEngage",
+      "location": "India",
+      "category": "Customer Service · Marketing · Growth-Associate · Customer-Success-Manager · Marketing-Technology-Consultant · Marketing-Analytics-Specialist · Marketing-Automation-Specialist",
+      "tags": [
+        "Customer Service",
+        "Marketing",
+        "Growth-Associate",
+        "Customer-Success-Manager",
+        "Marketing-Technology-Consultant",
+        "Marketing-Analytics-Specialist",
+        "Marketing-Automation-Specialist"
+      ],
+      "description": "About the role The role focuses on managing customer success in the context of marketing technology (Martech) and delivering value through consulting services.",
+      "publishedAt": 1798115842000,
+      "expiresAt": 1803299841000,
+      "salary": "",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/webengage/jobs/growth-associate-mar-tech?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/webengage/jobs/data-engineer",
+      "title": "Data Engineer",
+      "company": "WebEngage",
+      "location": "India",
+      "category": "Data Science · Developer · Data-Engineer · Data-Pipeline-Engineer · ETL-Developer · Analytics-Engineer · Data-Warehouse-Engineer",
+      "tags": [
+        "Data Science",
+        "Developer",
+        "Data-Engineer",
+        "Data-Pipeline-Engineer",
+        "ETL-Developer",
+        "Analytics-Engineer",
+        "Data-Warehouse-Engineer"
+      ],
+      "description": "About WebEngage: WebEngage is an enterprise-grade customer engagement and retention platform that helps global brands across industries such as e-commerce, fintech, travel, edtech, gaming, media, and consumer apps.",
+      "publishedAt": 1798115839000,
+      "expiresAt": 1803299838000,
+      "salary": "",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/webengage/jobs/data-engineer?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/wadhwani-ai/jobs/associate-machine-learning-scientist",
+      "title": "Associate Machine Learning Scientist",
+      "company": "Wadhwani AI",
+      "location": "India",
+      "category": "Data Science · Machine-Learning-Scientist · Data-Scientist · AI-Research-Scientist · Speech-Scientist · Applied-AI-Specialist",
+      "tags": [
+        "Data Science",
+        "Machine-Learning-Scientist",
+        "Data-Scientist",
+        "AI-Research-Scientist",
+        "Speech-Scientist",
+        "Applied-AI-Specialist"
+      ],
+      "description": "SUMMARY An Associate Machine Learning (ML) Scientist at Wadhwani AI will build scientifically rigorous and robustly evaluated AI solutions that will be deployed in order to bring AI to the benefit of underserved billions across the developing world.",
+      "publishedAt": 1798115837000,
+      "expiresAt": 1803299837000,
+      "salary": "",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/wadhwani-ai/jobs/associate-machine-learning-scientist?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/wadhwani-ai/jobs/machine-learning-scientist-asr",
+      "title": "Machine Learning Scientist (ASR)",
+      "company": "Wadhwani AI",
+      "location": "India",
+      "category": "Data Science · Machine-Learning-Scientist · Research-Scientist · Applied-AI-Researcher · Speech-Scientist · Data-Scientist · Machine-Learning-Research-Scientist · Applied-Machine-Learning-Scientist",
+      "tags": [
+        "Data Science",
+        "Machine-Learning-Scientist",
+        "Research-Scientist",
+        "Applied-AI-Researcher",
+        "Speech-Scientist",
+        "Data-Scientist",
+        "Machine-Learning-Research-Scientist",
+        "Applied-Machine-Learning-Scientist"
+      ],
+      "description": "SUMMARY We are looking for a Machine Learning Scientist who is passionate about applying AI and ML to solve high-impact societal challenges.",
+      "publishedAt": 1798115836000,
+      "expiresAt": 1803299835000,
+      "salary": "",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/wadhwani-ai/jobs/machine-learning-scientist-asr?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/volga-partners/jobs/ai-evaluator-senior-music-producers-audio-engineers-7-yrs-asia-49532324",
+      "title": "AI Evaluator - Senior Music Producers & Audio Engineers (7+ Yrs) | Asia",
+      "company": "Volga Partners",
+      "location": "American Samoa, Australia, Bangladesh, Bhutan, British Indian Ocean Territory, Brunei Darussalam, Cambodia, China, Christmas Island, Cocos (Keeling) Islands, Fiji, French Polynesia, Guam, Hong Kong, India, Indonesia, Japan, Kiribati, Lao People's Democratic Republic, Macao, Malaysia, Maldives, Marshall Islands, Micronesia, Federated States of, Mongolia, Myanmar, Nauru, Nepal, New Caledonia, New Zealand, Niue, Norfolk Island, Northern Mariana Islands, Pakistan, Palau, Papua New Guinea, Philippines, Pitcairn, Russian Federation, Samoa, Singapore, Solomon Islands, South Korea, Sri Lanka, Taiwan, Thailand, Timor-Leste, Tokelau, Tonga, Tuvalu, United States Minor Outlying Islands, Vanuatu, Vietnam, Wallis and Futuna",
+      "category": "Data Science · AI-Evaluator · Music-Producer · Audio-Engineer · Sound-Engineer · Audio-Quality-Assurance-Specialist",
+      "tags": [
+        "Data Science",
+        "AI-Evaluator",
+        "Music-Producer",
+        "Audio-Engineer",
+        "Sound-Engineer",
+        "Audio-Quality-Assurance-Specialist"
+      ],
+      "description": "About Volga Partners Volga Partners is a global technology services company supporting artificial intelligence (AI) and machine learning initiatives.",
+      "publishedAt": 1798109166000,
+      "expiresAt": 1803293165000,
+      "salary": "USD 26–30 hourly",
+      "employmentType": "Contractor",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/volga-partners/jobs/ai-evaluator-senior-music-producers-audio-engineers-7-yrs-asia-49532324?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/gigmos/jobs/it-support-associate",
+      "title": "IT Support Associate",
+      "company": "Gigmos",
+      "location": "India",
+      "category": "Customer Service · IT-Support-Associate · IT-Support-Engineer · Service-Desk-Analyst · Technical-Support-Specialist",
+      "tags": [
+        "Customer Service",
+        "IT-Support-Associate",
+        "IT-Support-Engineer",
+        "Service-Desk-Analyst",
+        "Technical-Support-Specialist"
+      ],
+      "description": "Gigmos has successfully disrupted technical customer support in ~5 years of its existence.",
+      "publishedAt": 1798106977000,
+      "expiresAt": 1803290976000,
+      "salary": "",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/gigmos/jobs/it-support-associate?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/capgemini-technology-services/jobs/fbs-data-engineer-sql-and-snowflake",
+      "title": "FBS - Data Engineer - SQL and Snowflake",
+      "company": "Capgemini Technology Services",
+      "location": "India",
+      "category": "Data Science · Data-Engineer · Analytics-Engineer · ETL-Engineer · Data-Platform-Engineer",
+      "tags": [
+        "Data Science",
+        "Data-Engineer",
+        "Analytics-Engineer",
+        "ETL-Engineer",
+        "Data-Platform-Engineer"
+      ],
+      "description": "FBS – Farmers Business Services is part of Farmers operations, with the purpose of building a global approach to identifying, recruiting, hiring, and retaining top talent.",
+      "publishedAt": 1798105012000,
+      "expiresAt": 1803289011000,
+      "salary": "",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/capgemini-technology-services/jobs/fbs-data-engineer-sql-and-snowflake?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/mercor/jobs/audiobook-quality-analyst-ai-trainer",
+      "title": "Audiobook Quality Analyst - AI Trainer",
+      "company": "Mercor",
+      "location": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
+      "category": "Data Science · Audiobook-Quality-Assurance · Audio-Quality-Assurance-Specialist · Language-Quality-Analyst · AI-Data-Quality-Analyst · AI-Training",
+      "tags": [
+        "Data Science",
+        "Audiobook-Quality-Assurance",
+        "Audio-Quality-Assurance-Specialist",
+        "Language-Quality-Analyst",
+        "AI-Data-Quality-Analyst",
+        "AI-Training"
+      ],
+      "description": "About the job Mercor connects elite creative and technical talent with leading AI research labs.",
+      "publishedAt": 1798101429000,
+      "expiresAt": 1803285429000,
+      "salary": "USD 15–20 hourly",
+      "employmentType": "Contractor",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/mercor/jobs/audiobook-quality-analyst-ai-trainer?utm_source=api"
+    },
     {
       "id": "himalayas:https://himalayas.app/companies/ergomedplc/jobs/sage-x3-developer-reporting",
       "title": "Sage X3 developer/Reporting",
@@ -1304,52 +1490,6 @@
       "source": "Himalayas",
       "sourceHome": "https://himalayas.app/",
       "applyUrl": "https://himalayas.app/companies/mashreq/jobs/assistant-vice-president-technology-digital-data-platforms?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/centurylink/jobs/sr-software-dev-consultant-i-india-home-in-560094",
-      "title": "SR SOFTWARE DEV CONSULTANT I-INDIA (HOME, IN, 560094)",
-      "company": "CenturyLink",
-      "location": "India",
-      "category": "Data Science · Software-Development-Consultant · Power-BI-Developer · Business-Intelligence-Developer · Data-Analytics-Consultant",
-      "tags": [
-        "Data Science",
-        "Software-Development-Consultant",
-        "Power-BI-Developer",
-        "Business-Intelligence-Developer",
-        "Data-Analytics-Consultant"
-      ],
-      "description": "The Role Power BI lead Power BI & data storytelling: Design clear, impactful dashboards that translate data into actionable business insights.",
-      "publishedAt": 1797492858000,
-      "expiresAt": 1802676858000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/centurylink/jobs/sr-software-dev-consultant-i-india-home-in-560094?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/scopic/jobs/remote-machine-learning-engineer",
-      "title": "Remote Machine Learning Engineer",
-      "company": "Scopic",
-      "location": "Worldwide",
-      "category": "Data Science · Developer · Machine-Learning-Engineer · AI-Engineer · LLM-Engineer · MLOps-Engineer · Software-Engineer",
-      "tags": [
-        "Data Science",
-        "Developer",
-        "Machine-Learning-Engineer",
-        "AI-Engineer",
-        "LLM-Engineer",
-        "MLOps-Engineer",
-        "Software-Engineer"
-      ],
-      "description": "Category: IT Services Location: Are you a Machine Learning Engineer who builds production AI systems in Python and TypeScript, from LLM-powered agents to custom deep learning models, and ships them on the cloud?",
-      "publishedAt": 1797485106000,
-      "expiresAt": 1802669105000,
-      "salary": "",
-      "employmentType": "Contractor",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/scopic/jobs/remote-machine-learning-engineer?utm_source=api"
     }
   ]
 }
