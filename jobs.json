@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-25T13:18:19.286Z",
+  "fetchedAt": "2026-12-25T22:35:26.603Z",
   "sources": [
     "Himalayas",
     "Jobicy",
@@ -8,6 +8,132 @@
   ],
   "failedSources": [],
   "jobs": [
+    {
+      "id": "himalayas:https://himalayas.app/companies/novatus-global-ltd/jobs/senior-analyst-platform-managed-services",
+      "title": "Senior Analyst, Platform Managed Services ",
+      "company": "Novatus Global Ltd",
+      "location": "India",
+      "category": "Data Science · Legal · Regulatory-Reporting-Analyst · Analyst · Business-Analyst · Compliance-Analyst · Financial-Services-Analyst",
+      "tags": [
+        "Data Science",
+        "Legal",
+        "Regulatory-Reporting-Analyst",
+        "Analyst",
+        "Business-Analyst",
+        "Compliance-Analyst",
+        "Financial-Services-Analyst"
+      ],
+      "description": "Novatus is a Series B scale-up RegTech SaaS provider and boutique advisory practice, enabling financial services firms to solve complex challenges and redefine what’s possible through expert-led technology and consulting.",
+      "publishedAt": 1798217034000,
+      "expiresAt": 1803401033000,
+      "salary": "",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/novatus-global-ltd/jobs/senior-analyst-platform-managed-services?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/mercor/jobs/analytical-evaluator-ai-feedback-ai-trainer",
+      "title": "Analytical Evaluator - AI Feedback - AI Trainer",
+      "company": "Mercor",
+      "location": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
+      "category": "Data Science · Developer · AI-Evaluation-Specialist · AI-Training · AI-Research-Associate · Data-Quality-Analyst · QA-Analyst",
+      "tags": [
+        "Data Science",
+        "Developer",
+        "AI-Evaluation-Specialist",
+        "AI-Training",
+        "AI-Research-Associate",
+        "Data-Quality-Analyst",
+        "QA-Analyst"
+      ],
+      "description": "About the job Mercor connects elite creative and technical talent with leading AI research labs.",
+      "publishedAt": 1798216494000,
+      "expiresAt": 1803400493000,
+      "salary": "USD 70–70 hourly",
+      "employmentType": "Contractor",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/mercor/jobs/analytical-evaluator-ai-feedback-ai-trainer?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/semtech/jobs/sap-systems-analyst-supply-planning",
+      "title": "SAP Systems Analyst, Supply Planning",
+      "company": "Semtech",
+      "location": "India",
+      "category": "SAP-Systems-Analyst · Supply-Chain-Planning-Analyst · SAP-Supply-Chain-Consultant · Sap-Functional-Consultant · Planning-Analyst",
+      "tags": [
+        "SAP-Systems-Analyst",
+        "Supply-Chain-Planning-Analyst",
+        "SAP-Supply-Chain-Consultant",
+        "Sap-Functional-Consultant",
+        "Planning-Analyst"
+      ],
+      "description": "This position is open to candidates based in India, with options for frequent business travel to Malaysia or relocation support.",
+      "publishedAt": 1798215710000,
+      "expiresAt": 1803399709000,
+      "salary": "",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/semtech/jobs/sap-systems-analyst-supply-planning?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/agilent-technologies/jobs/senior-global-compensation-analyst",
+      "title": "Senior Global Compensation Analyst",
+      "company": "Agilent Technologies",
+      "location": "India",
+      "category": "Compensation-Analyst · Total-Rewards-Analyst · Compensation-Manager",
+      "tags": [
+        "Compensation-Analyst",
+        "Total-Rewards-Analyst",
+        "Compensation-Manager"
+      ],
+      "description": "Job Description Ready to shape the future of compensation at a company where your expertise will drive global impact?",
+      "publishedAt": 1798210798000,
+      "expiresAt": 1803394797000,
+      "salary": "USD 1,60,240–3,00,450 annual",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/agilent-technologies/jobs/senior-global-compensation-analyst?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/pfizer/jobs/senior-manager-pricing-decision-owner",
+      "title": "Senior Manager, Pricing-Decision Owner",
+      "company": "Pfizer",
+      "location": "Costa Rica, India",
+      "category": "Pricing-Analytics · Pricing-Optimization-Manager · Data-Science-Manager · Pricing-Strategy-Manager",
+      "tags": [
+        "Pricing-Analytics",
+        "Pricing-Optimization-Manager",
+        "Data-Science-Manager",
+        "Pricing-Strategy-Manager"
+      ],
+      "description": "ROLE SUMMARY The Senior Manager, Pricing-Decision Owner owns the pricing decision: the per-market pricing models and decision rules (corridors, floors, ceilings and guardrails) that produce governed, explainable price recommendations for Global Hospital & Biosimilars (GH&B) tenders across international markets, building on GH&B's integrated-margin pricing approach.",
+      "publishedAt": 1798206237000,
+      "expiresAt": 1803390237000,
+      "salary": "",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/pfizer/jobs/senior-manager-pricing-decision-owner?utm_source=api"
+    },
+    {
+      "id": "jobicy:171516",
+      "title": "MLOps Field Engineer",
+      "company": "Canonical",
+      "location": "APAC,  EMEA,  LATAM,  Canada,  USA",
+      "category": "DevOps & Infrastructure",
+      "tags": [],
+      "description": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT. Our customers include the world's leading public cloud and silicon providers, and industry leaders&hellip;",
+      "publishedAt": 1798201055000,
+      "salary": "",
+      "employmentType": "Full-Time",
+      "source": "Jobicy",
+      "sourceHome": "https://jobicy.com/",
+      "applyUrl": "https://jobicy.com/jobs/171516-mlops-field-engineer"
+    },
     {
       "id": "himalayas:https://himalayas.app/companies/stranger-soccer/jobs/commercial-finance-analyst",
       "title": "Commercial Finance Analyst",
@@ -598,30 +724,6 @@
       "applyUrl": "https://himalayas.app/companies/momentus-technologies-group/jobs/ai-applications-engineer?utm_source=api"
     },
     {
-      "id": "himalayas:https://himalayas.app/companies/webengage/jobs/growth-associate-mar-tech",
-      "title": "Growth Associate, Mar-tech",
-      "company": "WebEngage",
-      "location": "India",
-      "category": "Customer Service · Marketing · Growth-Associate · Customer-Success-Manager · Marketing-Technology-Consultant · Marketing-Analytics-Specialist · Marketing-Automation-Specialist",
-      "tags": [
-        "Customer Service",
-        "Marketing",
-        "Growth-Associate",
-        "Customer-Success-Manager",
-        "Marketing-Technology-Consultant",
-        "Marketing-Analytics-Specialist",
-        "Marketing-Automation-Specialist"
-      ],
-      "description": "About the role The role focuses on managing customer success in the context of marketing technology (Martech) and delivering value through consulting services.",
-      "publishedAt": 1798115842000,
-      "expiresAt": 1803299841000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/webengage/jobs/growth-associate-mar-tech?utm_source=api"
-    },
-    {
       "id": "himalayas:https://himalayas.app/companies/wadhwani-ai/jobs/associate-machine-learning-scientist",
       "title": "Associate Machine Learning Scientist",
       "company": "Wadhwani AI",
@@ -643,31 +745,6 @@
       "source": "Himalayas",
       "sourceHome": "https://himalayas.app/",
       "applyUrl": "https://himalayas.app/companies/wadhwani-ai/jobs/associate-machine-learning-scientist?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/wadhwani-ai/jobs/machine-learning-scientist-asr",
-      "title": "Machine Learning Scientist (ASR)",
-      "company": "Wadhwani AI",
-      "location": "India",
-      "category": "Data Science · Machine-Learning-Scientist · Research-Scientist · Applied-AI-Researcher · Speech-Scientist · Data-Scientist · Machine-Learning-Research-Scientist · Applied-Machine-Learning-Scientist",
-      "tags": [
-        "Data Science",
-        "Machine-Learning-Scientist",
-        "Research-Scientist",
-        "Applied-AI-Researcher",
-        "Speech-Scientist",
-        "Data-Scientist",
-        "Machine-Learning-Research-Scientist",
-        "Applied-Machine-Learning-Scientist"
-      ],
-      "description": "SUMMARY We are looking for a Machine Learning Scientist who is passionate about applying AI and ML to solve high-impact societal challenges.",
-      "publishedAt": 1798115836000,
-      "expiresAt": 1803299835000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/wadhwani-ai/jobs/machine-learning-scientist-asr?utm_source=api"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/volga-partners/jobs/ai-evaluator-senior-music-producers-audio-engineers-7-yrs-asia-49532324",
@@ -1623,170 +1700,6 @@
       "source": "Himalayas",
       "sourceHome": "https://himalayas.app/",
       "applyUrl": "https://himalayas.app/companies/aqilea/jobs/ai-driven-creative-engineer?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/centurylink/jobs/revenue-assurance-analyst-ii-india-home-in-560094",
-      "title": "REVENUE ASSURANCE ANALYST II-INDIA (HOME, IN, 560094)",
-      "company": "CenturyLink",
-      "location": "India",
-      "category": "Finance · Data Science · Revenue-Assurance-Specialist · Revenue-Analyst · Financial-Analyst · Internal-Auditor · Business-Analyst",
-      "tags": [
-        "Finance",
-        "Data Science",
-        "Revenue-Assurance-Specialist",
-        "Revenue-Analyst",
-        "Financial-Analyst",
-        "Internal-Auditor",
-        "Business-Analyst"
-      ],
-      "description": "Lumen is the trusted network for the AI‑powered world, connecting people, data, and applications through our expansive fiber network and connected ecosystem.",
-      "publishedAt": 1797630182000,
-      "expiresAt": 1802814182000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/centurylink/jobs/revenue-assurance-analyst-ii-india-home-in-560094?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/wansom-ai/jobs/ai-engineer-llm-applications",
-      "title": "AI Engineer (LLM Applications)",
-      "company": "Wansom AI",
-      "location": "Worldwide",
-      "category": "Data Science · AI-LLM-Engineer · LLM-Applications-Engineer · AI-LLM-Software-Engineer · LLM-Engineer · AI-LLM-Research-Engineer · LLM-Applications-Engineering · AI-Applications-Engineer · AI-Application-Engineer · AI-Engineer · Applied-AI-Engineer",
-      "tags": [
-        "Data Science",
-        "AI-LLM-Engineer",
-        "LLM-Applications-Engineer",
-        "AI-LLM-Software-Engineer",
-        "LLM-Engineer",
-        "AI-LLM-Research-Engineer",
-        "LLM-Applications-Engineering",
-        "AI-Applications-Engineer",
-        "AI-Application-Engineer",
-        "AI-Engineer",
-        "Applied-AI-Engineer"
-      ],
-      "description": "Build and evaluate the retrieval, drafting, and summarization systems behind Wansom AI’s legal research and Briefly’s automated court and regulatory coverage.",
-      "publishedAt": 1797630061000,
-      "expiresAt": 1800222061000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/wansom-ai/jobs/ai-engineer-llm-applications?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/nttdata/jobs/genai-architect-remote-ka-in",
-      "title": "GenAI Architect (Remote, KA, IN)",
-      "company": "NTT DATA",
-      "location": "India",
-      "category": "Data Science · AI-Architect · Generative-AI-Engineer · Machine-Learning-Architect · AI-ML-Solutions-Architect · AI-Architect-Lead-Advisor",
-      "tags": [
-        "Data Science",
-        "AI-Architect",
-        "Generative-AI-Engineer",
-        "Machine-Learning-Architect",
-        "AI-ML-Solutions-Architect",
-        "AI-Architect-Lead-Advisor"
-      ],
-      "description": "Req ID: 388867 NTT DATA strives to hire exceptional, innovative and passionate individuals who want to grow with us.",
-      "publishedAt": 1797617472000,
-      "expiresAt": 1802801470000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/nttdata/jobs/genai-architect-remote-ka-in?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/nttdata/jobs/genai-dev-lead-remote-ka-in",
-      "title": "GenAI Dev Lead (Remote, KA, IN)",
-      "company": "NTT DATA",
-      "location": "India",
-      "category": "Data Science · AI-Engineer · Machine-Learning-Engineer · Generative-AI-Engineer · GenAI-Lead · AI-Solutions-Lead",
-      "tags": [
-        "Data Science",
-        "AI-Engineer",
-        "Machine-Learning-Engineer",
-        "Generative-AI-Engineer",
-        "GenAI-Lead",
-        "AI-Solutions-Lead"
-      ],
-      "description": "Req ID: 388862 NTT DATA strives to hire exceptional, innovative and passionate individuals who want to grow with us.",
-      "publishedAt": 1797616990000,
-      "expiresAt": 1802800989000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/nttdata/jobs/genai-dev-lead-remote-ka-in?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/trusted-media-brands/jobs/director-data-science-ai-1119236679",
-      "title": "Director, Data Science & AI",
-      "company": "Trusted Media Brands",
-      "location": "India",
-      "category": "Data-Science-Leadership · AI-Leadership · Machine-Learning-Engineering · Cloud-Data-Science · Director-Of-Data-Science",
-      "tags": [
-        "Data-Science-Leadership",
-        "AI-Leadership",
-        "Machine-Learning-Engineering",
-        "Cloud-Data-Science",
-        "Director-Of-Data-Science"
-      ],
-      "description": "About Us: TMB is the community-driven entertainment company engaging more than 250 million consumers worldwide across streaming TV, social media, web, and print.",
-      "publishedAt": 1797603878000,
-      "expiresAt": 1802787878000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/trusted-media-brands/jobs/director-data-science-ai-1119236679?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/moneygram/jobs/india-foreign-exchange-specialist-strategic-pricing",
-      "title": "India - Foreign Exchange Specialist - Strategic Pricing",
-      "company": "MoneyGram",
-      "location": "India",
-      "category": "Finance · Exchange-Specialist · FX-Pricing-Analyst · Pricing-Analyst · Financial-Analyst · Treasury-Analyst",
-      "tags": [
-        "Finance",
-        "Exchange-Specialist",
-        "FX-Pricing-Analyst",
-        "Pricing-Analyst",
-        "Financial-Analyst",
-        "Treasury-Analyst"
-      ],
-      "description": "About the role: The FX Specialist is responsible for providing day to day active management of MG markets globally in adjusting our market position in line with competition and from internal data.",
-      "publishedAt": 1797601757000,
-      "expiresAt": 1802785757000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/moneygram/jobs/india-foreign-exchange-specialist-strategic-pricing?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/200510503z-thermo-fisher-scientific-pte-ltd/jobs/sr-programmer-analyst",
-      "title": "Sr Programmer Analyst",
-      "company": "200510503Z Thermo Fisher Scientific Pte. Ltd.",
-      "location": "India",
-      "category": "Programmer-Analyst · Clinical-Programmer · Statistical-Programmer · Bioinformatics-Programmer",
-      "tags": [
-        "Programmer-Analyst",
-        "Clinical-Programmer",
-        "Statistical-Programmer",
-        "Bioinformatics-Programmer"
-      ],
-      "description": "Work Schedule Second Shift (Afternoons) Environmental Conditions Office Job Description Join Us as a Sr Programmer Analyst – Make an Impact at the Forefront of Innovation We have successfully supported the top 50 pharmaceutical companies and more than 750 biotechs, spanning 2,700 clinical trials across 100+ countries in the last 5 years.",
-      "publishedAt": 1797601631000,
-      "expiresAt": 1802785630000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/200510503z-thermo-fisher-scientific-pte-ltd/jobs/sr-programmer-analyst?utm_source=api"
     }
   ]
 }
