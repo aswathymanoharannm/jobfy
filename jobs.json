@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-26T05:04:37.476Z",
+  "fetchedAt": "2026-12-26T12:38:27.657Z",
   "sources": [
     "Himalayas",
     "Jobicy",
@@ -8,6 +8,53 @@
   ],
   "failedSources": [],
   "jobs": [
+    {
+      "id": "himalayas:https://himalayas.app/companies/webengage/jobs/growth-associate-mar-tech",
+      "title": "Growth Associate, Mar-tech",
+      "company": "WebEngage",
+      "location": "India",
+      "category": "Customer Service · Marketing · Growth-Associate · Customer-Success-Manager · Marketing-Technology-Consultant · Marketing-Analytics-Specialist · Marketing-Automation-Specialist",
+      "tags": [
+        "Customer Service",
+        "Marketing",
+        "Growth-Associate",
+        "Customer-Success-Manager",
+        "Marketing-Technology-Consultant",
+        "Marketing-Analytics-Specialist",
+        "Marketing-Automation-Specialist"
+      ],
+      "description": "About the role The role focuses on managing customer success in the context of marketing technology (Martech) and delivering value through consulting services.",
+      "publishedAt": 1798285058000,
+      "expiresAt": 1803469058000,
+      "salary": "",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/webengage/jobs/growth-associate-mar-tech?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/searadar/jobs/data-analyst",
+      "title": "Data analyst",
+      "company": "SEARADAR",
+      "location": "Worldwide",
+      "category": "Data Science · Product · Data-Analyst · Business-Intelligence-Analyst · Product-Analyst · Analytics-Engineer",
+      "tags": [
+        "Data Science",
+        "Product",
+        "Data-Analyst",
+        "Business-Intelligence-Analyst",
+        "Product-Analyst",
+        "Analytics-Engineer"
+      ],
+      "description": "Tasks: • Research customer data and develop specific business recommendations • Develop analytical tools for clients, such as dashboards, calculators, etc.",
+      "publishedAt": 1798245212000,
+      "expiresAt": 1803429211000,
+      "salary": "",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/searadar/jobs/data-analyst?utm_source=api"
+    },
     {
       "id": "himalayas:https://himalayas.app/companies/novatus-global-ltd/jobs/senior-analyst-platform-managed-services",
       "title": "Senior Analyst, Platform Managed Services ",
@@ -604,6 +651,28 @@
       "applyUrl": "https://himalayas.app/companies/g2i-inc/jobs/software-engineer-chemistry-and-materials-science-ai-task-creation?utm_source=api"
     },
     {
+      "id": "himalayas:https://himalayas.app/companies/lingaro/jobs/data-scientist-time-series-and-forecasting",
+      "title": "Data Scientist - Time series and forecasting",
+      "company": "Lingaro",
+      "location": "India",
+      "category": "Data Science · Data-Scientist · Machine-Learning-Scientist · Forecasting-Scientist · Data-Analyst",
+      "tags": [
+        "Data Science",
+        "Data-Scientist",
+        "Machine-Learning-Scientist",
+        "Forecasting-Scientist",
+        "Data-Analyst"
+      ],
+      "description": "Data Scientist India, Remote Growth through diversity, equity, and inclusion.",
+      "publishedAt": 1798148983000,
+      "expiresAt": 1803332982000,
+      "salary": "",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/lingaro/jobs/data-scientist-time-series-and-forecasting?utm_source=api"
+    },
+    {
       "id": "himalayas:https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-portuguese",
       "title": "AI Safety Evaluator – Portuguese",
       "company": "Deccan AI",
@@ -677,6 +746,35 @@
       "source": "Himalayas",
       "sourceHome": "https://himalayas.app/",
       "applyUrl": "https://himalayas.app/companies/birg/jobs/ai-builder-in-residence-rthmc-contractor?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/lukka/jobs/blockchain-data-analyst-researcher",
+      "title": "Blockchain Data Analyst & Researcher",
+      "company": "Lukka",
+      "location": "India",
+      "category": "Data Science · Blockchain-Data-Analyst · Blockchain-Researcher · Data-Analyst · Data-Engineer · Data-Science · Blockchain-Research-Analyst · Blockchain-Analytics-Specialist · Blockchain-Data-Scientist · Cryptocurrency-Data-Analyst · Blockchain-Analyst · Crypto-Research-Analyst",
+      "tags": [
+        "Data Science",
+        "Blockchain-Data-Analyst",
+        "Blockchain-Researcher",
+        "Data-Analyst",
+        "Data-Engineer",
+        "Data-Science",
+        "Blockchain-Research-Analyst",
+        "Blockchain-Analytics-Specialist",
+        "Blockchain-Data-Scientist",
+        "Cryptocurrency-Data-Analyst",
+        "Blockchain-Analyst",
+        "Crypto-Research-Analyst"
+      ],
+      "description": "Why This Role As a Blockchain Data Analyst & Researcher, you will be a pivotal force in our data intelligence efforts, serving primarily as a blockchain data protocol researcher.",
+      "publishedAt": 1798140822000,
+      "expiresAt": 1800638861000,
+      "salary": "",
+      "employmentType": "Contractor",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/lukka/jobs/blockchain-data-analyst-researcher?utm_source=api"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/mercor/jobs/audio-engineer-fully-remote-ai-trainer",
@@ -812,6 +910,33 @@
       "source": "Himalayas",
       "sourceHome": "https://himalayas.app/",
       "applyUrl": "https://himalayas.app/companies/mercor/jobs/audiobook-quality-analyst-ai-trainer?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/rancho-biosciences/jobs/pathology-research-scientist-contract",
+      "title": "Pathology Research Scientist (contract)",
+      "company": "Rancho BioSciences",
+      "location": "Albania, American Samoa, Andorra, Australia, Austria, Bangladesh, Belarus, Belgium, Bhutan, Bosnia and Herzegovina, British Indian Ocean Territory, Brunei Darussalam, Bulgaria, Cambodia, China, Christmas Island, Cocos (Keeling) Islands, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Fiji, Finland, France, French Polynesia, Germany, Gibraltar, Greece, Guam, Guernsey, Holy See (Vatican City State), Hong Kong, Hungary, Iceland, India, Indonesia, Ireland, Isle of Man, Italy, Japan, Jersey, Kiribati, Kosovo, Lao People's Democratic Republic, Latvia, Liechtenstein, Lithuania, Luxembourg, Macao, Malaysia, Maldives, Malta, Marshall Islands, Micronesia, Federated States of, Moldova, Monaco, Mongolia, Montenegro, Myanmar, Nauru, Nepal, Netherlands, New Caledonia, New Zealand, Niue, Norfolk Island, North Macedonia, Northern Mariana Islands, Norway, Pakistan, Palau, Papua New Guinea, Philippines, Pitcairn, Poland, Portugal, Romania, Russian Federation, Samoa, San Marino, Serbia, Singapore, Slovakia, Slovenia, Solomon Islands, South Korea, Spain, Sri Lanka, Svalbard and Jan Mayen, Sweden, Switzerland, Taiwan, Thailand, Timor-Leste, Tokelau, Tonga, Tuvalu, Ukraine, United Kingdom, United States, United States Minor Outlying Islands, Vanuatu, Vietnam, Wallis and Futuna, Åland Islands",
+      "category": "Data Science · Computational-Pathology · Pathology-Researcher · Biomarker-Discovery · Digital-Pathology · Translational-Research · Data-Harmonization-and-Knowledge-Mining · Research-Scientist-Biology · Biology-Research-Scientist · Research-Scientist",
+      "tags": [
+        "Data Science",
+        "Computational-Pathology",
+        "Pathology-Researcher",
+        "Biomarker-Discovery",
+        "Digital-Pathology",
+        "Translational-Research",
+        "Data-Harmonization-and-Knowledge-Mining",
+        "Research-Scientist-Biology",
+        "Biology-Research-Scientist",
+        "Research-Scientist"
+      ],
+      "description": "About Rancho BioSciences, LLC Rancho BioSciences is a San Diego–based provider of biomedical data curation and data science services for pharma and biotech, spanning drug discovery through translational research.",
+      "publishedAt": 1798054223000,
+      "expiresAt": 1798687868000,
+      "salary": "",
+      "employmentType": "Contractor",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/rancho-biosciences/jobs/pathology-research-scientist-contract?utm_source=api"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/ergomedplc/jobs/sage-x3-developer-reporting",
@@ -1356,28 +1481,6 @@
       "applyUrl": "https://himalayas.app/companies/tether-operations-limited/jobs/ai-researcher-100-remote-worldwide?utm_source=api"
     },
     {
-      "id": "himalayas:https://himalayas.app/companies/cytel/jobs/principal-data-scientist",
-      "title": "Principal Data Scientist",
-      "company": "Cytel",
-      "location": "India",
-      "category": "Data Science · Data-Scientist · Machine-Learning-Engineer · Clinical-Data-Scientist · Data-Scientist-(Director-Level)",
-      "tags": [
-        "Data Science",
-        "Data-Scientist",
-        "Machine-Learning-Engineer",
-        "Clinical-Data-Scientist",
-        "Data-Scientist-(Director-Level)"
-      ],
-      "description": "Who Are You?  An experienced Data scientist, ML engineer or computational scientist specializing in signal processing, ML, and clinical data science to support clinical studies and health research.",
-      "publishedAt": 1797750427000,
-      "expiresAt": 1802934427000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/cytel/jobs/principal-data-scientist?utm_source=api"
-    },
-    {
       "id": "himalayas:https://himalayas.app/companies/sai-group-ltd/jobs/ai-engineer-computer-vision",
       "title": "AI Engineer (Computer Vision)",
       "company": "SAI Group Ltd",
@@ -1630,30 +1733,6 @@
       "source": "Himalayas",
       "sourceHome": "https://himalayas.app/",
       "applyUrl": "https://himalayas.app/companies/global-abb/jobs/automation-analytics-solutions-architect?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/cruciallogics/jobs/hypercare-consultant-microsoft-defender-for-endpoint",
-      "title": "HyperCare Consultant - Microsoft Defender for Endpoint",
-      "company": "CrucialLogics",
-      "location": "India",
-      "category": "Operations · Developer · IT-Support-Specialist · Technical-Support-Engineer · Desktop-Support-Technician · Systems-Administrator · Security-Support-Analyst",
-      "tags": [
-        "Operations",
-        "Developer",
-        "IT-Support-Specialist",
-        "Technical-Support-Engineer",
-        "Desktop-Support-Technician",
-        "Systems-Administrator",
-        "Security-Support-Analyst"
-      ],
-      "description": "About CrucialLogics Inc.  We secure businesses using native Microsoft technologies you already own.",
-      "publishedAt": 1797658562000,
-      "expiresAt": 1802842561000,
-      "salary": "",
-      "employmentType": "Contractor",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/cruciallogics/jobs/hypercare-consultant-microsoft-defender-for-endpoint?utm_source=api"
     }
   ]
 }
