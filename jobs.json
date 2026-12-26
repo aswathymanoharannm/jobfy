@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-26T12:38:27.657Z",
+  "fetchedAt": "2026-12-26T21:30:59.726Z",
   "sources": [
     "Himalayas",
     "Jobicy",
@@ -31,6 +31,53 @@
       "source": "Himalayas",
       "sourceHome": "https://himalayas.app/",
       "applyUrl": "https://himalayas.app/companies/webengage/jobs/growth-associate-mar-tech?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/wadhwani-ai/jobs/associate-machine-learning-scientist",
+      "title": "Associate Machine Learning Scientist",
+      "company": "Wadhwani AI",
+      "location": "India",
+      "category": "Data Science · Machine-Learning-Scientist · Data-Scientist · AI-Research-Scientist · Speech-Scientist · Applied-AI-Specialist",
+      "tags": [
+        "Data Science",
+        "Machine-Learning-Scientist",
+        "Data-Scientist",
+        "AI-Research-Scientist",
+        "Speech-Scientist",
+        "Applied-AI-Specialist"
+      ],
+      "description": "SUMMARY An Associate Machine Learning (ML) Scientist at Wadhwani AI will build scientifically rigorous and robustly evaluated AI solutions that will be deployed in order to bring AI to the benefit of underserved billions across the developing world.",
+      "publishedAt": 1798285056000,
+      "expiresAt": 1803469056000,
+      "salary": "",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/wadhwani-ai/jobs/associate-machine-learning-scientist?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/mercor/jobs/bilingual-analyst-punjabi-expert-9371502324",
+      "title": "Bilingual Analyst - Punjabi Expert",
+      "company": "Mercor",
+      "location": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
+      "category": "Data Science · Developer · Data-Annotator · AI-Data-Annotator · AI-Evaluation-Specialist · QA-Analyst · Bilingual-Analyst",
+      "tags": [
+        "Data Science",
+        "Developer",
+        "Data-Annotator",
+        "AI-Data-Annotator",
+        "AI-Evaluation-Specialist",
+        "QA-Analyst",
+        "Bilingual-Analyst"
+      ],
+      "description": "About the job Mercor connects elite creative and technical talent with leading AI research labs.",
+      "publishedAt": 1798268090000,
+      "expiresAt": 1803452089000,
+      "salary": "USD 15–20 hourly",
+      "employmentType": "Contractor",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/mercor/jobs/bilingual-analyst-punjabi-expert-9371502324?utm_source=api"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/searadar/jobs/data-analyst",
@@ -1481,6 +1528,28 @@
       "applyUrl": "https://himalayas.app/companies/tether-operations-limited/jobs/ai-researcher-100-remote-worldwide?utm_source=api"
     },
     {
+      "id": "himalayas:https://himalayas.app/companies/cytel/jobs/principal-data-scientist",
+      "title": "Principal Data Scientist",
+      "company": "Cytel",
+      "location": "India",
+      "category": "Data Science · Data-Scientist · Machine-Learning-Engineer · Clinical-Data-Scientist · Data-Scientist-(Director-Level)",
+      "tags": [
+        "Data Science",
+        "Data-Scientist",
+        "Machine-Learning-Engineer",
+        "Clinical-Data-Scientist",
+        "Data-Scientist-(Director-Level)"
+      ],
+      "description": "Who Are You?  An experienced Data scientist, ML engineer or computational scientist specializing in signal processing, ML, and clinical data science to support clinical studies and health research.",
+      "publishedAt": 1797750427000,
+      "expiresAt": 1802934427000,
+      "salary": "",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/cytel/jobs/principal-data-scientist?utm_source=api"
+    },
+    {
       "id": "himalayas:https://himalayas.app/companies/sai-group-ltd/jobs/ai-engineer-computer-vision",
       "title": "AI Engineer (Computer Vision)",
       "company": "SAI Group Ltd",
@@ -1644,95 +1713,6 @@
       "source": "Himalayas",
       "sourceHome": "https://himalayas.app/",
       "applyUrl": "https://himalayas.app/companies/srijan-technologies/jobs/technical-lead-data-engineer-data-ai?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/avery-dennison/jobs/pricing-manager",
-      "title": "Pricing Manager",
-      "company": "Avery Dennison",
-      "location": "India",
-      "category": "Pricing-Manager · Pricing-Analyst · Pricing-Strategy-Manager · Commercial-Finance-Manager · Revenue-Management-Analyst",
-      "tags": [
-        "Pricing-Manager",
-        "Pricing-Analyst",
-        "Pricing-Strategy-Manager",
-        "Commercial-Finance-Manager",
-        "Revenue-Management-Analyst"
-      ],
-      "description": "Position Overview The Pricing Analyst plays a critical role in driving strategic pricing execution, margin optimization, governance, and pricing automation across the Avery Dennison Apparel Solutions Group.",
-      "publishedAt": 1797698757000,
-      "expiresAt": 1802882757000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/avery-dennison/jobs/pricing-manager?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/ge-vernova/jobs/principal-ai-ml-architect",
-      "title": "Principal AI/ML Architect",
-      "company": "GE Vernova",
-      "location": "India, Spain, United Kingdom, United States",
-      "category": "Data Science · AI-ML-Architect · Machine-Learning-Engineer · MLOps-Engineer · Generative-AI-Engineer",
-      "tags": [
-        "Data Science",
-        "AI-ML-Architect",
-        "Machine-Learning-Engineer",
-        "MLOps-Engineer",
-        "Generative-AI-Engineer"
-      ],
-      "description": "Job Description Summary The Principal Engineer - AI/ML Engineering is the technical authority for the machine learning and generative AI side of every solution the Electrification AI Center of Excellence (CoE) delivers.",
-      "publishedAt": 1797694901000,
-      "expiresAt": 1802878901000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/ge-vernova/jobs/principal-ai-ml-architect?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/moneygram/jobs/foreign-exchange-specialist",
-      "title": "Foreign Exchange Specialist",
-      "company": "MoneyGram",
-      "location": "India",
-      "category": "Exchange-Specialist · Forex-Trader · Financial-Market-Analyst · Pricing-Analyst",
-      "tags": [
-        "Exchange-Specialist",
-        "Forex-Trader",
-        "Financial-Market-Analyst",
-        "Pricing-Analyst"
-      ],
-      "description": "About the role: The FX Specialist is responsible for providing day to day active management of MG markets globally in adjusting our market position in line with competition and from internal data.",
-      "publishedAt": 1797691795000,
-      "expiresAt": 1802875794000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/moneygram/jobs/foreign-exchange-specialist?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/global-abb/jobs/automation-analytics-solutions-architect",
-      "title": "Automation Analytics Solutions Architect",
-      "company": "ABB",
-      "location": "Czechia, India, Poland",
-      "category": "Developer · Data Science · Solutions-Architect · Data-Solutions-Architect · Data-Architect · Analytics-Engineer · Business-Intelligence-Developer",
-      "tags": [
-        "Developer",
-        "Data Science",
-        "Solutions-Architect",
-        "Data-Solutions-Architect",
-        "Data-Architect",
-        "Analytics-Engineer",
-        "Business-Intelligence-Developer"
-      ],
-      "description": "At ABB, we help industries run leaner and cleaner—and every person here makes that happen.",
-      "publishedAt": 1797691348000,
-      "expiresAt": 1802875347000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/global-abb/jobs/automation-analytics-solutions-architect?utm_source=api"
     }
   ]
 }
