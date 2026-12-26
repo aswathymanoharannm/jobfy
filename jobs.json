@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-25T22:35:26.603Z",
+  "fetchedAt": "2026-12-26T05:04:37.476Z",
   "sources": [
     "Himalayas",
     "Jobicy",
@@ -722,29 +722,6 @@
       "source": "Himalayas",
       "sourceHome": "https://himalayas.app/",
       "applyUrl": "https://himalayas.app/companies/momentus-technologies-group/jobs/ai-applications-engineer?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/wadhwani-ai/jobs/associate-machine-learning-scientist",
-      "title": "Associate Machine Learning Scientist",
-      "company": "Wadhwani AI",
-      "location": "India",
-      "category": "Data Science · Machine-Learning-Scientist · Data-Scientist · AI-Research-Scientist · Speech-Scientist · Applied-AI-Specialist",
-      "tags": [
-        "Data Science",
-        "Machine-Learning-Scientist",
-        "Data-Scientist",
-        "AI-Research-Scientist",
-        "Speech-Scientist",
-        "Applied-AI-Specialist"
-      ],
-      "description": "SUMMARY An Associate Machine Learning (ML) Scientist at Wadhwani AI will build scientifically rigorous and robustly evaluated AI solutions that will be deployed in order to bring AI to the benefit of underserved billions across the developing world.",
-      "publishedAt": 1798115837000,
-      "expiresAt": 1803299837000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/wadhwani-ai/jobs/associate-machine-learning-scientist?utm_source=api"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/volga-partners/jobs/ai-evaluator-senior-music-producers-audio-engineers-7-yrs-asia-49532324",
@@ -1677,29 +1654,6 @@
       "source": "Himalayas",
       "sourceHome": "https://himalayas.app/",
       "applyUrl": "https://himalayas.app/companies/cruciallogics/jobs/hypercare-consultant-microsoft-defender-for-endpoint?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/aqilea/jobs/ai-driven-creative-engineer",
-      "title": "AI Driven Creative Engineer",
-      "company": "Aqilea",
-      "location": "India",
-      "category": "Data Science · AI-Engineer · Generative-AI-Engineer · Creative-Technologist · Machine-Learning-Engineer · AI-Workflow-Engineer",
-      "tags": [
-        "Data Science",
-        "AI-Engineer",
-        "Generative-AI-Engineer",
-        "Creative-Technologist",
-        "Machine-Learning-Engineer",
-        "AI-Workflow-Engineer"
-      ],
-      "description": "Role: AI Driven Creative Engineer Job Ref Id: JD-1396 Competence level: Mid-level, Senior, Expert Start date: 2027-01-04 End date: 2027-07-30 Extension option: Yes Scope: 100% Location: India Remote work: 100% Language: English Application deadline: 2026-12-31 Number of consultants: 1 Security clearance: Yes About the assignment We are looking for an AI Driven Creative Engineer.",
-      "publishedAt": 1797648653000,
-      "expiresAt": 1802832653000,
-      "salary": "",
-      "employmentType": "Temporary",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/aqilea/jobs/ai-driven-creative-engineer?utm_source=api"
     }
   ]
 }
