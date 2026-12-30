@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-30T13:51:18.424Z",
+  "fetchedAt": "2026-12-30T23:24:02.775Z",
   "sources": [
     "Himalayas",
     "Jobicy",
@@ -8,6 +8,56 @@
   ],
   "failedSources": [],
   "jobs": [
+    {
+      "id": "himalayas:https://himalayas.app/companies/sprinto/jobs/performance-marketing-analyst",
+      "title": "Performance Marketing Analyst",
+      "company": "Sprinto",
+      "location": "India",
+      "category": "Marketing · Performance-Marketing-Analyst · Digital-Marketing-Analyst · Growth-Marketing-Analyst · Marketing-Data-Analyst · Paid-Search-Specialist",
+      "tags": [
+        "Marketing",
+        "Performance-Marketing-Analyst",
+        "Digital-Marketing-Analyst",
+        "Growth-Marketing-Analyst",
+        "Marketing-Data-Analyst",
+        "Paid-Search-Specialist"
+      ],
+      "description": "Sprinto is an Autonomous Trust Platform that centralizes trust requirements across security frameworks, vendors, and customers.",
+      "publishedAt": 1798672435000,
+      "expiresAt": 1803856434000,
+      "salary": "",
+      "employmentType": "Full Time",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/sprinto/jobs/performance-marketing-analyst?utm_source=api"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/proximity-works/jobs/senior-data-scientist",
+      "title": "Senior Data Scientist",
+      "company": "Proximity Works",
+      "location": "India",
+      "category": "Data Science · Data-Science · Machine-Learning-Engineering · Data-Scientist · Applied-Machine-Learning · Data-Engineering · Senior-Data-Scientist-Lead · Senior-Staff-Data-Science · ML-Data-Scientist · Data-Science-Specialist",
+      "tags": [
+        "Data Science",
+        "Data-Science",
+        "Machine-Learning-Engineering",
+        "Data-Scientist",
+        "Applied-Machine-Learning",
+        "Data-Engineering",
+        "Senior-Data-Scientist-Lead",
+        "Senior-Staff-Data-Science",
+        "ML-Data-Scientist",
+        "Data-Science-Specialist"
+      ],
+      "description": "We’re seeking a highly skilled, execution-focused Senior Data Scientist with a minimum of 5 years of experience.",
+      "publishedAt": 1798659074000,
+      "expiresAt": 1798686375000,
+      "salary": "",
+      "employmentType": "Contractor",
+      "source": "Himalayas",
+      "sourceHome": "https://himalayas.app/",
+      "applyUrl": "https://himalayas.app/companies/proximity-works/jobs/senior-data-scientist?utm_source=api"
+    },
     {
       "id": "himalayas:https://himalayas.app/companies/gathern/jobs/data-analyst",
       "title": "Data Analyst",
@@ -51,6 +101,21 @@
       "source": "Himalayas",
       "sourceHome": "https://himalayas.app/",
       "applyUrl": "https://himalayas.app/companies/duncan-ross/jobs/senior-analytics-ml-engineer?utm_source=api"
+    },
+    {
+      "id": "jobicy:173452",
+      "title": "Data Engineer",
+      "company": "WIN Home Inspection",
+      "location": "APAC",
+      "category": "Data Science & Analytics",
+      "tags": [],
+      "description": "ABOUT THE PYTHON DATA ENGINEER ROLE: We are looking for a skilled Python Data Engineer to join our team and work on building high-performance applications and scalable data solutions. In this role, you will be responsible for designing, developing, and maintaining robust Python-based applications, optimizing data pipelines, and integrating various APIs and databases. This is&hellip;",
+      "publishedAt": 1798629383000,
+      "salary": "",
+      "employmentType": "Full-Time",
+      "source": "Jobicy",
+      "sourceHome": "https://jobicy.com/",
+      "applyUrl": "https://jobicy.com/jobs/173452-data-engineer-2"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/assurant/jobs/internship-for-global-sourcing-analytics",
@@ -358,28 +423,6 @@
       "source": "Himalayas",
       "sourceHome": "https://himalayas.app/",
       "applyUrl": "https://himalayas.app/companies/learntastic/jobs/data-analytics-and-optimization-specialist?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/concentrix/jobs/professional-i-wfm-planning-scheduling",
-      "title": "Professional I, WFM Planning & Scheduling",
-      "company": "Concentrix",
-      "location": "India",
-      "category": "Workforce-Management-Specialist · Workforce-Planning-Manager · Forecasting-Manager · Capacity-Planning-Manager · Workforce-Management-Analyst",
-      "tags": [
-        "Workforce-Management-Specialist",
-        "Workforce-Planning-Manager",
-        "Forecasting-Manager",
-        "Capacity-Planning-Manager",
-        "Workforce-Management-Analyst"
-      ],
-      "description": "Job Title: Professional I, WFM Planning & Scheduling Job Description Professional I, WFM Planning & Scheduling deliver and continuously review excellent customer service capacity plans (inhouse and outsourced) for a set of countries, from a demand as well as a supply perspective, to secure a consistent service delivery and great customer and co-worker experience.",
-      "publishedAt": 1798542669000,
-      "expiresAt": 1803726668000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/concentrix/jobs/professional-i-wfm-planning-scheduling?utm_source=api"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/rezifi/jobs/fresher-ai-developer",
@@ -898,7 +941,7 @@
       "tags": [
         "product"
       ],
-      "description": "<div><h2><span>Who We Are</span></h2>\n<p><span>Oportun (Nasdaq: OPRT) is a mission-driven financial services company that puts its members' financial goals within reach. With intelligent borrowing, savings, and budgeting capabilities, Oportun empowers members with the confidence to build a better financial future. Since inception, Oportun has provided more than $22.7 billion in responsible and affordable credit, saved its members more than $2.5 billion in interest and fees, and helped its members set aside an average of more than $1,800 annually.</span></p></div><p><span><strong>The Opportunity </strong></span></p>\n<p><span>Weâre looking for a Staff Machine Learning Scientist to provide scientific leadership across multiple teams, projects, and related technical domains at Oportun.</span></p>\n<p><span>In this role, youâll identify recurring scientific challenges and develop shared methods, capabilities, and standards that improve the quality, speed, and consistency of machine learning delivery. Youâll partner with Product, Engineering, and Science leaders to establish scientific roadmaps, align technical approaches, and solve complex problems that individual teams cannot resolve independently.</span></p>\n<p><span>This is a hands-on individual contributor role that combines deep scientific expertise with cross-team technical leadership. Youâll remain directly involved in modeling, experimentation, prototyping, and technical reviews while mentoring experienced scientists and strengthening scientific practices across teams.</span></p>\n<p><span>Success in this role means increasing the adoption of reusable scientific methods, reducing duplicated effort, accelerating reliable ML delivery, and driving measurable improvements across multiple teams.</span></p>\n<p><span><strong>At Oportun, we move fast and we hold each other to a high bar. If you care about doing your best work while actually moving the needle for real people, you'll fit right in.</strong></span></p>\n<p><span><strong>What You'll Do </strong></span></p>\n<p><span><strong>Your day-to-day</strong></span></p>\n<ul>\n<li><span>Youâll develop and drive a scientific roadmap for a shared problem area in partnership with Product, Engineering, and Science leaders.</span></li>\n<li><span>Youâll identify common modeling, data, and evaluation challenges across projects and develop reusable scientific solutions.</span></li>\n<li><span>Youâll lead technical investigations into complex scientific problems that individual teams cannot resolve independently.</span></li>\n<li><span>Youâll establish shared benchmarks, evaluation protocols, scientific standards, and model readiness criteria to improve the consistency and reliability of ML delivery.</span></li>\n<li><span>Youâll guide technical decisions around common features, data representations, modeling approaches, evaluation methods, and research investments.</span></li>\n<li><span>Youâll coordinate scientific dependencies across teams and resolve conflicting technical approaches through experimentation, evidence, and sound scientific judgment.</span></li>\n<li><span>Youâll review consequential scientific and technical designs, providing hands-on prototypes, experiments, or analyses to test uncertain assumptions.</span></li>\n<li><span>Youâll remain directly involved in modeling, programming, experimentation, and the critical evaluation of complex scientific work.</span></li>\n<li><span>Youâll lead scientific recommendations and shared technical standards within your assigned domain, coordinating adoption with accountable leaders.</span></li>\n<li><span>Youâll escalate decisions requiring significant resources or affecting unrelated technical domains to the appropriate leaders.</span></li>\n<li><span>Youâll mentor Senior Machine Learning Scientists and help develop their capabilities for broader technical leadership.</span></li>\n<li><span>Youâll strengthen scientific interviewing, onboarding, technical reviews, documentation, reproducibility, and knowledge-sharing practices.</span></li>\n<li><span>Youâll track the adoption, effectiveness, and business value of shared scientific methods and capabilities.</span></li>\n<li><span>Youâll communicate scientific recommendations, technical trade-offs, limitations, and investment priorities to technical teams and leadership.</span></li>\n<li><span>Youâll explore practical ways to use AI-enabled tools to improve research, experimentation, coding, documentation, and scientific collaboration without compromising rigor.</span></li>\n</ul>\n<p><span><strong>Who You Are </strong></span></p>\n<p><span><strong>The right fit looks like this</strong></span></p>\n<p><span>Youâre an experienced machine learning scientist who thinks beyond individual projects. You recognize when multiple teams face similar scientific challenges and know how to develop shared approaches without imposing unnecessary uniformity.</span></p>\n<p><span>You combine deep scientific expertise with the ability to understand how data architecture, modeling, experimentation, evaluation, and production systems work together. You use evidence to resolve technical disagreements and guide decisions while remaining closely involved in the scientific work.</span></p>\n<p><span>Youâre comfortable influencing technical direction without formal authority, balancing competing priorities, and helping teams adopt approaches that improve their outcomes.</span></p>\n<p><span>Youâre also a committed mentor who develops experienced scientists, strengthens scientific judgment, and raises the quality of technical work across teams.</span></p>\n<p><span>You're comfortable navigating complexity and don't wait for perfect information to move forward. You communicate clearly, give direct feedback, and expect the same in return.</span></p>\n<p><span><strong>What You Bring </strong></span></p>\n<p><span><strong>Skills &amp; experience</strong></span></p>\n<p><span><strong>Required</strong></span></p>\n<ul>\n<li><span>Deep expertise in a relevant machine learning, statistical, or quantitative discipline, with sufficient breadth to evaluate adjacent scientific and technical approaches.</span></li>\n<li><span>Demonstrated ability to improve scientific and business outcomes across multiple projects or teams.</span></li>\n<li><span>Strong hands-on modeling, programming, experimentation, and analytical skills.</span></li>\n<li><span>Strong understanding of how data architecture, feature development, model design, evaluation, and production ML systems interact.</span></li>\n<li><span>Experience designing reusable scientific methods, modeling approaches, evaluation frameworks, or shared technical capabilities.</span></li>\n<li><span>Ability to balance standardization and reuse with the flexibility required to address different scientific and business problems.</span></li>\n<li><span>Experience establishing scientific roadmaps, technical priorities, benchmarks, and evaluation standards.</span></li>\n<li><span>Experience leading technical reviews, evaluating complex scientific designs, and resolving disagreements through evidence.</span></li>\n<li><span>Demonstrated ability to coordinate scientific work and technical dependencies across multiple teams.</span></li>\n<li><span>Strong scientific judgment when evaluating model quality, reliability, limitations, and production readiness.</span></li>\n<li><span>Continued ability to implement, test, troubleshoot, and critically review complex scientific work.</span></li>\n<li><span>Experience mentoring experienced scientists and supporting their technical development.</span></li>\n<li><span>Strong written and verbal communication, prioritization, and cross-team influence skills.</span></li>\n<li><span>A relevant masterâs degree or PhD, or equivalent demonstrated achievement in applied machine learning.</span></li>\n<li><span>Typically 8â12+ years of relevant experience, including sustained technical leadership across related initiatives or teams.</span></li>\n</ul>\n<p><span><strong>Nice to Have</strong></span></p>\n<ul>\n<li><span>Experience introducing scientific methods, tools, or technical capabilities adopted by multiple teams.</span></li>\n<li><span>Experience with shared experimentation systems, ML platforms, or large-scale modeling workflows.</span></li>\n<li><span>Experience establishing reusable benchmarks, evaluation protocols, or model readiness frameworks.</span></li>\n<li><span>Evidence of developing Senior Machine Learning Scientists into broader technical leadership roles.</span></li>\n<li><span>Experience measuring the adoption, effectiveness, and business impact of shared scientific capabilities.</span></li>\n<li><span>Experience improving scientific reproducibility, documentation, technical reviews, and knowledge sharing across teams.</span></li>\n<li><span>Experience using AI-assisted tools to support scientific research, modeling, experimentation, or technical collaboration.</span></li>\n</ul>\n<p><span><strong>Our AI Mindset </strong></span></p>\n<p><span><strong>We build with AI. We lead with judgment.</strong></span></p>\n<p><span><strong>AI isn't a feature here. It's how we work.</strong></span></p>\n<p><span>We're excited about what AI makes possible, and we're looking for people who share that curiosity. You don't need to be an expert. You need to be <strong><span>open to experimenting</span></strong>, willing to learn, and able to apply new tools in ways that actually move the needle.</span></p>\n<p><span>In this role, you'll be encouraged to explore AI tools, find practical use cases for your function, and bring ideas for working smarter. We believe the best outcomes come when <strong><span>human judgment and AI capability work together</span></strong>.</span></p>\n<p><span><strong>Why Oportun </strong></span></p>\n<p><span><strong>What's in it for you</strong></span></p>\n<p><span>Oportun offers a competitive compensation and benefits package designed to support your physical, financial, and professional well-being. Benefits vary by country of employment.</span></p>\n<p><span>Some of the benefits available to eligible employees include:</span></p>\n<p><span><strong>India Benefits:</strong></span></p>\n<ul>\n<li><span>Medical, Dental &amp; Vision Insurance</span></li>\n<li><span>Provident Fund</span></li>\n<li><span>Life &amp; Accident Insurance</span></li>\n<li><span>Internet, Fuel, Meal &amp; Telephone Allowances</span></li>\n</ul>\n<p><span>This is a summary of select benefits and does not represent the full benefits package. Eligibility and plan details vary by location and employment status. To learn more about Oportun and our benefits, visit <strong><span>oportun.com/careers</span></strong> <span>#LI-REMOTE #LI-SS1</span></span></p><div><p><em><span>We are proud to be an Equal Opportunity Employer and consider all qualified applicants for employment opportunities without regard to race, age, color, religion, gender, national origin, disability, sexual orientation, veteran status or any other category protected by the laws or regulations in the locations where we operate.</span></em></p>\n<p><em><span>Â </span></em></p>\n<p><em><span>California applicants can find a copy of Oportun's CCPA Notice here:Â  <a href=\"https://oportun.com/privacy/california-privacy-notice/\">https://oportun.com/privacy/california-privacy-notice/</a>.</span></em></p>\n<p>Â </p>\n<p><em><span>We will never request personal identifiable information (bank, credit card, etc.) before you are hired. We do not charge you for pre-employment fees such as background checks, training, or equipment. If you think you have been a victim of fraud by someone posing as us, please report your experience to the FBIâs Internet Crime Complaint Center (IC3).</span></em></p></div><br/><br/>Please mention the word **EMPATHIZE** and tag RNTIuMjMwLjE4MC44 when applying to show you read the job post completely (#RNTIuMjMwLjE4MC44). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+      "description": "<div><h2><span>Who We Are</span></h2>\n<p><span>Oportun (Nasdaq: OPRT) is a mission-driven financial services company that puts its members' financial goals within reach. With intelligent borrowing, savings, and budgeting capabilities, Oportun empowers members with the confidence to build a better financial future. Since inception, Oportun has provided more than $22.7 billion in responsible and affordable credit, saved its members more than $2.5 billion in interest and fees, and helped its members set aside an average of more than $1,800 annually.</span></p></div><p><span><strong>The Opportunity </strong></span></p>\n<p><span>Weâre looking for a Staff Machine Learning Scientist to provide scientific leadership across multiple teams, projects, and related technical domains at Oportun.</span></p>\n<p><span>In this role, youâll identify recurring scientific challenges and develop shared methods, capabilities, and standards that improve the quality, speed, and consistency of machine learning delivery. Youâll partner with Product, Engineering, and Science leaders to establish scientific roadmaps, align technical approaches, and solve complex problems that individual teams cannot resolve independently.</span></p>\n<p><span>This is a hands-on individual contributor role that combines deep scientific expertise with cross-team technical leadership. Youâll remain directly involved in modeling, experimentation, prototyping, and technical reviews while mentoring experienced scientists and strengthening scientific practices across teams.</span></p>\n<p><span>Success in this role means increasing the adoption of reusable scientific methods, reducing duplicated effort, accelerating reliable ML delivery, and driving measurable improvements across multiple teams.</span></p>\n<p><span><strong>At Oportun, we move fast and we hold each other to a high bar. If you care about doing your best work while actually moving the needle for real people, you'll fit right in.</strong></span></p>\n<p><span><strong>What You'll Do </strong></span></p>\n<p><span><strong>Your day-to-day</strong></span></p>\n<ul>\n<li><span>Youâll develop and drive a scientific roadmap for a shared problem area in partnership with Product, Engineering, and Science leaders.</span></li>\n<li><span>Youâll identify common modeling, data, and evaluation challenges across projects and develop reusable scientific solutions.</span></li>\n<li><span>Youâll lead technical investigations into complex scientific problems that individual teams cannot resolve independently.</span></li>\n<li><span>Youâll establish shared benchmarks, evaluation protocols, scientific standards, and model readiness criteria to improve the consistency and reliability of ML delivery.</span></li>\n<li><span>Youâll guide technical decisions around common features, data representations, modeling approaches, evaluation methods, and research investments.</span></li>\n<li><span>Youâll coordinate scientific dependencies across teams and resolve conflicting technical approaches through experimentation, evidence, and sound scientific judgment.</span></li>\n<li><span>Youâll review consequential scientific and technical designs, providing hands-on prototypes, experiments, or analyses to test uncertain assumptions.</span></li>\n<li><span>Youâll remain directly involved in modeling, programming, experimentation, and the critical evaluation of complex scientific work.</span></li>\n<li><span>Youâll lead scientific recommendations and shared technical standards within your assigned domain, coordinating adoption with accountable leaders.</span></li>\n<li><span>Youâll escalate decisions requiring significant resources or affecting unrelated technical domains to the appropriate leaders.</span></li>\n<li><span>Youâll mentor Senior Machine Learning Scientists and help develop their capabilities for broader technical leadership.</span></li>\n<li><span>Youâll strengthen scientific interviewing, onboarding, technical reviews, documentation, reproducibility, and knowledge-sharing practices.</span></li>\n<li><span>Youâll track the adoption, effectiveness, and business value of shared scientific methods and capabilities.</span></li>\n<li><span>Youâll communicate scientific recommendations, technical trade-offs, limitations, and investment priorities to technical teams and leadership.</span></li>\n<li><span>Youâll explore practical ways to use AI-enabled tools to improve research, experimentation, coding, documentation, and scientific collaboration without compromising rigor.</span></li>\n</ul>\n<p><span><strong>Who You Are </strong></span></p>\n<p><span><strong>The right fit looks like this</strong></span></p>\n<p><span>Youâre an experienced machine learning scientist who thinks beyond individual projects. You recognize when multiple teams face similar scientific challenges and know how to develop shared approaches without imposing unnecessary uniformity.</span></p>\n<p><span>You combine deep scientific expertise with the ability to understand how data architecture, modeling, experimentation, evaluation, and production systems work together. You use evidence to resolve technical disagreements and guide decisions while remaining closely involved in the scientific work.</span></p>\n<p><span>Youâre comfortable influencing technical direction without formal authority, balancing competing priorities, and helping teams adopt approaches that improve their outcomes.</span></p>\n<p><span>Youâre also a committed mentor who develops experienced scientists, strengthens scientific judgment, and raises the quality of technical work across teams.</span></p>\n<p><span>You're comfortable navigating complexity and don't wait for perfect information to move forward. You communicate clearly, give direct feedback, and expect the same in return.</span></p>\n<p><span><strong>What You Bring </strong></span></p>\n<p><span><strong>Skills &amp; experience</strong></span></p>\n<p><span><strong>Required</strong></span></p>\n<ul>\n<li><span>Deep expertise in a relevant machine learning, statistical, or quantitative discipline, with sufficient breadth to evaluate adjacent scientific and technical approaches.</span></li>\n<li><span>Demonstrated ability to improve scientific and business outcomes across multiple projects or teams.</span></li>\n<li><span>Strong hands-on modeling, programming, experimentation, and analytical skills.</span></li>\n<li><span>Strong understanding of how data architecture, feature development, model design, evaluation, and production ML systems interact.</span></li>\n<li><span>Experience designing reusable scientific methods, modeling approaches, evaluation frameworks, or shared technical capabilities.</span></li>\n<li><span>Ability to balance standardization and reuse with the flexibility required to address different scientific and business problems.</span></li>\n<li><span>Experience establishing scientific roadmaps, technical priorities, benchmarks, and evaluation standards.</span></li>\n<li><span>Experience leading technical reviews, evaluating complex scientific designs, and resolving disagreements through evidence.</span></li>\n<li><span>Demonstrated ability to coordinate scientific work and technical dependencies across multiple teams.</span></li>\n<li><span>Strong scientific judgment when evaluating model quality, reliability, limitations, and production readiness.</span></li>\n<li><span>Continued ability to implement, test, troubleshoot, and critically review complex scientific work.</span></li>\n<li><span>Experience mentoring experienced scientists and supporting their technical development.</span></li>\n<li><span>Strong written and verbal communication, prioritization, and cross-team influence skills.</span></li>\n<li><span>A relevant masterâs degree or PhD, or equivalent demonstrated achievement in applied machine learning.</span></li>\n<li><span>Typically 8â12+ years of relevant experience, including sustained technical leadership across related initiatives or teams.</span></li>\n</ul>\n<p><span><strong>Nice to Have</strong></span></p>\n<ul>\n<li><span>Experience introducing scientific methods, tools, or technical capabilities adopted by multiple teams.</span></li>\n<li><span>Experience with shared experimentation systems, ML platforms, or large-scale modeling workflows.</span></li>\n<li><span>Experience establishing reusable benchmarks, evaluation protocols, or model readiness frameworks.</span></li>\n<li><span>Evidence of developing Senior Machine Learning Scientists into broader technical leadership roles.</span></li>\n<li><span>Experience measuring the adoption, effectiveness, and business impact of shared scientific capabilities.</span></li>\n<li><span>Experience improving scientific reproducibility, documentation, technical reviews, and knowledge sharing across teams.</span></li>\n<li><span>Experience using AI-assisted tools to support scientific research, modeling, experimentation, or technical collaboration.</span></li>\n</ul>\n<p><span><strong>Our AI Mindset </strong></span></p>\n<p><span><strong>We build with AI. We lead with judgment.</strong></span></p>\n<p><span><strong>AI isn't a feature here. It's how we work.</strong></span></p>\n<p><span>We're excited about what AI makes possible, and we're looking for people who share that curiosity. You don't need to be an expert. You need to be <strong><span>open to experimenting</span></strong>, willing to learn, and able to apply new tools in ways that actually move the needle.</span></p>\n<p><span>In this role, you'll be encouraged to explore AI tools, find practical use cases for your function, and bring ideas for working smarter. We believe the best outcomes come when <strong><span>human judgment and AI capability work together</span></strong>.</span></p>\n<p><span><strong>Why Oportun </strong></span></p>\n<p><span><strong>What's in it for you</strong></span></p>\n<p><span>Oportun offers a competitive compensation and benefits package designed to support your physical, financial, and professional well-being. Benefits vary by country of employment.</span></p>\n<p><span>Some of the benefits available to eligible employees include:</span></p>\n<p><span><strong>India Benefits:</strong></span></p>\n<ul>\n<li><span>Medical, Dental &amp; Vision Insurance</span></li>\n<li><span>Provident Fund</span></li>\n<li><span>Life &amp; Accident Insurance</span></li>\n<li><span>Internet, Fuel, Meal &amp; Telephone Allowances</span></li>\n</ul>\n<p><span>This is a summary of select benefits and does not represent the full benefits package. Eligibility and plan details vary by location and employment status. To learn more about Oportun and our benefits, visit <strong><span>oportun.com/careers</span></strong> <span>#LI-REMOTE #LI-SS1</span></span></p><div><p><em><span>We are proud to be an Equal Opportunity Employer and consider all qualified applicants for employment opportunities without regard to race, age, color, religion, gender, national origin, disability, sexual orientation, veteran status or any other category protected by the laws or regulations in the locations where we operate.</span></em></p>\n<p><em><span>Â </span></em></p>\n<p><em><span>California applicants can find a copy of Oportun's CCPA Notice here:Â  <a href=\"https://oportun.com/privacy/california-privacy-notice/\">https://oportun.com/privacy/california-privacy-notice/</a>.</span></em></p>\n<p>Â </p>\n<p><em><span>We will never request personal identifiable information (bank, credit card, etc.) before you are hired. We do not charge you for pre-employment fees such as background checks, training, or equipment. If you think you have been a victim of fraud by someone posing as us, please report your experience to the FBIâs Internet Crime Complaint Center (IC3).</span></em></p></div><br/><br/>Please mention the word **EMPATHIZE** and tag RNTcuMTU0LjUuMTEy when applying to show you read the job post completely (#RNTcuMTU0LjUuMTEy). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
       "publishedAt": 1798243221000,
       "salary": "",
       "employmentType": "",
@@ -995,27 +1038,6 @@
       "source": "Himalayas",
       "sourceHome": "https://himalayas.app/",
       "applyUrl": "https://himalayas.app/companies/agilent-technologies/jobs/senior-global-compensation-analyst?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/pfizer/jobs/senior-manager-pricing-decision-owner",
-      "title": "Senior Manager, Pricing-Decision Owner",
-      "company": "Pfizer",
-      "location": "Costa Rica, India",
-      "category": "Pricing-Analytics · Pricing-Optimization-Manager · Data-Science-Manager · Pricing-Strategy-Manager",
-      "tags": [
-        "Pricing-Analytics",
-        "Pricing-Optimization-Manager",
-        "Data-Science-Manager",
-        "Pricing-Strategy-Manager"
-      ],
-      "description": "ROLE SUMMARY The Senior Manager, Pricing-Decision Owner owns the pricing decision: the per-market pricing models and decision rules (corridors, floors, ceilings and guardrails) that produce governed, explainable price recommendations for Global Hospital & Biosimilars (GH&B) tenders across international markets, building on GH&B's integrated-margin pricing approach.",
-      "publishedAt": 1798206237000,
-      "expiresAt": 1803390237000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/pfizer/jobs/senior-manager-pricing-decision-owner?utm_source=api"
     },
     {
       "id": "jobicy:171516",
@@ -1694,94 +1716,6 @@
       "source": "Himalayas",
       "sourceHome": "https://himalayas.app/",
       "applyUrl": "https://himalayas.app/companies/mercor/jobs/audiobook-quality-analyst-ai-trainer?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/rancho-biosciences/jobs/pathology-research-scientist-contract",
-      "title": "Pathology Research Scientist (contract)",
-      "company": "Rancho BioSciences",
-      "location": "Albania, American Samoa, Andorra, Australia, Austria, Bangladesh, Belarus, Belgium, Bhutan, Bosnia and Herzegovina, British Indian Ocean Territory, Brunei Darussalam, Bulgaria, Cambodia, China, Christmas Island, Cocos (Keeling) Islands, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Fiji, Finland, France, French Polynesia, Germany, Gibraltar, Greece, Guam, Guernsey, Holy See (Vatican City State), Hong Kong, Hungary, Iceland, India, Indonesia, Ireland, Isle of Man, Italy, Japan, Jersey, Kiribati, Kosovo, Lao People's Democratic Republic, Latvia, Liechtenstein, Lithuania, Luxembourg, Macao, Malaysia, Maldives, Malta, Marshall Islands, Micronesia, Federated States of, Moldova, Monaco, Mongolia, Montenegro, Myanmar, Nauru, Nepal, Netherlands, New Caledonia, New Zealand, Niue, Norfolk Island, North Macedonia, Northern Mariana Islands, Norway, Pakistan, Palau, Papua New Guinea, Philippines, Pitcairn, Poland, Portugal, Romania, Russian Federation, Samoa, San Marino, Serbia, Singapore, Slovakia, Slovenia, Solomon Islands, South Korea, Spain, Sri Lanka, Svalbard and Jan Mayen, Sweden, Switzerland, Taiwan, Thailand, Timor-Leste, Tokelau, Tonga, Tuvalu, Ukraine, United Kingdom, United States, United States Minor Outlying Islands, Vanuatu, Vietnam, Wallis and Futuna, Åland Islands",
-      "category": "Data Science · Computational-Pathology · Pathology-Researcher · Biomarker-Discovery · Digital-Pathology · Translational-Research · Data-Harmonization-and-Knowledge-Mining · Research-Scientist-Biology · Biology-Research-Scientist · Research-Scientist",
-      "tags": [
-        "Data Science",
-        "Computational-Pathology",
-        "Pathology-Researcher",
-        "Biomarker-Discovery",
-        "Digital-Pathology",
-        "Translational-Research",
-        "Data-Harmonization-and-Knowledge-Mining",
-        "Research-Scientist-Biology",
-        "Biology-Research-Scientist",
-        "Research-Scientist"
-      ],
-      "description": "About Rancho BioSciences, LLC Rancho BioSciences is a San Diego–based provider of biomedical data curation and data science services for pharma and biotech, spanning drug discovery through translational research.",
-      "publishedAt": 1798054223000,
-      "expiresAt": 1798687868000,
-      "salary": "",
-      "employmentType": "Contractor",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/rancho-biosciences/jobs/pathology-research-scientist-contract?utm_source=api"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/ergomedplc/jobs/sage-x3-developer-reporting",
-      "title": "Sage X3 developer/Reporting",
-      "company": "Ergomed",
-      "location": "India",
-      "category": "Developer · Data Science · ERP-Developer · ERP-Consultant · Business-Intelligence-Analyst · Financial-Reporting-Analyst · Systems-Analyst",
-      "tags": [
-        "Developer",
-        "Data Science",
-        "ERP-Developer",
-        "ERP-Consultant",
-        "Business-Intelligence-Analyst",
-        "Financial-Reporting-Analyst",
-        "Systems-Analyst"
-      ],
-      "description": "• Design, configure and deliver financial, management and operational reporting within Sage X3.",
-      "publishedAt": 1798052823000,
-      "expiresAt": 1803236822000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/ergomedplc/jobs/sage-x3-developer-reporting?utm_source=api"
-    },
-    {
-      "id": "jobicy:170902",
-      "title": "206840 - Data Architect-Snr",
-      "company": "Orion Innovation",
-      "location": "Anywhere",
-      "category": "Data Science & Analytics",
-      "tags": [],
-      "description": "Orion Innovation is a premier, award-winning, global business and technology services firm. Orion delivers game-changing business transformation and product development rooted in digital strategy, experience design, and engineering, with a unique combination of agility, scale, and maturity. We work with a wide range of clients across many industries including financial services, professional services, telecommunications and&hellip;",
-      "publishedAt": 1798047074000,
-      "salary": "",
-      "employmentType": "Contract",
-      "source": "Jobicy",
-      "sourceHome": "https://jobicy.com/",
-      "applyUrl": "https://jobicy.com/jobs/170902-206840-data-architect-snr"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/forbes/jobs/mlops-engineer-l3",
-      "title": "MLOps Engineer – L3",
-      "company": "Forbes",
-      "location": "India",
-      "category": "Data Science · MLOps-Engineer · Machine-Learning-Engineer · Data-Engineer · ML-Platform-Engineer",
-      "tags": [
-        "Data Science",
-        "MLOps-Engineer",
-        "Machine-Learning-Engineer",
-        "Data-Engineer",
-        "ML-Platform-Engineer"
-      ],
-      "description": "Forbes Advisor is an initiative for consumers under the Forbes Marketplace umbrella that provides journalist- and expert-written insights, news and reviews on all things personal finance, health, business, and everyday life decisions.",
-      "publishedAt": 1798043734000,
-      "expiresAt": 1803227733000,
-      "salary": "",
-      "employmentType": "Full Time",
-      "source": "Himalayas",
-      "sourceHome": "https://himalayas.app/",
-      "applyUrl": "https://himalayas.app/companies/forbes/jobs/mlops-engineer-l3?utm_source=api"
     }
   ]
 }
